@@ -1,0 +1,1347 @@
+Date,Order_ID,Product_Name,Product_Category,Quantity,Unit_Price,Revenue,COGS,Operating_Expense,Expense_Category,Discount,Tax,Returns,Customer,Region,Branch
+2024-01-01,RET-1001,Yoga Mat,Fitness,2,32.0,64.0,28.0,13.88,Logistics,0.0,5.12,0.0,CUST-063,South,Atlanta Store
+2024-01-01,RET-1002,Backpack Pro,Accessories,2,65.0,123.5,62.0,21.01,Marketing,6.5,9.88,0.0,CUST-060,West,Seattle Outlet
+2024-01-02,RET-1003,Running Shoes,Apparel,3,110.0,313.5,168.0,20.87,Utilities,16.5,25.08,0.0,CUST-028,West,Seattle Outlet
+2024-01-02,RET-1004,Wireless Headphones,Electronics,2,89.0,178.0,96.0,24.63,Rent,0.0,14.24,0.0,CUST-091,West,Seattle Outlet
+2024-01-02,RET-1005,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,27.57,Marketing,16.0,11.52,0.0,CUST-024,North,Chicago Hub
+2024-01-03,RET-1006,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,26.9,Rent,3.75,5.7,0.0,CUST-044,North,Chicago Hub
+2024-01-03,RET-1007,Backpack Pro,Accessories,1,65.0,58.5,31.0,15.79,Payroll,6.5,4.68,0.0,CUST-056,South,Atlanta Store
+2024-01-03,RET-1008,Running Shoes,Apparel,2,110.0,220.0,112.0,20.74,Payroll,0.0,17.6,0.0,CUST-020,South,Atlanta Store
+2024-01-04,RET-1009,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,28.1,Logistics,0.0,25.6,0.0,CUST-047,North,Chicago Hub
+2024-01-04,RET-1010,Backpack Pro,Accessories,1,65.0,61.75,31.0,16.0,Logistics,3.25,4.94,0.0,CUST-001,North,Chicago Hub
+2024-01-04,RET-1011,Yoga Mat,Fitness,3,32.0,91.2,42.0,27.61,Utilities,4.8,7.3,0.0,CUST-055,West,Seattle Outlet
+2024-01-04,RET-1012,Denim Jacket,Apparel,2,95.0,190.0,98.0,25.37,Marketing,0.0,15.2,0.0,CUST-057,North,Chicago Hub
+2024-01-05,RET-1013,Denim Jacket,Apparel,1,95.0,90.25,49.0,23.18,Marketing,4.75,7.22,0.0,CUST-095,West,Seattle Outlet
+2024-01-05,RET-1014,Smart Watch,Electronics,2,199.0,398.0,236.0,20.17,Utilities,0.0,31.84,0.0,CUST-119,North,Chicago Hub
+2024-01-05,RET-1015,Yoga Mat,Fitness,1,32.0,28.8,14.0,17.87,Rent,3.2,2.3,0.0,CUST-052,North,Chicago Hub
+2024-01-05,RET-1016,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,20.13,Marketing,8.0,12.16,0.0,CUST-050,East,NYC Flagship
+2024-01-06,RET-1017,Smart Watch,Electronics,1,199.0,199.0,118.0,26.45,Marketing,0.0,15.92,0.0,CUST-055,South,Atlanta Store
+2024-01-06,RET-1018,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,25.93,Utilities,8.0,12.16,0.0,CUST-054,West,Seattle Outlet
+2024-01-06,RET-1019,Running Shoes,Apparel,2,110.0,220.0,112.0,19.24,Logistics,0.0,17.6,0.0,CUST-011,North,Chicago Hub
+2024-01-06,RET-1020,Smart Watch,Electronics,1,199.0,179.1,118.0,25.99,Utilities,19.9,14.33,0.0,CUST-032,South,Atlanta Store
+2024-01-07,RET-1021,Backpack Pro,Accessories,2,65.0,130.0,62.0,17.44,Marketing,0.0,10.4,0.0,CUST-010,West,Seattle Outlet
+2024-01-07,RET-1022,Wireless Headphones,Electronics,2,89.0,178.0,96.0,18.12,Utilities,0.0,14.24,0.0,CUST-097,West,Seattle Outlet
+2024-01-07,RET-1023,Denim Jacket,Apparel,2,95.0,190.0,98.0,26.39,Logistics,0.0,15.2,0.0,CUST-079,North,Chicago Hub
+2024-01-07,RET-1024,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,13.69,Utilities,0.0,12.0,0.0,CUST-091,East,NYC Flagship
+2024-01-08,RET-1025,Yoga Mat,Fitness,1,32.0,32.0,14.0,14.89,Marketing,0.0,2.56,0.0,CUST-013,North,Chicago Hub
+2024-01-08,RET-1026,Running Shoes,Apparel,2,110.0,220.0,112.0,23.62,Utilities,0.0,17.6,0.0,CUST-042,West,Seattle Outlet
+2024-01-08,RET-1027,Denim Jacket,Apparel,2,95.0,190.0,98.0,21.65,Utilities,0.0,15.2,0.0,CUST-094,South,Atlanta Store
+2024-01-09,RET-1028,Wireless Headphones,Electronics,1,89.0,84.55,48.0,23.43,Utilities,4.45,6.76,0.0,CUST-065,South,Atlanta Store
+2024-01-09,RET-1029,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,20.78,Payroll,22.5,16.2,0.0,CUST-034,South,Atlanta Store
+2024-01-10,RET-1030,Smart Watch,Electronics,3,199.0,537.3,354.0,23.08,Payroll,59.7,42.98,0.0,CUST-013,North,Chicago Hub
+2024-01-10,RET-1031,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,26.54,Logistics,0.0,25.6,0.0,CUST-092,North,Chicago Hub
+2024-01-11,RET-1032,Wireless Headphones,Electronics,2,89.0,160.2,96.0,23.1,Payroll,17.8,12.82,0.0,CUST-066,West,Seattle Outlet
+2024-01-11,RET-1033,Smart Watch,Electronics,1,199.0,199.0,118.0,31.06,Logistics,0.0,15.92,0.0,CUST-076,West,Seattle Outlet
+2024-01-12,RET-1034,Denim Jacket,Apparel,2,95.0,190.0,98.0,15.29,Utilities,0.0,15.2,0.0,CUST-006,West,Seattle Outlet
+2024-01-12,RET-1035,Smart Watch,Electronics,1,199.0,179.1,118.0,26.97,Logistics,19.9,14.33,0.0,CUST-107,West,Seattle Outlet
+2024-01-13,RET-1036,Backpack Pro,Accessories,1,65.0,65.0,31.0,25.23,Payroll,0.0,5.2,0.0,CUST-049,East,NYC Flagship
+2024-01-13,RET-1037,Smart Watch,Electronics,3,199.0,567.15,354.0,30.74,Marketing,29.85,45.37,0.0,CUST-113,North,Chicago Hub
+2024-01-14,RET-1038,Wireless Headphones,Electronics,1,89.0,80.1,48.0,15.59,Payroll,8.9,6.41,0.0,CUST-072,North,Chicago Hub
+2024-01-14,RET-1039,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,27.55,Payroll,0.0,38.4,0.0,CUST-116,North,Chicago Hub
+2024-01-15,RET-1040,Denim Jacket,Apparel,1,95.0,85.5,49.0,14.64,Rent,9.5,6.84,0.0,CUST-003,North,Chicago Hub
+2024-01-15,RET-1041,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,23.62,Utilities,0.0,38.4,0.0,CUST-050,North,Chicago Hub
+2024-01-15,RET-1042,Running Shoes,Apparel,3,110.0,330.0,168.0,14.62,Marketing,0.0,26.4,0.0,CUST-052,West,Seattle Outlet
+2024-01-16,RET-1043,Denim Jacket,Apparel,3,95.0,285.0,147.0,21.77,Utilities,0.0,22.8,0.0,CUST-079,North,Chicago Hub
+2024-01-16,RET-1044,Smart Watch,Electronics,3,199.0,597.0,354.0,12.5,Utilities,0.0,47.76,0.0,CUST-067,East,NYC Flagship
+2024-01-17,RET-1045,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,31.32,Rent,24.0,36.48,0.0,CUST-020,North,Chicago Hub
+2024-01-17,RET-1046,Denim Jacket,Apparel,1,95.0,90.25,49.0,27.7,Logistics,4.75,7.22,0.0,CUST-101,West,Seattle Outlet
+2024-01-18,RET-1047,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,16.65,Payroll,16.0,11.52,0.0,CUST-064,South,Atlanta Store
+2024-01-18,RET-1048,Yoga Mat,Fitness,2,32.0,57.6,28.0,20.25,Rent,6.4,4.61,0.0,CUST-045,West,Seattle Outlet
+2024-01-19,RET-1049,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,16.96,Logistics,7.5,5.4,0.0,CUST-032,East,NYC Flagship
+2024-01-19,RET-1050,Running Shoes,Apparel,3,110.0,297.0,168.0,13.33,Logistics,33.0,23.76,0.0,CUST-057,East,NYC Flagship
+2024-01-19,RET-1051,Denim Jacket,Apparel,1,95.0,95.0,49.0,14.88,Logistics,0.0,7.6,0.0,CUST-109,North,Chicago Hub
+2024-01-19,RET-1052,Backpack Pro,Accessories,2,65.0,130.0,62.0,14.31,Payroll,0.0,10.4,0.0,CUST-065,North,Chicago Hub
+2024-01-20,RET-1053,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,23.82,Utilities,0.0,12.8,0.0,CUST-082,North,Chicago Hub
+2024-01-20,RET-1054,Yoga Mat,Fitness,2,32.0,64.0,28.0,29.5,Marketing,0.0,5.12,0.0,CUST-102,West,Seattle Outlet
+2024-01-21,RET-1055,Wireless Headphones,Electronics,2,89.0,160.2,96.0,23.42,Payroll,17.8,12.82,0.0,CUST-113,North,Chicago Hub
+2024-01-21,RET-1056,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,14.03,Payroll,0.0,12.0,0.0,CUST-012,North,Chicago Hub
+2024-01-21,RET-1057,Yoga Mat,Fitness,1,32.0,32.0,14.0,28.87,Logistics,0.0,2.56,0.0,CUST-096,North,Chicago Hub
+2024-01-22,RET-1058,Running Shoes,Apparel,3,110.0,297.0,168.0,24.85,Marketing,33.0,23.76,0.0,CUST-093,South,Atlanta Store
+2024-01-22,RET-1059,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,29.15,Logistics,8.0,12.16,0.0,CUST-056,West,Seattle Outlet
+2024-01-22,RET-1060,Yoga Mat,Fitness,1,32.0,30.4,14.0,14.8,Utilities,1.6,2.43,0.0,CUST-057,East,NYC Flagship
+2024-01-22,RET-1061,Running Shoes,Apparel,1,110.0,110.0,56.0,19.33,Marketing,0.0,8.8,0.0,CUST-039,East,NYC Flagship
+2024-01-23,RET-1062,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,30.33,Payroll,0.0,6.0,0.0,CUST-102,East,NYC Flagship
+2024-01-23,RET-1063,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,25.05,Utilities,0.0,18.0,0.0,CUST-025,South,Atlanta Store
+2024-01-23,RET-1064,Yoga Mat,Fitness,2,32.0,57.6,28.0,26.7,Marketing,6.4,4.61,0.0,CUST-005,East,NYC Flagship
+2024-01-24,RET-1065,Denim Jacket,Apparel,2,95.0,171.0,98.0,24.29,Marketing,19.0,13.68,0.0,CUST-012,East,NYC Flagship
+2024-01-24,RET-1066,Denim Jacket,Apparel,2,95.0,190.0,98.0,14.75,Logistics,0.0,15.2,0.0,CUST-115,East,NYC Flagship
+2024-01-25,RET-1067,Yoga Mat,Fitness,1,32.0,32.0,14.0,30.92,Marketing,0.0,2.56,0.0,CUST-011,East,NYC Flagship
+2024-01-25,RET-1068,Smart Watch,Electronics,2,199.0,398.0,236.0,15.43,Rent,0.0,31.84,0.0,CUST-016,East,NYC Flagship
+2024-01-26,RET-1069,Wireless Headphones,Electronics,2,89.0,178.0,96.0,27.28,Logistics,0.0,14.24,0.0,CUST-096,South,Atlanta Store
+2024-01-26,RET-1070,Denim Jacket,Apparel,1,95.0,90.25,49.0,14.39,Marketing,4.75,7.22,0.0,CUST-014,North,Chicago Hub
+2024-01-26,RET-1071,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,27.49,Payroll,8.0,12.16,0.0,CUST-080,South,Atlanta Store
+2024-01-27,RET-1072,Smart Watch,Electronics,2,199.0,358.2,236.0,19.28,Marketing,39.8,28.66,0.0,CUST-064,West,Seattle Outlet
+2024-01-27,RET-1073,Smart Watch,Electronics,2,199.0,358.2,236.0,20.76,Rent,39.8,28.66,0.0,CUST-088,North,Chicago Hub
+2024-01-27,RET-1074,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,27.61,Utilities,0.0,6.0,0.0,CUST-073,East,NYC Flagship
+2024-01-27,RET-1075,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,31.02,Logistics,3.75,5.7,0.0,CUST-051,South,Atlanta Store
+2024-01-28,RET-1076,Smart Watch,Electronics,3,199.0,567.15,354.0,23.77,Rent,29.85,45.37,0.0,CUST-082,West,Seattle Outlet
+2024-01-28,RET-1077,Denim Jacket,Apparel,1,95.0,95.0,49.0,17.91,Logistics,0.0,7.6,0.0,CUST-055,North,Chicago Hub
+2024-01-29,RET-1078,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,14.21,Logistics,3.75,5.7,0.0,CUST-047,South,Atlanta Store
+2024-01-29,RET-1079,Backpack Pro,Accessories,1,65.0,61.75,31.0,14.13,Payroll,3.25,4.94,0.0,CUST-080,West,Seattle Outlet
+2024-01-30,RET-1080,Wireless Headphones,Electronics,2,89.0,169.1,96.0,29.94,Logistics,8.9,13.53,0.0,CUST-004,North,Chicago Hub
+2024-01-30,RET-1081,Running Shoes,Apparel,1,110.0,110.0,56.0,15.96,Rent,0.0,8.8,0.0,CUST-109,South,Atlanta Store
+2024-01-30,RET-1082,Smart Watch,Electronics,2,199.0,398.0,236.0,13.03,Logistics,0.0,31.84,39.8,CUST-073,West,Seattle Outlet
+2024-01-30,RET-1083,Backpack Pro,Accessories,3,65.0,195.0,93.0,13.14,Marketing,0.0,15.6,0.0,CUST-096,West,Seattle Outlet
+2024-01-31,RET-1084,Backpack Pro,Accessories,1,65.0,58.5,31.0,12.8,Marketing,6.5,4.68,0.0,CUST-055,West,Seattle Outlet
+2024-01-31,RET-1085,Running Shoes,Apparel,1,110.0,104.5,56.0,24.6,Utilities,5.5,8.36,0.0,CUST-011,North,Chicago Hub
+2024-01-31,RET-1086,Yoga Mat,Fitness,1,32.0,28.8,14.0,17.42,Marketing,3.2,2.3,0.0,CUST-012,North,Chicago Hub
+2024-01-31,RET-1087,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,24.33,Marketing,16.0,24.32,0.0,CUST-001,West,Seattle Outlet
+2024-02-01,RET-1088,Running Shoes,Apparel,3,110.0,313.5,168.0,13.83,Marketing,16.5,25.08,0.0,CUST-022,South,Atlanta Store
+2024-02-01,RET-1089,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,24.73,Logistics,0.0,18.0,0.0,CUST-069,East,NYC Flagship
+2024-02-02,RET-1090,Running Shoes,Apparel,1,110.0,104.5,56.0,26.0,Payroll,5.5,8.36,0.0,CUST-031,West,Seattle Outlet
+2024-02-02,RET-1091,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,20.08,Rent,0.0,12.8,0.0,CUST-109,West,Seattle Outlet
+2024-02-02,RET-1092,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,18.09,Rent,7.5,5.4,0.0,CUST-074,North,Chicago Hub
+2024-02-03,RET-1093,Yoga Mat,Fitness,2,32.0,60.8,28.0,20.18,Logistics,3.2,4.86,0.0,CUST-026,South,Atlanta Store
+2024-02-03,RET-1094,Backpack Pro,Accessories,2,65.0,130.0,62.0,20.37,Utilities,0.0,10.4,0.0,CUST-057,East,NYC Flagship
+2024-02-03,RET-1095,Running Shoes,Apparel,1,110.0,104.5,56.0,26.04,Utilities,5.5,8.36,0.0,CUST-078,North,Chicago Hub
+2024-02-04,RET-1096,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,20.63,Marketing,0.0,25.6,0.0,CUST-064,South,Atlanta Store
+2024-02-04,RET-1097,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,29.73,Utilities,32.0,23.04,0.0,CUST-016,South,Atlanta Store
+2024-02-04,RET-1098,Backpack Pro,Accessories,3,65.0,185.25,93.0,18.29,Utilities,9.75,14.82,0.0,CUST-062,East,NYC Flagship
+2024-02-05,RET-1099,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,28.84,Logistics,0.0,6.0,0.0,CUST-007,North,Chicago Hub
+2024-02-05,RET-1100,Wireless Headphones,Electronics,1,89.0,89.0,48.0,18.28,Rent,0.0,7.12,0.0,CUST-089,East,NYC Flagship
+2024-02-05,RET-1101,Backpack Pro,Accessories,1,65.0,58.5,31.0,19.45,Marketing,6.5,4.68,0.0,CUST-019,South,Atlanta Store
+2024-02-05,RET-1102,Running Shoes,Apparel,2,110.0,220.0,112.0,31.17,Rent,0.0,17.6,0.0,CUST-119,East,NYC Flagship
+2024-02-06,RET-1103,Yoga Mat,Fitness,1,32.0,28.8,14.0,19.76,Marketing,3.2,2.3,0.0,CUST-111,South,Atlanta Store
+2024-02-06,RET-1104,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,15.28,Payroll,8.0,12.16,0.0,CUST-085,North,Chicago Hub
+2024-02-06,RET-1105,Running Shoes,Apparel,1,110.0,99.0,56.0,28.78,Logistics,11.0,7.92,0.0,CUST-096,West,Seattle Outlet
+2024-02-07,RET-1106,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,13.6,Logistics,0.0,12.8,0.0,CUST-090,East,NYC Flagship
+2024-02-07,RET-1107,Wireless Headphones,Electronics,1,89.0,89.0,48.0,15.62,Payroll,0.0,7.12,0.0,CUST-108,South,Atlanta Store
+2024-02-07,RET-1108,Backpack Pro,Accessories,1,65.0,65.0,31.0,21.8,Logistics,0.0,5.2,0.0,CUST-070,East,NYC Flagship
+2024-02-07,RET-1109,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,28.87,Logistics,0.0,12.8,0.0,CUST-076,North,Chicago Hub
+2024-02-08,RET-1110,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,19.33,Marketing,16.0,11.52,0.0,CUST-089,East,NYC Flagship
+2024-02-08,RET-1111,Denim Jacket,Apparel,3,95.0,256.5,147.0,27.37,Logistics,28.5,20.52,0.0,CUST-083,South,Atlanta Store
+2024-02-08,RET-1112,Yoga Mat,Fitness,1,32.0,32.0,14.0,29.01,Logistics,0.0,2.56,0.0,CUST-046,East,NYC Flagship
+2024-02-09,RET-1113,Denim Jacket,Apparel,1,95.0,90.25,49.0,19.97,Logistics,4.75,7.22,0.0,CUST-110,West,Seattle Outlet
+2024-02-09,RET-1114,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,15.83,Payroll,0.0,25.6,0.0,CUST-003,South,Atlanta Store
+2024-02-09,RET-1115,Denim Jacket,Apparel,3,95.0,285.0,147.0,23.97,Utilities,0.0,22.8,0.0,CUST-001,East,NYC Flagship
+2024-02-10,RET-1116,Smart Watch,Electronics,1,199.0,189.05,118.0,24.41,Marketing,9.95,15.12,0.0,CUST-105,East,NYC Flagship
+2024-02-10,RET-1117,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,31.26,Logistics,11.25,17.1,0.0,CUST-075,West,Seattle Outlet
+2024-02-10,RET-1118,Yoga Mat,Fitness,2,32.0,64.0,28.0,20.8,Rent,0.0,5.12,0.0,CUST-078,West,Seattle Outlet
+2024-02-11,RET-1119,Backpack Pro,Accessories,2,65.0,117.0,62.0,17.76,Logistics,13.0,9.36,0.0,CUST-088,South,Atlanta Store
+2024-02-11,RET-1120,Backpack Pro,Accessories,2,65.0,130.0,62.0,12.82,Utilities,0.0,10.4,0.0,CUST-093,East,NYC Flagship
+2024-02-11,RET-1121,Backpack Pro,Accessories,2,65.0,117.0,62.0,31.56,Payroll,13.0,9.36,0.0,CUST-049,West,Seattle Outlet
+2024-02-12,RET-1122,Yoga Mat,Fitness,2,32.0,64.0,28.0,30.49,Utilities,0.0,5.12,0.0,CUST-053,North,Chicago Hub
+2024-02-12,RET-1123,Yoga Mat,Fitness,1,32.0,32.0,14.0,14.19,Payroll,0.0,2.56,0.0,CUST-111,North,Chicago Hub
+2024-02-13,RET-1124,Yoga Mat,Fitness,2,32.0,57.6,28.0,26.79,Payroll,6.4,4.61,0.0,CUST-096,East,NYC Flagship
+2024-02-13,RET-1125,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,29.16,Utilities,0.0,6.0,0.0,CUST-001,West,Seattle Outlet
+2024-02-13,RET-1126,Backpack Pro,Accessories,2,65.0,123.5,62.0,20.03,Marketing,6.5,9.88,12.35,CUST-107,South,Atlanta Store
+2024-02-13,RET-1127,Denim Jacket,Apparel,2,95.0,190.0,98.0,18.96,Marketing,0.0,15.2,0.0,CUST-102,South,Atlanta Store
+2024-02-14,RET-1128,Smart Watch,Electronics,2,199.0,398.0,236.0,29.73,Payroll,0.0,31.84,0.0,CUST-104,East,NYC Flagship
+2024-02-14,RET-1129,Running Shoes,Apparel,2,110.0,209.0,112.0,28.15,Payroll,11.0,16.72,0.0,CUST-064,North,Chicago Hub
+2024-02-14,RET-1130,Backpack Pro,Accessories,2,65.0,117.0,62.0,23.5,Utilities,13.0,9.36,0.0,CUST-023,South,Atlanta Store
+2024-02-14,RET-1131,Backpack Pro,Accessories,3,65.0,185.25,93.0,30.31,Utilities,9.75,14.82,0.0,CUST-027,East,NYC Flagship
+2024-02-15,RET-1132,Smart Watch,Electronics,1,199.0,199.0,118.0,16.04,Utilities,0.0,15.92,0.0,CUST-003,North,Chicago Hub
+2024-02-15,RET-1133,Smart Watch,Electronics,1,199.0,189.05,118.0,20.41,Logistics,9.95,15.12,0.0,CUST-115,West,Seattle Outlet
+2024-02-15,RET-1134,Backpack Pro,Accessories,3,65.0,185.25,93.0,29.94,Payroll,9.75,14.82,0.0,CUST-028,East,NYC Flagship
+2024-02-16,RET-1135,Smart Watch,Electronics,3,199.0,597.0,354.0,23.81,Utilities,0.0,47.76,0.0,CUST-074,West,Seattle Outlet
+2024-02-16,RET-1136,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,15.11,Payroll,16.0,11.52,0.0,CUST-042,South,Atlanta Store
+2024-02-16,RET-1137,Yoga Mat,Fitness,1,32.0,32.0,14.0,27.68,Utilities,0.0,2.56,0.0,CUST-076,South,Atlanta Store
+2024-02-17,RET-1138,Yoga Mat,Fitness,2,32.0,57.6,28.0,28.29,Marketing,6.4,4.61,0.0,CUST-108,West,Seattle Outlet
+2024-02-17,RET-1139,Smart Watch,Electronics,3,199.0,597.0,354.0,14.04,Utilities,0.0,47.76,0.0,CUST-078,South,Atlanta Store
+2024-02-17,RET-1140,Smart Watch,Electronics,3,199.0,567.15,354.0,12.72,Logistics,29.85,45.37,0.0,CUST-115,West,Seattle Outlet
+2024-02-18,RET-1141,Wireless Headphones,Electronics,2,89.0,178.0,96.0,21.1,Payroll,0.0,14.24,0.0,CUST-032,North,Chicago Hub
+2024-02-18,RET-1142,Denim Jacket,Apparel,3,95.0,285.0,147.0,19.69,Rent,0.0,22.8,0.0,CUST-093,South,Atlanta Store
+2024-02-18,RET-1143,Wireless Headphones,Electronics,3,89.0,267.0,144.0,19.88,Payroll,0.0,21.36,0.0,CUST-028,East,NYC Flagship
+2024-02-18,RET-1144,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,12.02,Rent,0.0,6.0,0.0,CUST-014,North,Chicago Hub
+2024-02-19,RET-1145,Smart Watch,Electronics,1,199.0,199.0,118.0,27.61,Utilities,0.0,15.92,0.0,CUST-101,North,Chicago Hub
+2024-02-19,RET-1146,Denim Jacket,Apparel,1,95.0,95.0,49.0,21.6,Logistics,0.0,7.6,0.0,CUST-082,North,Chicago Hub
+2024-02-19,RET-1147,Smart Watch,Electronics,1,199.0,199.0,118.0,12.97,Utilities,0.0,15.92,0.0,CUST-055,East,NYC Flagship
+2024-02-20,RET-1148,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,30.38,Rent,8.0,12.16,0.0,CUST-011,North,Chicago Hub
+2024-02-20,RET-1149,Wireless Headphones,Electronics,3,89.0,240.3,144.0,24.4,Rent,26.7,19.22,0.0,CUST-057,North,Chicago Hub
+2024-02-20,RET-1150,Running Shoes,Apparel,1,110.0,110.0,56.0,12.09,Utilities,0.0,8.8,0.0,CUST-034,East,NYC Flagship
+2024-02-20,RET-1151,Yoga Mat,Fitness,2,32.0,64.0,28.0,29.11,Rent,0.0,5.12,0.0,CUST-035,East,NYC Flagship
+2024-02-21,RET-1152,Running Shoes,Apparel,3,110.0,330.0,168.0,31.69,Rent,0.0,26.4,0.0,CUST-044,East,NYC Flagship
+2024-02-21,RET-1153,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,24.01,Payroll,0.0,38.4,0.0,CUST-026,North,Chicago Hub
+2024-02-22,RET-1154,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,18.93,Rent,15.0,10.8,13.5,CUST-046,South,Atlanta Store
+2024-02-22,RET-1155,Wireless Headphones,Electronics,2,89.0,169.1,96.0,26.77,Marketing,8.9,13.53,0.0,CUST-099,North,Chicago Hub
+2024-02-22,RET-1156,Smart Watch,Electronics,1,199.0,199.0,118.0,14.87,Utilities,0.0,15.92,0.0,CUST-080,West,Seattle Outlet
+2024-02-23,RET-1157,Wireless Headphones,Electronics,1,89.0,84.55,48.0,12.08,Logistics,4.45,6.76,0.0,CUST-002,West,Seattle Outlet
+2024-02-23,RET-1158,Denim Jacket,Apparel,3,95.0,270.75,147.0,29.95,Rent,14.25,21.66,0.0,CUST-105,East,NYC Flagship
+2024-02-23,RET-1159,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,13.01,Utilities,7.5,11.4,0.0,CUST-071,North,Chicago Hub
+2024-02-23,RET-1160,Running Shoes,Apparel,1,110.0,104.5,56.0,12.36,Rent,5.5,8.36,0.0,CUST-071,South,Atlanta Store
+2024-02-24,RET-1161,Running Shoes,Apparel,3,110.0,297.0,168.0,23.07,Payroll,33.0,23.76,0.0,CUST-063,West,Seattle Outlet
+2024-02-24,RET-1162,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,27.17,Marketing,11.25,17.1,0.0,CUST-086,East,NYC Flagship
+2024-02-25,RET-1163,Running Shoes,Apparel,2,110.0,209.0,112.0,27.92,Payroll,11.0,16.72,20.9,CUST-062,West,Seattle Outlet
+2024-02-25,RET-1164,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,19.9,Rent,0.0,12.0,0.0,CUST-082,West,Seattle Outlet
+2024-02-25,RET-1165,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,15.99,Logistics,7.5,5.4,0.0,CUST-103,South,Atlanta Store
+2024-02-25,RET-1166,Backpack Pro,Accessories,3,65.0,195.0,93.0,26.67,Marketing,0.0,15.6,0.0,CUST-105,North,Chicago Hub
+2024-02-26,RET-1167,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,27.66,Marketing,0.0,6.0,0.0,CUST-114,East,NYC Flagship
+2024-02-26,RET-1168,Denim Jacket,Apparel,1,95.0,85.5,49.0,27.96,Logistics,9.5,6.84,0.0,CUST-060,North,Chicago Hub
+2024-02-26,RET-1169,Wireless Headphones,Electronics,1,89.0,89.0,48.0,31.58,Marketing,0.0,7.12,8.9,CUST-118,North,Chicago Hub
+2024-02-27,RET-1170,Yoga Mat,Fitness,2,32.0,57.6,28.0,18.38,Payroll,6.4,4.61,0.0,CUST-073,West,Seattle Outlet
+2024-02-27,RET-1171,Denim Jacket,Apparel,2,95.0,190.0,98.0,30.71,Utilities,0.0,15.2,0.0,CUST-056,South,Atlanta Store
+2024-02-27,RET-1172,Wireless Headphones,Electronics,1,89.0,89.0,48.0,14.62,Payroll,0.0,7.12,0.0,CUST-020,South,Atlanta Store
+2024-02-28,RET-1173,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,13.98,Logistics,0.0,12.8,0.0,CUST-057,South,Atlanta Store
+2024-02-28,RET-1174,Yoga Mat,Fitness,2,32.0,64.0,28.0,15.72,Payroll,0.0,5.12,0.0,CUST-057,West,Seattle Outlet
+2024-02-29,RET-1175,Wireless Headphones,Electronics,1,89.0,89.0,48.0,21.63,Rent,0.0,7.12,0.0,CUST-115,South,Atlanta Store
+2024-02-29,RET-1176,Running Shoes,Apparel,2,110.0,220.0,112.0,17.05,Rent,0.0,17.6,0.0,CUST-036,East,NYC Flagship
+2024-02-29,RET-1177,Smart Watch,Electronics,3,199.0,537.3,354.0,31.69,Marketing,59.7,42.98,0.0,CUST-117,South,Atlanta Store
+2024-03-01,RET-1178,Backpack Pro,Accessories,2,65.0,130.0,62.0,23.06,Rent,0.0,10.4,0.0,CUST-051,North,Chicago Hub
+2024-03-01,RET-1179,Wireless Headphones,Electronics,3,89.0,253.65,144.0,15.31,Marketing,13.35,20.29,0.0,CUST-010,West,Seattle Outlet
+2024-03-01,RET-1180,Smart Watch,Electronics,2,199.0,398.0,236.0,26.7,Logistics,0.0,31.84,0.0,CUST-089,North,Chicago Hub
+2024-03-02,RET-1181,Yoga Mat,Fitness,2,32.0,64.0,28.0,27.45,Rent,0.0,5.12,0.0,CUST-025,West,Seattle Outlet
+2024-03-02,RET-1182,Denim Jacket,Apparel,4,95.0,380.0,196.0,14.01,Payroll,0.0,30.4,0.0,CUST-032,South,Atlanta Store
+2024-03-03,RET-1183,Yoga Mat,Fitness,3,32.0,91.2,42.0,16.91,Utilities,4.8,7.3,0.0,CUST-105,North,Chicago Hub
+2024-03-03,RET-1184,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,22.62,Logistics,8.0,12.16,0.0,CUST-086,West,Seattle Outlet
+2024-03-04,RET-1185,Smart Watch,Electronics,1,199.0,199.0,118.0,29.76,Rent,0.0,15.92,0.0,CUST-093,South,Atlanta Store
+2024-03-04,RET-1186,Smart Watch,Electronics,2,199.0,398.0,236.0,22.73,Logistics,0.0,31.84,0.0,CUST-052,South,Atlanta Store
+2024-03-05,RET-1187,Running Shoes,Apparel,2,110.0,220.0,112.0,31.06,Logistics,0.0,17.6,0.0,CUST-018,North,Chicago Hub
+2024-03-05,RET-1188,Running Shoes,Apparel,2,110.0,198.0,112.0,12.6,Payroll,22.0,15.84,0.0,CUST-046,East,NYC Flagship
+2024-03-05,RET-1189,Wireless Headphones,Electronics,1,89.0,89.0,48.0,21.3,Payroll,0.0,7.12,0.0,CUST-116,West,Seattle Outlet
+2024-03-06,RET-1190,Denim Jacket,Apparel,2,95.0,190.0,98.0,28.37,Logistics,0.0,15.2,0.0,CUST-089,East,NYC Flagship
+2024-03-06,RET-1191,Smart Watch,Electronics,2,199.0,398.0,236.0,18.83,Utilities,0.0,31.84,0.0,CUST-006,West,Seattle Outlet
+2024-03-06,RET-1192,Backpack Pro,Accessories,2,65.0,117.0,62.0,27.02,Marketing,13.0,9.36,0.0,CUST-095,North,Chicago Hub
+2024-03-07,RET-1193,Running Shoes,Apparel,1,110.0,104.5,56.0,12.05,Utilities,5.5,8.36,0.0,CUST-066,West,Seattle Outlet
+2024-03-07,RET-1194,Backpack Pro,Accessories,2,65.0,117.0,62.0,14.58,Rent,13.0,9.36,0.0,CUST-052,South,Atlanta Store
+2024-03-07,RET-1195,Running Shoes,Apparel,3,110.0,330.0,168.0,18.38,Payroll,0.0,26.4,0.0,CUST-050,East,NYC Flagship
+2024-03-07,RET-1196,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,21.46,Marketing,0.0,25.6,0.0,CUST-074,South,Atlanta Store
+2024-03-08,RET-1197,Denim Jacket,Apparel,2,95.0,190.0,98.0,28.92,Utilities,0.0,15.2,0.0,CUST-005,East,NYC Flagship
+2024-03-08,RET-1198,Backpack Pro,Accessories,2,65.0,117.0,62.0,31.84,Utilities,13.0,9.36,0.0,CUST-064,South,Atlanta Store
+2024-03-08,RET-1199,Yoga Mat,Fitness,2,32.0,64.0,28.0,19.33,Marketing,0.0,5.12,0.0,CUST-088,North,Chicago Hub
+2024-03-08,RET-1200,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,22.18,Marketing,7.5,11.4,0.0,CUST-108,West,Seattle Outlet
+2024-03-09,RET-1201,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,20.8,Payroll,0.0,6.0,0.0,CUST-031,East,NYC Flagship
+2024-03-09,RET-1202,Running Shoes,Apparel,4,110.0,440.0,224.0,25.26,Marketing,0.0,35.2,0.0,CUST-037,North,Chicago Hub
+2024-03-10,RET-1203,Backpack Pro,Accessories,2,65.0,130.0,62.0,29.21,Marketing,0.0,10.4,0.0,CUST-030,West,Seattle Outlet
+2024-03-10,RET-1204,Backpack Pro,Accessories,3,65.0,195.0,93.0,14.77,Payroll,0.0,15.6,0.0,CUST-034,North,Chicago Hub
+2024-03-11,RET-1205,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,26.03,Payroll,24.0,36.48,0.0,CUST-092,West,Seattle Outlet
+2024-03-11,RET-1206,Backpack Pro,Accessories,2,65.0,123.5,62.0,18.41,Payroll,6.5,9.88,0.0,CUST-086,East,NYC Flagship
+2024-03-12,RET-1207,Denim Jacket,Apparel,2,95.0,180.5,98.0,20.0,Marketing,9.5,14.44,18.05,CUST-105,South,Atlanta Store
+2024-03-12,RET-1208,Backpack Pro,Accessories,2,65.0,130.0,62.0,29.08,Payroll,0.0,10.4,0.0,CUST-039,South,Atlanta Store
+2024-03-12,RET-1209,Yoga Mat,Fitness,2,32.0,64.0,28.0,18.68,Logistics,0.0,5.12,0.0,CUST-030,East,NYC Flagship
+2024-03-12,RET-1210,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,31.56,Rent,22.5,16.2,0.0,CUST-089,West,Seattle Outlet
+2024-03-13,RET-1211,Yoga Mat,Fitness,1,32.0,32.0,14.0,16.8,Utilities,0.0,2.56,0.0,CUST-073,West,Seattle Outlet
+2024-03-13,RET-1212,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,20.2,Payroll,0.0,25.6,0.0,CUST-035,South,Atlanta Store
+2024-03-13,RET-1213,Running Shoes,Apparel,2,110.0,220.0,112.0,12.15,Logistics,0.0,17.6,0.0,CUST-005,West,Seattle Outlet
+2024-03-13,RET-1214,Smart Watch,Electronics,2,199.0,398.0,236.0,27.49,Logistics,0.0,31.84,0.0,CUST-072,West,Seattle Outlet
+2024-03-14,RET-1215,Wireless Headphones,Electronics,2,89.0,160.2,96.0,15.08,Rent,17.8,12.82,0.0,CUST-051,South,Atlanta Store
+2024-03-14,RET-1216,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,13.39,Logistics,15.0,10.8,0.0,CUST-017,West,Seattle Outlet
+2024-03-15,RET-1217,Yoga Mat,Fitness,1,32.0,32.0,14.0,14.24,Logistics,0.0,2.56,0.0,CUST-085,South,Atlanta Store
+2024-03-15,RET-1218,Yoga Mat,Fitness,2,32.0,64.0,28.0,22.02,Utilities,0.0,5.12,0.0,CUST-036,North,Chicago Hub
+2024-03-15,RET-1219,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,22.33,Logistics,0.0,38.4,0.0,CUST-013,East,NYC Flagship
+2024-03-16,RET-1220,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,21.22,Rent,48.0,34.56,0.0,CUST-051,North,Chicago Hub
+2024-03-16,RET-1221,Running Shoes,Apparel,1,110.0,104.5,56.0,27.75,Marketing,5.5,8.36,0.0,CUST-100,South,Atlanta Store
+2024-03-17,RET-1222,Yoga Mat,Fitness,4,32.0,128.0,56.0,28.03,Payroll,0.0,10.24,0.0,CUST-020,South,Atlanta Store
+2024-03-17,RET-1223,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,13.92,Rent,0.0,6.0,0.0,CUST-039,West,Seattle Outlet
+2024-03-17,RET-1224,Running Shoes,Apparel,2,110.0,220.0,112.0,12.01,Rent,0.0,17.6,0.0,CUST-011,East,NYC Flagship
+2024-03-17,RET-1225,Coffee Maker,Home & Kitchen,4,75.0,300.0,164.0,28.46,Rent,0.0,24.0,0.0,CUST-041,West,Seattle Outlet
+2024-03-18,RET-1226,Wireless Headphones,Electronics,1,89.0,80.1,48.0,22.78,Utilities,8.9,6.41,0.0,CUST-098,North,Chicago Hub
+2024-03-18,RET-1227,Wireless Headphones,Electronics,1,89.0,89.0,48.0,17.15,Payroll,0.0,7.12,0.0,CUST-090,South,Atlanta Store
+2024-03-19,RET-1228,Denim Jacket,Apparel,2,95.0,180.5,98.0,16.38,Utilities,9.5,14.44,0.0,CUST-075,West,Seattle Outlet
+2024-03-19,RET-1229,Running Shoes,Apparel,2,110.0,198.0,112.0,15.53,Rent,22.0,15.84,0.0,CUST-020,West,Seattle Outlet
+2024-03-20,RET-1230,Wireless Headphones,Electronics,3,89.0,267.0,144.0,14.74,Logistics,0.0,21.36,0.0,CUST-078,North,Chicago Hub
+2024-03-20,RET-1231,Running Shoes,Apparel,2,110.0,220.0,112.0,31.51,Logistics,0.0,17.6,0.0,CUST-104,West,Seattle Outlet
+2024-03-21,RET-1232,Running Shoes,Apparel,2,110.0,220.0,112.0,26.69,Marketing,0.0,17.6,0.0,CUST-001,North,Chicago Hub
+2024-03-21,RET-1233,Denim Jacket,Apparel,2,95.0,190.0,98.0,12.53,Logistics,0.0,15.2,0.0,CUST-064,East,NYC Flagship
+2024-03-21,RET-1234,Wireless Headphones,Electronics,3,89.0,267.0,144.0,20.37,Utilities,0.0,21.36,0.0,CUST-031,East,NYC Flagship
+2024-03-22,RET-1235,Wireless Headphones,Electronics,3,89.0,253.65,144.0,17.41,Rent,13.35,20.29,0.0,CUST-063,South,Atlanta Store
+2024-03-22,RET-1236,Running Shoes,Apparel,2,110.0,209.0,112.0,13.32,Payroll,11.0,16.72,0.0,CUST-001,South,Atlanta Store
+2024-03-22,RET-1237,Wireless Headphones,Electronics,1,89.0,80.1,48.0,15.44,Logistics,8.9,6.41,0.0,CUST-106,East,NYC Flagship
+2024-03-22,RET-1238,Wireless Headphones,Electronics,2,89.0,178.0,96.0,13.19,Payroll,0.0,14.24,0.0,CUST-026,West,Seattle Outlet
+2024-03-23,RET-1239,Denim Jacket,Apparel,2,95.0,190.0,98.0,13.98,Marketing,0.0,15.2,0.0,CUST-050,North,Chicago Hub
+2024-03-23,RET-1240,Running Shoes,Apparel,1,110.0,104.5,56.0,29.21,Rent,5.5,8.36,0.0,CUST-022,South,Atlanta Store
+2024-03-23,RET-1241,Smart Watch,Electronics,2,199.0,398.0,236.0,17.3,Rent,0.0,31.84,0.0,CUST-111,South,Atlanta Store
+2024-03-24,RET-1242,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,14.0,Marketing,7.5,5.4,0.0,CUST-013,West,Seattle Outlet
+2024-03-24,RET-1243,Wireless Headphones,Electronics,1,89.0,84.55,48.0,29.05,Logistics,4.45,6.76,0.0,CUST-090,South,Atlanta Store
+2024-03-24,RET-1244,Wireless Headphones,Electronics,4,89.0,338.2,192.0,12.88,Payroll,17.8,27.06,0.0,CUST-048,East,NYC Flagship
+2024-03-25,RET-1245,Smart Watch,Electronics,2,199.0,398.0,236.0,15.41,Utilities,0.0,31.84,0.0,CUST-096,West,Seattle Outlet
+2024-03-25,RET-1246,Backpack Pro,Accessories,2,65.0,123.5,62.0,19.61,Utilities,6.5,9.88,0.0,CUST-096,South,Atlanta Store
+2024-03-26,RET-1247,Yoga Mat,Fitness,2,32.0,64.0,28.0,15.86,Logistics,0.0,5.12,0.0,CUST-013,South,Atlanta Store
+2024-03-26,RET-1248,Yoga Mat,Fitness,3,32.0,91.2,42.0,20.17,Utilities,4.8,7.3,0.0,CUST-052,North,Chicago Hub
+2024-03-26,RET-1249,Yoga Mat,Fitness,2,32.0,57.6,28.0,19.83,Marketing,6.4,4.61,0.0,CUST-040,South,Atlanta Store
+2024-03-27,RET-1250,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,23.09,Utilities,0.0,18.0,0.0,CUST-045,East,NYC Flagship
+2024-03-27,RET-1251,Smart Watch,Electronics,3,199.0,597.0,354.0,15.32,Payroll,0.0,47.76,0.0,CUST-060,South,Atlanta Store
+2024-03-28,RET-1252,Backpack Pro,Accessories,2,65.0,130.0,62.0,27.11,Utilities,0.0,10.4,0.0,CUST-031,West,Seattle Outlet
+2024-03-28,RET-1253,Denim Jacket,Apparel,3,95.0,256.5,147.0,25.38,Logistics,28.5,20.52,0.0,CUST-007,West,Seattle Outlet
+2024-03-28,RET-1254,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,23.58,Logistics,0.0,38.4,0.0,CUST-001,West,Seattle Outlet
+2024-03-28,RET-1255,Denim Jacket,Apparel,1,95.0,90.25,49.0,12.53,Payroll,4.75,7.22,0.0,CUST-089,West,Seattle Outlet
+2024-03-29,RET-1256,Yoga Mat,Fitness,1,32.0,32.0,14.0,27.73,Utilities,0.0,2.56,3.2,CUST-112,South,Atlanta Store
+2024-03-29,RET-1257,Smart Watch,Electronics,3,199.0,537.3,354.0,17.41,Payroll,59.7,42.98,0.0,CUST-080,West,Seattle Outlet
+2024-03-30,RET-1258,Coffee Maker,Home & Kitchen,4,75.0,300.0,164.0,31.31,Rent,0.0,24.0,0.0,CUST-115,North,Chicago Hub
+2024-03-30,RET-1259,Yoga Mat,Fitness,4,32.0,128.0,56.0,29.56,Utilities,0.0,10.24,0.0,CUST-045,West,Seattle Outlet
+2024-03-31,RET-1260,Wireless Headphones,Electronics,2,89.0,169.1,96.0,31.64,Utilities,8.9,13.53,0.0,CUST-087,West,Seattle Outlet
+2024-03-31,RET-1261,Denim Jacket,Apparel,4,95.0,342.0,196.0,14.37,Payroll,38.0,27.36,0.0,CUST-105,South,Atlanta Store
+2024-04-01,RET-1262,Running Shoes,Apparel,3,110.0,330.0,168.0,29.49,Rent,0.0,26.4,0.0,CUST-003,North,Chicago Hub
+2024-04-01,RET-1263,Backpack Pro,Accessories,2,65.0,130.0,62.0,15.27,Marketing,0.0,10.4,0.0,CUST-080,East,NYC Flagship
+2024-04-01,RET-1264,Wireless Headphones,Electronics,2,89.0,169.1,96.0,21.23,Logistics,8.9,13.53,0.0,CUST-063,West,Seattle Outlet
+2024-04-01,RET-1265,Backpack Pro,Accessories,1,65.0,65.0,31.0,18.88,Rent,0.0,5.2,0.0,CUST-012,South,Atlanta Store
+2024-04-02,RET-1266,Backpack Pro,Accessories,1,65.0,65.0,31.0,13.61,Logistics,0.0,5.2,0.0,CUST-070,South,Atlanta Store
+2024-04-02,RET-1267,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,20.62,Marketing,48.0,34.56,0.0,CUST-044,West,Seattle Outlet
+2024-04-02,RET-1268,Wireless Headphones,Electronics,1,89.0,89.0,48.0,12.81,Logistics,0.0,7.12,0.0,CUST-025,East,NYC Flagship
+2024-04-03,RET-1269,Denim Jacket,Apparel,2,95.0,171.0,98.0,30.72,Marketing,19.0,13.68,0.0,CUST-100,East,NYC Flagship
+2024-04-03,RET-1270,Backpack Pro,Accessories,1,65.0,65.0,31.0,15.12,Marketing,0.0,5.2,0.0,CUST-064,South,Atlanta Store
+2024-04-03,RET-1271,Wireless Headphones,Electronics,3,89.0,253.65,144.0,20.9,Logistics,13.35,20.29,0.0,CUST-008,West,Seattle Outlet
+2024-04-03,RET-1272,Running Shoes,Apparel,3,110.0,330.0,168.0,17.72,Rent,0.0,26.4,0.0,CUST-115,South,Atlanta Store
+2024-04-04,RET-1273,Wireless Headphones,Electronics,2,89.0,178.0,96.0,31.52,Marketing,0.0,14.24,0.0,CUST-074,West,Seattle Outlet
+2024-04-04,RET-1274,Yoga Mat,Fitness,2,32.0,60.8,28.0,22.91,Rent,3.2,4.86,0.0,CUST-047,West,Seattle Outlet
+2024-04-05,RET-1275,Backpack Pro,Accessories,3,65.0,175.5,93.0,21.66,Utilities,19.5,14.04,0.0,CUST-055,North,Chicago Hub
+2024-04-05,RET-1276,Yoga Mat,Fitness,2,32.0,64.0,28.0,13.8,Marketing,0.0,5.12,0.0,CUST-010,South,Atlanta Store
+2024-04-05,RET-1277,Denim Jacket,Apparel,3,95.0,285.0,147.0,24.24,Rent,0.0,22.8,0.0,CUST-005,East,NYC Flagship
+2024-04-06,RET-1278,Running Shoes,Apparel,4,110.0,440.0,224.0,22.32,Logistics,0.0,35.2,0.0,CUST-080,North,Chicago Hub
+2024-04-06,RET-1279,Backpack Pro,Accessories,4,65.0,260.0,124.0,15.07,Payroll,0.0,20.8,0.0,CUST-112,West,Seattle Outlet
+2024-04-07,RET-1280,Running Shoes,Apparel,1,110.0,104.5,56.0,22.74,Marketing,5.5,8.36,0.0,CUST-075,North,Chicago Hub
+2024-04-07,RET-1281,Yoga Mat,Fitness,1,32.0,28.8,14.0,29.28,Marketing,3.2,2.3,0.0,CUST-113,East,NYC Flagship
+2024-04-08,RET-1282,Smart Watch,Electronics,1,199.0,199.0,118.0,30.91,Payroll,0.0,15.92,0.0,CUST-102,North,Chicago Hub
+2024-04-08,RET-1283,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,18.41,Utilities,0.0,12.0,0.0,CUST-023,West,Seattle Outlet
+2024-04-09,RET-1284,Running Shoes,Apparel,2,110.0,220.0,112.0,26.44,Logistics,0.0,17.6,0.0,CUST-021,North,Chicago Hub
+2024-04-09,RET-1285,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,21.95,Utilities,0.0,38.4,0.0,CUST-062,West,Seattle Outlet
+2024-04-09,RET-1286,Wireless Headphones,Electronics,2,89.0,178.0,96.0,21.73,Utilities,0.0,14.24,0.0,CUST-057,West,Seattle Outlet
+2024-04-10,RET-1287,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,24.75,Utilities,11.25,17.1,0.0,CUST-073,North,Chicago Hub
+2024-04-10,RET-1288,Wireless Headphones,Electronics,2,89.0,178.0,96.0,21.51,Utilities,0.0,14.24,0.0,CUST-086,West,Seattle Outlet
+2024-04-10,RET-1289,Wireless Headphones,Electronics,3,89.0,253.65,144.0,20.56,Marketing,13.35,20.29,0.0,CUST-055,West,Seattle Outlet
+2024-04-10,RET-1290,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,25.25,Marketing,16.0,11.52,0.0,CUST-093,West,Seattle Outlet
+2024-04-11,RET-1291,Backpack Pro,Accessories,3,65.0,195.0,93.0,28.24,Payroll,0.0,15.6,0.0,CUST-061,East,NYC Flagship
+2024-04-11,RET-1292,Wireless Headphones,Electronics,2,89.0,178.0,96.0,26.9,Payroll,0.0,14.24,0.0,CUST-016,South,Atlanta Store
+2024-04-11,RET-1293,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,29.89,Marketing,3.75,5.7,0.0,CUST-033,South,Atlanta Store
+2024-04-11,RET-1294,Denim Jacket,Apparel,1,95.0,85.5,49.0,15.95,Payroll,9.5,6.84,0.0,CUST-035,North,Chicago Hub
+2024-04-12,RET-1295,Denim Jacket,Apparel,1,95.0,90.25,49.0,15.5,Marketing,4.75,7.22,0.0,CUST-090,West,Seattle Outlet
+2024-04-12,RET-1296,Smart Watch,Electronics,3,199.0,537.3,354.0,18.17,Rent,59.7,42.98,0.0,CUST-046,South,Atlanta Store
+2024-04-13,RET-1297,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,21.62,Payroll,24.0,36.48,0.0,CUST-094,West,Seattle Outlet
+2024-04-13,RET-1298,Denim Jacket,Apparel,3,95.0,256.5,147.0,28.41,Payroll,28.5,20.52,0.0,CUST-029,North,Chicago Hub
+2024-04-14,RET-1299,Smart Watch,Electronics,1,199.0,199.0,118.0,16.82,Utilities,0.0,15.92,0.0,CUST-109,North,Chicago Hub
+2024-04-14,RET-1300,Yoga Mat,Fitness,1,32.0,32.0,14.0,20.78,Payroll,0.0,2.56,0.0,CUST-084,South,Atlanta Store
+2024-04-14,RET-1301,Smart Watch,Electronics,4,199.0,716.4,472.0,30.6,Payroll,79.6,57.31,0.0,CUST-044,South,Atlanta Store
+2024-04-15,RET-1302,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,24.27,Utilities,32.0,23.04,0.0,CUST-106,North,Chicago Hub
+2024-04-15,RET-1303,Yoga Mat,Fitness,3,32.0,86.4,42.0,13.62,Marketing,9.6,6.91,0.0,CUST-002,East,NYC Flagship
+2024-04-15,RET-1304,Denim Jacket,Apparel,2,95.0,190.0,98.0,23.36,Marketing,0.0,15.2,0.0,CUST-066,South,Atlanta Store
+2024-04-16,RET-1305,Yoga Mat,Fitness,3,32.0,91.2,42.0,28.96,Payroll,4.8,7.3,0.0,CUST-092,North,Chicago Hub
+2024-04-16,RET-1306,Backpack Pro,Accessories,2,65.0,130.0,62.0,20.03,Logistics,0.0,10.4,0.0,CUST-090,West,Seattle Outlet
+2024-04-16,RET-1307,Smart Watch,Electronics,3,199.0,567.15,354.0,23.14,Logistics,29.85,45.37,0.0,CUST-074,East,NYC Flagship
+2024-04-17,RET-1308,Running Shoes,Apparel,1,110.0,110.0,56.0,30.99,Marketing,0.0,8.8,0.0,CUST-048,North,Chicago Hub
+2024-04-17,RET-1309,Wireless Headphones,Electronics,3,89.0,253.65,144.0,15.51,Payroll,13.35,20.29,0.0,CUST-097,North,Chicago Hub
+2024-04-18,RET-1310,Smart Watch,Electronics,3,199.0,537.3,354.0,28.29,Rent,59.7,42.98,0.0,CUST-051,West,Seattle Outlet
+2024-04-18,RET-1311,Running Shoes,Apparel,3,110.0,330.0,168.0,20.6,Logistics,0.0,26.4,0.0,CUST-118,South,Atlanta Store
+2024-04-18,RET-1312,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,19.57,Marketing,15.0,10.8,0.0,CUST-088,South,Atlanta Store
+2024-04-18,RET-1313,Yoga Mat,Fitness,3,32.0,91.2,42.0,31.88,Rent,4.8,7.3,0.0,CUST-106,North,Chicago Hub
+2024-04-19,RET-1314,Running Shoes,Apparel,1,110.0,104.5,56.0,13.78,Rent,5.5,8.36,0.0,CUST-048,West,Seattle Outlet
+2024-04-19,RET-1315,Smart Watch,Electronics,2,199.0,398.0,236.0,15.91,Utilities,0.0,31.84,0.0,CUST-049,North,Chicago Hub
+2024-04-20,RET-1316,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,31.66,Marketing,11.25,17.1,0.0,CUST-020,West,Seattle Outlet
+2024-04-20,RET-1317,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,26.6,Logistics,0.0,18.0,0.0,CUST-011,South,Atlanta Store
+2024-04-20,RET-1318,Yoga Mat,Fitness,4,32.0,128.0,56.0,15.71,Utilities,0.0,10.24,0.0,CUST-049,North,Chicago Hub
+2024-04-21,RET-1319,Running Shoes,Apparel,2,110.0,198.0,112.0,28.05,Marketing,22.0,15.84,0.0,CUST-032,North,Chicago Hub
+2024-04-21,RET-1320,Denim Jacket,Apparel,2,95.0,190.0,98.0,30.88,Utilities,0.0,15.2,0.0,CUST-048,North,Chicago Hub
+2024-04-21,RET-1321,Backpack Pro,Accessories,1,65.0,58.5,31.0,12.7,Rent,6.5,4.68,0.0,CUST-020,South,Atlanta Store
+2024-04-22,RET-1322,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,29.02,Payroll,0.0,25.6,0.0,CUST-030,West,Seattle Outlet
+2024-04-22,RET-1323,Yoga Mat,Fitness,1,32.0,30.4,14.0,18.12,Rent,1.6,2.43,0.0,CUST-012,North,Chicago Hub
+2024-04-22,RET-1324,Denim Jacket,Apparel,2,95.0,180.5,98.0,30.77,Rent,9.5,14.44,0.0,CUST-013,West,Seattle Outlet
+2024-04-22,RET-1325,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,26.9,Logistics,0.0,38.4,0.0,CUST-006,South,Atlanta Store
+2024-04-23,RET-1326,Running Shoes,Apparel,2,110.0,220.0,112.0,16.77,Payroll,0.0,17.6,0.0,CUST-060,East,NYC Flagship
+2024-04-23,RET-1327,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,27.74,Logistics,16.0,24.32,0.0,CUST-109,East,NYC Flagship
+2024-04-23,RET-1328,Yoga Mat,Fitness,1,32.0,30.4,14.0,22.46,Marketing,1.6,2.43,0.0,CUST-023,West,Seattle Outlet
+2024-04-23,RET-1329,Smart Watch,Electronics,3,199.0,537.3,354.0,30.36,Rent,59.7,42.98,0.0,CUST-118,South,Atlanta Store
+2024-04-24,RET-1330,Smart Watch,Electronics,2,199.0,378.1,236.0,13.88,Utilities,19.9,30.25,0.0,CUST-072,East,NYC Flagship
+2024-04-24,RET-1331,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,19.66,Payroll,0.0,12.0,0.0,CUST-073,West,Seattle Outlet
+2024-04-24,RET-1332,Backpack Pro,Accessories,2,65.0,117.0,62.0,18.74,Payroll,13.0,9.36,0.0,CUST-029,West,Seattle Outlet
+2024-04-25,RET-1333,Smart Watch,Electronics,2,199.0,358.2,236.0,16.4,Logistics,39.8,28.66,35.82,CUST-085,West,Seattle Outlet
+2024-04-25,RET-1334,Smart Watch,Electronics,2,199.0,398.0,236.0,18.97,Logistics,0.0,31.84,0.0,CUST-103,East,NYC Flagship
+2024-04-25,RET-1335,Yoga Mat,Fitness,1,32.0,32.0,14.0,13.02,Payroll,0.0,2.56,0.0,CUST-090,West,Seattle Outlet
+2024-04-26,RET-1336,Smart Watch,Electronics,2,199.0,398.0,236.0,16.32,Marketing,0.0,31.84,0.0,CUST-066,West,Seattle Outlet
+2024-04-26,RET-1337,Denim Jacket,Apparel,2,95.0,171.0,98.0,12.54,Payroll,19.0,13.68,0.0,CUST-041,West,Seattle Outlet
+2024-04-26,RET-1338,Backpack Pro,Accessories,2,65.0,130.0,62.0,22.63,Marketing,0.0,10.4,0.0,CUST-013,East,NYC Flagship
+2024-04-27,RET-1339,Wireless Headphones,Electronics,2,89.0,169.1,96.0,29.76,Logistics,8.9,13.53,0.0,CUST-097,North,Chicago Hub
+2024-04-27,RET-1340,Wireless Headphones,Electronics,2,89.0,169.1,96.0,31.45,Rent,8.9,13.53,0.0,CUST-108,West,Seattle Outlet
+2024-04-27,RET-1341,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,16.24,Rent,0.0,51.2,0.0,CUST-011,West,Seattle Outlet
+2024-04-28,RET-1342,Wireless Headphones,Electronics,2,89.0,178.0,96.0,14.65,Logistics,0.0,14.24,0.0,CUST-063,North,Chicago Hub
+2024-04-28,RET-1343,Yoga Mat,Fitness,3,32.0,96.0,42.0,29.64,Marketing,0.0,7.68,0.0,CUST-037,East,NYC Flagship
+2024-04-29,RET-1344,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,18.92,Rent,7.5,11.4,0.0,CUST-056,West,Seattle Outlet
+2024-04-29,RET-1345,Wireless Headphones,Electronics,1,89.0,80.1,48.0,15.07,Marketing,8.9,6.41,0.0,CUST-030,South,Atlanta Store
+2024-04-29,RET-1346,Yoga Mat,Fitness,3,32.0,96.0,42.0,29.13,Logistics,0.0,7.68,0.0,CUST-010,East,NYC Flagship
+2024-04-30,RET-1347,Yoga Mat,Fitness,1,32.0,28.8,14.0,30.2,Payroll,3.2,2.3,0.0,CUST-014,South,Atlanta Store
+2024-04-30,RET-1348,Smart Watch,Electronics,3,199.0,597.0,354.0,24.44,Payroll,0.0,47.76,0.0,CUST-053,East,NYC Flagship
+2024-04-30,RET-1349,Denim Jacket,Apparel,1,95.0,85.5,49.0,25.5,Rent,9.5,6.84,0.0,CUST-067,East,NYC Flagship
+2024-04-30,RET-1350,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,13.73,Utilities,32.0,23.04,0.0,CUST-119,North,Chicago Hub
+2024-05-01,RET-1351,Smart Watch,Electronics,2,199.0,378.1,236.0,28.59,Utilities,19.9,30.25,0.0,CUST-065,West,Seattle Outlet
+2024-05-01,RET-1352,Wireless Headphones,Electronics,3,89.0,267.0,144.0,24.39,Marketing,0.0,21.36,0.0,CUST-111,West,Seattle Outlet
+2024-05-02,RET-1353,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,13.44,Marketing,11.25,17.1,0.0,CUST-049,East,NYC Flagship
+2024-05-02,RET-1354,Denim Jacket,Apparel,2,95.0,180.5,98.0,21.37,Logistics,9.5,14.44,0.0,CUST-116,South,Atlanta Store
+2024-05-02,RET-1355,Backpack Pro,Accessories,2,65.0,123.5,62.0,13.9,Rent,6.5,9.88,0.0,CUST-070,South,Atlanta Store
+2024-05-02,RET-1356,Wireless Headphones,Electronics,2,89.0,178.0,96.0,12.64,Marketing,0.0,14.24,0.0,CUST-026,South,Atlanta Store
+2024-05-03,RET-1357,Backpack Pro,Accessories,1,65.0,58.5,31.0,24.53,Rent,6.5,4.68,0.0,CUST-039,North,Chicago Hub
+2024-05-03,RET-1358,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,16.61,Payroll,0.0,12.0,0.0,CUST-108,South,Atlanta Store
+2024-05-03,RET-1359,Backpack Pro,Accessories,2,65.0,117.0,62.0,31.98,Logistics,13.0,9.36,0.0,CUST-027,North,Chicago Hub
+2024-05-04,RET-1360,Smart Watch,Electronics,2,199.0,378.1,236.0,31.87,Payroll,19.9,30.25,0.0,CUST-002,South,Atlanta Store
+2024-05-04,RET-1361,Backpack Pro,Accessories,1,65.0,65.0,31.0,30.66,Marketing,0.0,5.2,0.0,CUST-039,East,NYC Flagship
+2024-05-04,RET-1362,Running Shoes,Apparel,2,110.0,209.0,112.0,20.8,Logistics,11.0,16.72,0.0,CUST-029,East,NYC Flagship
+2024-05-04,RET-1363,Backpack Pro,Accessories,2,65.0,117.0,62.0,17.38,Logistics,13.0,9.36,0.0,CUST-005,West,Seattle Outlet
+2024-05-05,RET-1364,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,24.73,Utilities,24.0,36.48,0.0,CUST-049,North,Chicago Hub
+2024-05-05,RET-1365,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,14.54,Utilities,0.0,38.4,0.0,CUST-023,West,Seattle Outlet
+2024-05-06,RET-1366,Yoga Mat,Fitness,3,32.0,96.0,42.0,23.08,Payroll,0.0,7.68,0.0,CUST-022,South,Atlanta Store
+2024-05-06,RET-1367,Wireless Headphones,Electronics,3,89.0,267.0,144.0,17.5,Rent,0.0,21.36,0.0,CUST-082,South,Atlanta Store
+2024-05-06,RET-1368,Wireless Headphones,Electronics,1,89.0,80.1,48.0,28.98,Utilities,8.9,6.41,8.01,CUST-013,North,Chicago Hub
+2024-05-07,RET-1369,Denim Jacket,Apparel,2,95.0,190.0,98.0,13.44,Utilities,0.0,15.2,0.0,CUST-096,North,Chicago Hub
+2024-05-07,RET-1370,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,30.08,Payroll,0.0,38.4,0.0,CUST-066,North,Chicago Hub
+2024-05-08,RET-1371,Running Shoes,Apparel,3,110.0,297.0,168.0,23.99,Marketing,33.0,23.76,0.0,CUST-115,North,Chicago Hub
+2024-05-08,RET-1372,Backpack Pro,Accessories,3,65.0,185.25,93.0,19.19,Payroll,9.75,14.82,0.0,CUST-089,South,Atlanta Store
+2024-05-08,RET-1373,Running Shoes,Apparel,2,110.0,220.0,112.0,12.37,Payroll,0.0,17.6,0.0,CUST-039,North,Chicago Hub
+2024-05-08,RET-1374,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,28.21,Marketing,0.0,12.0,0.0,CUST-027,East,NYC Flagship
+2024-05-09,RET-1375,Wireless Headphones,Electronics,1,89.0,89.0,48.0,16.91,Rent,0.0,7.12,0.0,CUST-006,West,Seattle Outlet
+2024-05-09,RET-1376,Yoga Mat,Fitness,1,32.0,32.0,14.0,15.53,Rent,0.0,2.56,0.0,CUST-099,East,NYC Flagship
+2024-05-09,RET-1377,Denim Jacket,Apparel,3,95.0,285.0,147.0,12.36,Payroll,0.0,22.8,0.0,CUST-111,South,Atlanta Store
+2024-05-09,RET-1378,Denim Jacket,Apparel,3,95.0,285.0,147.0,31.4,Rent,0.0,22.8,0.0,CUST-108,East,NYC Flagship
+2024-05-10,RET-1379,Backpack Pro,Accessories,1,65.0,58.5,31.0,24.28,Rent,6.5,4.68,0.0,CUST-112,East,NYC Flagship
+2024-05-10,RET-1380,Denim Jacket,Apparel,2,95.0,180.5,98.0,26.8,Utilities,9.5,14.44,0.0,CUST-085,South,Atlanta Store
+2024-05-11,RET-1381,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,22.2,Utilities,48.0,34.56,0.0,CUST-038,North,Chicago Hub
+2024-05-11,RET-1382,Backpack Pro,Accessories,4,65.0,247.0,124.0,15.5,Payroll,13.0,19.76,0.0,CUST-027,North,Chicago Hub
+2024-05-12,RET-1383,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,29.19,Marketing,11.25,17.1,0.0,CUST-079,West,Seattle Outlet
+2024-05-12,RET-1384,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,30.53,Payroll,7.5,5.4,0.0,CUST-015,West,Seattle Outlet
+2024-05-12,RET-1385,Smart Watch,Electronics,1,199.0,189.05,118.0,13.77,Logistics,9.95,15.12,0.0,CUST-080,East,NYC Flagship
+2024-05-12,RET-1386,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,27.08,Rent,0.0,51.2,0.0,CUST-017,South,Atlanta Store
+2024-05-13,RET-1387,Denim Jacket,Apparel,2,95.0,171.0,98.0,28.85,Rent,19.0,13.68,0.0,CUST-054,North,Chicago Hub
+2024-05-13,RET-1388,Yoga Mat,Fitness,3,32.0,91.2,42.0,29.7,Marketing,4.8,7.3,0.0,CUST-059,South,Atlanta Store
+2024-05-14,RET-1389,Running Shoes,Apparel,2,110.0,220.0,112.0,17.73,Marketing,0.0,17.6,0.0,CUST-055,North,Chicago Hub
+2024-05-14,RET-1390,Running Shoes,Apparel,1,110.0,104.5,56.0,17.59,Utilities,5.5,8.36,0.0,CUST-051,South,Atlanta Store
+2024-05-15,RET-1391,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,14.17,Utilities,0.0,25.6,0.0,CUST-002,South,Atlanta Store
+2024-05-15,RET-1392,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,28.21,Rent,0.0,6.0,0.0,CUST-045,South,Atlanta Store
+2024-05-16,RET-1393,Denim Jacket,Apparel,1,95.0,95.0,49.0,18.9,Rent,0.0,7.6,0.0,CUST-102,East,NYC Flagship
+2024-05-16,RET-1394,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,12.45,Marketing,0.0,12.0,0.0,CUST-117,North,Chicago Hub
+2024-05-16,RET-1395,Denim Jacket,Apparel,1,95.0,85.5,49.0,24.65,Payroll,9.5,6.84,0.0,CUST-033,West,Seattle Outlet
+2024-05-16,RET-1396,Backpack Pro,Accessories,3,65.0,185.25,93.0,22.94,Rent,9.75,14.82,0.0,CUST-064,West,Seattle Outlet
+2024-05-17,RET-1397,Yoga Mat,Fitness,2,32.0,57.6,28.0,21.05,Rent,6.4,4.61,5.76,CUST-101,North,Chicago Hub
+2024-05-17,RET-1398,Denim Jacket,Apparel,2,95.0,190.0,98.0,21.5,Rent,0.0,15.2,0.0,CUST-016,North,Chicago Hub
+2024-05-18,RET-1399,Wireless Headphones,Electronics,3,89.0,240.3,144.0,13.81,Payroll,26.7,19.22,0.0,CUST-066,West,Seattle Outlet
+2024-05-18,RET-1400,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,17.18,Utilities,3.75,5.7,0.0,CUST-105,West,Seattle Outlet
+2024-05-19,RET-1401,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,29.11,Logistics,0.0,51.2,0.0,CUST-047,North,Chicago Hub
+2024-05-19,RET-1402,Smart Watch,Electronics,3,199.0,537.3,354.0,18.03,Rent,59.7,42.98,0.0,CUST-004,West,Seattle Outlet
+2024-05-19,RET-1403,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,15.63,Utilities,0.0,12.0,0.0,CUST-081,East,NYC Flagship
+2024-05-20,RET-1404,Smart Watch,Electronics,2,199.0,398.0,236.0,21.33,Payroll,0.0,31.84,0.0,CUST-078,South,Atlanta Store
+2024-05-20,RET-1405,Smart Watch,Electronics,1,199.0,199.0,118.0,30.0,Utilities,0.0,15.92,0.0,CUST-052,West,Seattle Outlet
+2024-05-20,RET-1406,Smart Watch,Electronics,2,199.0,378.1,236.0,16.77,Utilities,19.9,30.25,0.0,CUST-081,North,Chicago Hub
+2024-05-21,RET-1407,Smart Watch,Electronics,1,199.0,179.1,118.0,24.13,Rent,19.9,14.33,0.0,CUST-085,South,Atlanta Store
+2024-05-21,RET-1408,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,15.26,Rent,15.0,10.8,0.0,CUST-062,East,NYC Flagship
+2024-05-21,RET-1409,Yoga Mat,Fitness,2,32.0,64.0,28.0,12.28,Rent,0.0,5.12,0.0,CUST-111,West,Seattle Outlet
+2024-05-21,RET-1410,Denim Jacket,Apparel,2,95.0,190.0,98.0,16.8,Payroll,0.0,15.2,0.0,CUST-033,South,Atlanta Store
+2024-05-22,RET-1411,Wireless Headphones,Electronics,2,89.0,178.0,96.0,19.7,Rent,0.0,14.24,0.0,CUST-117,South,Atlanta Store
+2024-05-22,RET-1412,Smart Watch,Electronics,2,199.0,398.0,236.0,16.04,Rent,0.0,31.84,39.8,CUST-035,South,Atlanta Store
+2024-05-22,RET-1413,Yoga Mat,Fitness,2,32.0,64.0,28.0,22.64,Logistics,0.0,5.12,0.0,CUST-112,West,Seattle Outlet
+2024-05-22,RET-1414,Smart Watch,Electronics,1,199.0,199.0,118.0,29.91,Marketing,0.0,15.92,0.0,CUST-021,West,Seattle Outlet
+2024-05-23,RET-1415,Wireless Headphones,Electronics,3,89.0,240.3,144.0,30.58,Utilities,26.7,19.22,0.0,CUST-012,East,NYC Flagship
+2024-05-23,RET-1416,Backpack Pro,Accessories,3,65.0,175.5,93.0,25.12,Rent,19.5,14.04,0.0,CUST-005,South,Atlanta Store
+2024-05-23,RET-1417,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,29.14,Payroll,48.0,34.56,0.0,CUST-012,East,NYC Flagship
+2024-05-24,RET-1418,Smart Watch,Electronics,3,199.0,537.3,354.0,17.3,Rent,59.7,42.98,0.0,CUST-116,South,Atlanta Store
+2024-05-24,RET-1419,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,29.87,Logistics,0.0,18.0,0.0,CUST-110,South,Atlanta Store
+2024-05-24,RET-1420,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,17.15,Utilities,11.25,17.1,0.0,CUST-045,South,Atlanta Store
+2024-05-24,RET-1421,Denim Jacket,Apparel,1,95.0,85.5,49.0,20.27,Payroll,9.5,6.84,0.0,CUST-058,North,Chicago Hub
+2024-05-25,RET-1422,Backpack Pro,Accessories,2,65.0,117.0,62.0,31.35,Utilities,13.0,9.36,0.0,CUST-100,East,NYC Flagship
+2024-05-25,RET-1423,Running Shoes,Apparel,1,110.0,104.5,56.0,28.36,Payroll,5.5,8.36,0.0,CUST-070,West,Seattle Outlet
+2024-05-25,RET-1424,Smart Watch,Electronics,2,199.0,358.2,236.0,23.28,Payroll,39.8,28.66,0.0,CUST-086,North,Chicago Hub
+2024-05-25,RET-1425,Smart Watch,Electronics,1,199.0,189.05,118.0,13.35,Utilities,9.95,15.12,0.0,CUST-061,South,Atlanta Store
+2024-05-26,RET-1426,Smart Watch,Electronics,1,199.0,199.0,118.0,29.89,Rent,0.0,15.92,0.0,CUST-031,East,NYC Flagship
+2024-05-26,RET-1427,Running Shoes,Apparel,2,110.0,220.0,112.0,20.85,Utilities,0.0,17.6,0.0,CUST-057,South,Atlanta Store
+2024-05-27,RET-1428,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,29.45,Payroll,16.0,11.52,0.0,CUST-058,East,NYC Flagship
+2024-05-27,RET-1429,Yoga Mat,Fitness,3,32.0,96.0,42.0,30.59,Marketing,0.0,7.68,0.0,CUST-113,West,Seattle Outlet
+2024-05-28,RET-1430,Smart Watch,Electronics,2,199.0,378.1,236.0,15.8,Utilities,19.9,30.25,0.0,CUST-066,South,Atlanta Store
+2024-05-28,RET-1431,Backpack Pro,Accessories,3,65.0,195.0,93.0,12.78,Marketing,0.0,15.6,0.0,CUST-014,South,Atlanta Store
+2024-05-28,RET-1432,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,31.0,Marketing,8.0,12.16,0.0,CUST-106,South,Atlanta Store
+2024-05-29,RET-1433,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,19.37,Logistics,0.0,18.0,0.0,CUST-064,South,Atlanta Store
+2024-05-29,RET-1434,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,17.09,Marketing,0.0,12.0,0.0,CUST-046,West,Seattle Outlet
+2024-05-29,RET-1435,Running Shoes,Apparel,1,110.0,110.0,56.0,19.76,Payroll,0.0,8.8,0.0,CUST-042,East,NYC Flagship
+2024-05-29,RET-1436,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,23.75,Payroll,32.0,23.04,0.0,CUST-115,West,Seattle Outlet
+2024-05-30,RET-1437,Denim Jacket,Apparel,1,95.0,85.5,49.0,20.58,Marketing,9.5,6.84,0.0,CUST-118,West,Seattle Outlet
+2024-05-30,RET-1438,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,23.24,Utilities,32.0,23.04,0.0,CUST-004,West,Seattle Outlet
+2024-05-31,RET-1439,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,29.39,Utilities,24.0,36.48,0.0,CUST-075,North,Chicago Hub
+2024-05-31,RET-1440,Backpack Pro,Accessories,2,65.0,117.0,62.0,29.38,Rent,13.0,9.36,0.0,CUST-005,South,Atlanta Store
+2024-06-01,RET-1441,Denim Jacket,Apparel,3,95.0,285.0,147.0,20.4,Logistics,0.0,22.8,0.0,CUST-003,North,Chicago Hub
+2024-06-01,RET-1442,Running Shoes,Apparel,4,110.0,418.0,224.0,13.87,Marketing,22.0,33.44,0.0,CUST-059,South,Atlanta Store
+2024-06-02,RET-1443,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,31.44,Rent,0.0,51.2,0.0,CUST-085,North,Chicago Hub
+2024-06-02,RET-1444,Denim Jacket,Apparel,3,95.0,285.0,147.0,12.79,Rent,0.0,22.8,0.0,CUST-087,North,Chicago Hub
+2024-06-02,RET-1445,Denim Jacket,Apparel,1,95.0,95.0,49.0,30.98,Payroll,0.0,7.6,0.0,CUST-091,West,Seattle Outlet
+2024-06-02,RET-1446,Running Shoes,Apparel,2,110.0,220.0,112.0,18.49,Marketing,0.0,17.6,0.0,CUST-063,North,Chicago Hub
+2024-06-03,RET-1447,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,13.57,Logistics,7.5,11.4,0.0,CUST-047,East,NYC Flagship
+2024-06-03,RET-1448,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,15.49,Payroll,7.5,5.4,0.0,CUST-013,North,Chicago Hub
+2024-06-03,RET-1449,Yoga Mat,Fitness,3,32.0,91.2,42.0,13.34,Logistics,4.8,7.3,0.0,CUST-004,South,Atlanta Store
+2024-06-04,RET-1450,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,16.18,Rent,0.0,12.8,0.0,CUST-024,South,Atlanta Store
+2024-06-04,RET-1451,Running Shoes,Apparel,2,110.0,220.0,112.0,19.53,Payroll,0.0,17.6,0.0,CUST-099,South,Atlanta Store
+2024-06-04,RET-1452,Smart Watch,Electronics,1,199.0,199.0,118.0,29.36,Logistics,0.0,15.92,0.0,CUST-044,East,NYC Flagship
+2024-06-05,RET-1453,Denim Jacket,Apparel,2,95.0,190.0,98.0,26.56,Rent,0.0,15.2,0.0,CUST-113,North,Chicago Hub
+2024-06-05,RET-1454,Smart Watch,Electronics,1,199.0,199.0,118.0,28.71,Rent,0.0,15.92,0.0,CUST-009,East,NYC Flagship
+2024-06-05,RET-1455,Wireless Headphones,Electronics,2,89.0,160.2,96.0,16.69,Rent,17.8,12.82,0.0,CUST-056,North,Chicago Hub
+2024-06-06,RET-1456,Yoga Mat,Fitness,2,32.0,57.6,28.0,22.01,Logistics,6.4,4.61,0.0,CUST-118,South,Atlanta Store
+2024-06-06,RET-1457,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,21.55,Rent,7.5,5.4,0.0,CUST-106,East,NYC Flagship
+2024-06-06,RET-1458,Wireless Headphones,Electronics,2,89.0,169.1,96.0,20.37,Rent,8.9,13.53,0.0,CUST-044,West,Seattle Outlet
+2024-06-07,RET-1459,Denim Jacket,Apparel,2,95.0,190.0,98.0,17.02,Payroll,0.0,15.2,0.0,CUST-103,South,Atlanta Store
+2024-06-07,RET-1460,Smart Watch,Electronics,1,199.0,179.1,118.0,14.68,Logistics,19.9,14.33,0.0,CUST-054,North,Chicago Hub
+2024-06-07,RET-1461,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,12.17,Payroll,0.0,38.4,0.0,CUST-014,West,Seattle Outlet
+2024-06-08,RET-1462,Smart Watch,Electronics,4,199.0,716.4,472.0,26.96,Rent,79.6,57.31,0.0,CUST-009,North,Chicago Hub
+2024-06-08,RET-1463,Yoga Mat,Fitness,3,32.0,86.4,42.0,12.22,Payroll,9.6,6.91,0.0,CUST-071,South,Atlanta Store
+2024-06-09,RET-1464,Backpack Pro,Accessories,4,65.0,260.0,124.0,23.11,Rent,0.0,20.8,0.0,CUST-073,South,Atlanta Store
+2024-06-09,RET-1465,Denim Jacket,Apparel,1,95.0,90.25,49.0,28.12,Marketing,4.75,7.22,0.0,CUST-025,West,Seattle Outlet
+2024-06-10,RET-1466,Denim Jacket,Apparel,2,95.0,190.0,98.0,30.64,Utilities,0.0,15.2,0.0,CUST-082,East,NYC Flagship
+2024-06-10,RET-1467,Backpack Pro,Accessories,3,65.0,195.0,93.0,21.74,Payroll,0.0,15.6,0.0,CUST-013,South,Atlanta Store
+2024-06-11,RET-1468,Running Shoes,Apparel,3,110.0,330.0,168.0,14.48,Rent,0.0,26.4,0.0,CUST-012,East,NYC Flagship
+2024-06-11,RET-1469,Running Shoes,Apparel,3,110.0,297.0,168.0,26.51,Rent,33.0,23.76,0.0,CUST-013,West,Seattle Outlet
+2024-06-11,RET-1470,Wireless Headphones,Electronics,1,89.0,80.1,48.0,28.56,Marketing,8.9,6.41,0.0,CUST-107,East,NYC Flagship
+2024-06-12,RET-1471,Backpack Pro,Accessories,2,65.0,130.0,62.0,31.14,Rent,0.0,10.4,0.0,CUST-070,South,Atlanta Store
+2024-06-12,RET-1472,Running Shoes,Apparel,2,110.0,220.0,112.0,31.95,Utilities,0.0,17.6,0.0,CUST-020,South,Atlanta Store
+2024-06-12,RET-1473,Wireless Headphones,Electronics,1,89.0,84.55,48.0,23.43,Rent,4.45,6.76,0.0,CUST-006,East,NYC Flagship
+2024-06-12,RET-1474,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,25.15,Marketing,7.5,11.4,0.0,CUST-086,West,Seattle Outlet
+2024-06-13,RET-1475,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,24.12,Marketing,32.0,23.04,0.0,CUST-093,West,Seattle Outlet
+2024-06-13,RET-1476,Wireless Headphones,Electronics,1,89.0,80.1,48.0,25.58,Utilities,8.9,6.41,0.0,CUST-040,South,Atlanta Store
+2024-06-14,RET-1477,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,28.55,Payroll,0.0,12.0,0.0,CUST-071,North,Chicago Hub
+2024-06-14,RET-1478,Backpack Pro,Accessories,2,65.0,130.0,62.0,29.28,Rent,0.0,10.4,0.0,CUST-087,South,Atlanta Store
+2024-06-15,RET-1479,Denim Jacket,Apparel,2,95.0,190.0,98.0,15.86,Rent,0.0,15.2,0.0,CUST-020,South,Atlanta Store
+2024-06-15,RET-1480,Smart Watch,Electronics,4,199.0,796.0,472.0,14.12,Utilities,0.0,63.68,0.0,CUST-027,West,Seattle Outlet
+2024-06-15,RET-1481,Smart Watch,Electronics,1,199.0,179.1,118.0,28.05,Payroll,19.9,14.33,0.0,CUST-069,West,Seattle Outlet
+2024-06-16,RET-1482,Backpack Pro,Accessories,3,65.0,175.5,93.0,13.02,Logistics,19.5,14.04,0.0,CUST-110,West,Seattle Outlet
+2024-06-16,RET-1483,Backpack Pro,Accessories,4,65.0,247.0,124.0,16.23,Marketing,13.0,19.76,0.0,CUST-098,East,NYC Flagship
+2024-06-17,RET-1484,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,28.58,Marketing,3.75,5.7,0.0,CUST-086,North,Chicago Hub
+2024-06-17,RET-1485,Smart Watch,Electronics,3,199.0,567.15,354.0,22.65,Logistics,29.85,45.37,0.0,CUST-093,North,Chicago Hub
+2024-06-17,RET-1486,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,13.94,Utilities,24.0,36.48,0.0,CUST-084,South,Atlanta Store
+2024-06-17,RET-1487,Running Shoes,Apparel,2,110.0,220.0,112.0,22.97,Rent,0.0,17.6,0.0,CUST-119,West,Seattle Outlet
+2024-06-18,RET-1488,Smart Watch,Electronics,1,199.0,189.05,118.0,24.52,Payroll,9.95,15.12,0.0,CUST-109,South,Atlanta Store
+2024-06-18,RET-1489,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,28.58,Payroll,7.5,5.4,0.0,CUST-076,West,Seattle Outlet
+2024-06-19,RET-1490,Denim Jacket,Apparel,2,95.0,180.5,98.0,31.16,Marketing,9.5,14.44,18.05,CUST-109,East,NYC Flagship
+2024-06-19,RET-1491,Denim Jacket,Apparel,1,95.0,95.0,49.0,22.19,Payroll,0.0,7.6,9.5,CUST-038,West,Seattle Outlet
+2024-06-19,RET-1492,Denim Jacket,Apparel,1,95.0,90.25,49.0,22.55,Payroll,4.75,7.22,0.0,CUST-106,South,Atlanta Store
+2024-06-20,RET-1493,Wireless Headphones,Electronics,3,89.0,267.0,144.0,17.88,Utilities,0.0,21.36,0.0,CUST-065,South,Atlanta Store
+2024-06-20,RET-1494,Running Shoes,Apparel,2,110.0,209.0,112.0,17.7,Utilities,11.0,16.72,0.0,CUST-083,North,Chicago Hub
+2024-06-20,RET-1495,Backpack Pro,Accessories,1,65.0,65.0,31.0,12.62,Logistics,0.0,5.2,0.0,CUST-074,North,Chicago Hub
+2024-06-21,RET-1496,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,19.92,Utilities,0.0,12.8,0.0,CUST-057,East,NYC Flagship
+2024-06-21,RET-1497,Wireless Headphones,Electronics,2,89.0,178.0,96.0,12.32,Marketing,0.0,14.24,0.0,CUST-079,North,Chicago Hub
+2024-06-21,RET-1498,Denim Jacket,Apparel,2,95.0,190.0,98.0,24.4,Logistics,0.0,15.2,0.0,CUST-032,West,Seattle Outlet
+2024-06-22,RET-1499,Yoga Mat,Fitness,4,32.0,128.0,56.0,12.52,Payroll,0.0,10.24,0.0,CUST-100,West,Seattle Outlet
+2024-06-22,RET-1500,Smart Watch,Electronics,1,199.0,199.0,118.0,20.91,Logistics,0.0,15.92,19.9,CUST-040,East,NYC Flagship
+2024-06-22,RET-1501,Running Shoes,Apparel,1,110.0,110.0,56.0,27.35,Marketing,0.0,8.8,0.0,CUST-107,North,Chicago Hub
+2024-06-22,RET-1502,Yoga Mat,Fitness,3,32.0,96.0,42.0,30.27,Utilities,0.0,7.68,0.0,CUST-011,West,Seattle Outlet
+2024-06-23,RET-1503,Coffee Maker,Home & Kitchen,4,75.0,285.0,164.0,25.35,Logistics,15.0,22.8,0.0,CUST-063,West,Seattle Outlet
+2024-06-23,RET-1504,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,24.28,Rent,0.0,18.0,0.0,CUST-096,West,Seattle Outlet
+2024-06-23,RET-1505,Running Shoes,Apparel,4,110.0,440.0,224.0,28.39,Payroll,0.0,35.2,0.0,CUST-063,East,NYC Flagship
+2024-06-24,RET-1506,Smart Watch,Electronics,3,199.0,597.0,354.0,15.95,Payroll,0.0,47.76,0.0,CUST-103,North,Chicago Hub
+2024-06-24,RET-1507,Denim Jacket,Apparel,3,95.0,256.5,147.0,31.19,Payroll,28.5,20.52,0.0,CUST-028,West,Seattle Outlet
+2024-06-24,RET-1508,Denim Jacket,Apparel,3,95.0,270.75,147.0,23.21,Payroll,14.25,21.66,0.0,CUST-041,West,Seattle Outlet
+2024-06-25,RET-1509,Smart Watch,Electronics,2,199.0,358.2,236.0,29.76,Rent,39.8,28.66,0.0,CUST-065,North,Chicago Hub
+2024-06-25,RET-1510,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,16.19,Utilities,0.0,25.6,0.0,CUST-030,East,NYC Flagship
+2024-06-26,RET-1511,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,23.5,Payroll,3.75,5.7,0.0,CUST-103,East,NYC Flagship
+2024-06-26,RET-1512,Smart Watch,Electronics,2,199.0,358.2,236.0,27.97,Rent,39.8,28.66,0.0,CUST-080,West,Seattle Outlet
+2024-06-26,RET-1513,Running Shoes,Apparel,3,110.0,297.0,168.0,28.28,Payroll,33.0,23.76,0.0,CUST-089,North,Chicago Hub
+2024-06-26,RET-1514,Wireless Headphones,Electronics,2,89.0,160.2,96.0,23.31,Utilities,17.8,12.82,0.0,CUST-013,West,Seattle Outlet
+2024-06-27,RET-1515,Running Shoes,Apparel,2,110.0,209.0,112.0,16.92,Payroll,11.0,16.72,0.0,CUST-022,West,Seattle Outlet
+2024-06-27,RET-1516,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,23.5,Logistics,0.0,12.0,0.0,CUST-047,West,Seattle Outlet
+2024-06-27,RET-1517,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,21.44,Utilities,7.5,11.4,0.0,CUST-037,East,NYC Flagship
+2024-06-27,RET-1518,Denim Jacket,Apparel,1,95.0,95.0,49.0,26.91,Utilities,0.0,7.6,0.0,CUST-008,East,NYC Flagship
+2024-06-28,RET-1519,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,23.65,Marketing,48.0,34.56,0.0,CUST-034,East,NYC Flagship
+2024-06-28,RET-1520,Yoga Mat,Fitness,2,32.0,64.0,28.0,17.1,Utilities,0.0,5.12,0.0,CUST-061,South,Atlanta Store
+2024-06-28,RET-1521,Running Shoes,Apparel,3,110.0,330.0,168.0,31.74,Utilities,0.0,26.4,0.0,CUST-105,South,Atlanta Store
+2024-06-29,RET-1522,Running Shoes,Apparel,4,110.0,418.0,224.0,29.41,Rent,22.0,33.44,0.0,CUST-102,West,Seattle Outlet
+2024-06-29,RET-1523,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,26.19,Payroll,0.0,38.4,0.0,CUST-003,East,NYC Flagship
+2024-06-30,RET-1524,Denim Jacket,Apparel,4,95.0,380.0,196.0,24.86,Logistics,0.0,30.4,0.0,CUST-116,South,Atlanta Store
+2024-06-30,RET-1525,Wireless Headphones,Electronics,1,89.0,89.0,48.0,29.21,Logistics,0.0,7.12,0.0,CUST-027,South,Atlanta Store
+2024-06-30,RET-1526,Smart Watch,Electronics,3,199.0,537.3,354.0,23.13,Utilities,59.7,42.98,53.73,CUST-061,East,NYC Flagship
+2024-07-01,RET-1527,Yoga Mat,Fitness,2,32.0,60.8,28.0,26.82,Utilities,3.2,4.86,0.0,CUST-101,South,Atlanta Store
+2024-07-01,RET-1528,Yoga Mat,Fitness,2,32.0,64.0,28.0,12.05,Payroll,0.0,5.12,0.0,CUST-085,North,Chicago Hub
+2024-07-01,RET-1529,Smart Watch,Electronics,1,199.0,199.0,118.0,21.2,Payroll,0.0,15.92,0.0,CUST-096,East,NYC Flagship
+2024-07-01,RET-1530,Running Shoes,Apparel,1,110.0,110.0,56.0,13.86,Marketing,0.0,8.8,0.0,CUST-036,East,NYC Flagship
+2024-07-02,RET-1531,Denim Jacket,Apparel,1,95.0,85.5,49.0,27.66,Rent,9.5,6.84,0.0,CUST-025,North,Chicago Hub
+2024-07-02,RET-1532,Yoga Mat,Fitness,1,32.0,32.0,14.0,16.51,Rent,0.0,2.56,0.0,CUST-087,West,Seattle Outlet
+2024-07-02,RET-1533,Denim Jacket,Apparel,3,95.0,285.0,147.0,27.95,Logistics,0.0,22.8,0.0,CUST-104,North,Chicago Hub
+2024-07-02,RET-1534,Denim Jacket,Apparel,2,95.0,180.5,98.0,25.06,Marketing,9.5,14.44,0.0,CUST-110,East,NYC Flagship
+2024-07-03,RET-1535,Wireless Headphones,Electronics,2,89.0,178.0,96.0,20.91,Rent,0.0,14.24,0.0,CUST-011,South,Atlanta Store
+2024-07-03,RET-1536,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,27.99,Logistics,16.0,11.52,0.0,CUST-027,West,Seattle Outlet
+2024-07-03,RET-1537,Backpack Pro,Accessories,1,65.0,65.0,31.0,24.97,Marketing,0.0,5.2,0.0,CUST-067,North,Chicago Hub
+2024-07-04,RET-1538,Wireless Headphones,Electronics,2,89.0,178.0,96.0,14.07,Rent,0.0,14.24,0.0,CUST-076,East,NYC Flagship
+2024-07-04,RET-1539,Running Shoes,Apparel,2,110.0,220.0,112.0,25.74,Marketing,0.0,17.6,0.0,CUST-065,South,Atlanta Store
+2024-07-04,RET-1540,Denim Jacket,Apparel,3,95.0,285.0,147.0,13.5,Utilities,0.0,22.8,0.0,CUST-089,South,Atlanta Store
+2024-07-05,RET-1541,Backpack Pro,Accessories,3,65.0,195.0,93.0,19.07,Utilities,0.0,15.6,0.0,CUST-064,West,Seattle Outlet
+2024-07-05,RET-1542,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,13.23,Logistics,0.0,38.4,0.0,CUST-054,West,Seattle Outlet
+2024-07-06,RET-1543,Denim Jacket,Apparel,1,95.0,95.0,49.0,26.62,Marketing,0.0,7.6,0.0,CUST-022,South,Atlanta Store
+2024-07-06,RET-1544,Backpack Pro,Accessories,1,65.0,65.0,31.0,25.87,Utilities,0.0,5.2,0.0,CUST-005,North,Chicago Hub
+2024-07-06,RET-1545,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,23.93,Payroll,3.75,5.7,0.0,CUST-052,South,Atlanta Store
+2024-07-07,RET-1546,Backpack Pro,Accessories,4,65.0,247.0,124.0,31.12,Marketing,13.0,19.76,0.0,CUST-116,South,Atlanta Store
+2024-07-07,RET-1547,Backpack Pro,Accessories,4,65.0,260.0,124.0,28.25,Utilities,0.0,20.8,0.0,CUST-063,East,NYC Flagship
+2024-07-08,RET-1548,Running Shoes,Apparel,1,110.0,110.0,56.0,28.53,Marketing,0.0,8.8,0.0,CUST-082,West,Seattle Outlet
+2024-07-08,RET-1549,Smart Watch,Electronics,2,199.0,378.1,236.0,19.43,Marketing,19.9,30.25,0.0,CUST-006,West,Seattle Outlet
+2024-07-08,RET-1550,Running Shoes,Apparel,3,110.0,330.0,168.0,16.91,Marketing,0.0,26.4,0.0,CUST-025,South,Atlanta Store
+2024-07-08,RET-1551,Smart Watch,Electronics,2,199.0,398.0,236.0,27.35,Marketing,0.0,31.84,0.0,CUST-045,West,Seattle Outlet
+2024-07-09,RET-1552,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,27.16,Logistics,0.0,12.0,0.0,CUST-033,South,Atlanta Store
+2024-07-09,RET-1553,Backpack Pro,Accessories,2,65.0,117.0,62.0,21.16,Utilities,13.0,9.36,0.0,CUST-117,East,NYC Flagship
+2024-07-09,RET-1554,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,20.3,Payroll,0.0,12.0,0.0,CUST-100,East,NYC Flagship
+2024-07-10,RET-1555,Yoga Mat,Fitness,2,32.0,60.8,28.0,12.72,Marketing,3.2,4.86,0.0,CUST-074,East,NYC Flagship
+2024-07-10,RET-1556,Backpack Pro,Accessories,2,65.0,130.0,62.0,14.37,Logistics,0.0,10.4,0.0,CUST-026,North,Chicago Hub
+2024-07-11,RET-1557,Smart Watch,Electronics,1,199.0,199.0,118.0,15.24,Utilities,0.0,15.92,19.9,CUST-024,South,Atlanta Store
+2024-07-11,RET-1558,Wireless Headphones,Electronics,2,89.0,178.0,96.0,16.44,Payroll,0.0,14.24,0.0,CUST-049,East,NYC Flagship
+2024-07-12,RET-1559,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,14.93,Logistics,0.0,18.0,0.0,CUST-117,South,Atlanta Store
+2024-07-12,RET-1560,Denim Jacket,Apparel,2,95.0,180.5,98.0,13.77,Payroll,9.5,14.44,0.0,CUST-116,East,NYC Flagship
+2024-07-13,RET-1561,Running Shoes,Apparel,4,110.0,418.0,224.0,30.62,Utilities,22.0,33.44,0.0,CUST-037,East,NYC Flagship
+2024-07-13,RET-1562,Running Shoes,Apparel,2,110.0,220.0,112.0,31.36,Payroll,0.0,17.6,0.0,CUST-071,West,Seattle Outlet
+2024-07-13,RET-1563,Wireless Headphones,Electronics,2,89.0,178.0,96.0,14.98,Utilities,0.0,14.24,0.0,CUST-062,West,Seattle Outlet
+2024-07-14,RET-1564,Running Shoes,Apparel,3,110.0,330.0,168.0,16.88,Payroll,0.0,26.4,0.0,CUST-102,North,Chicago Hub
+2024-07-14,RET-1565,Backpack Pro,Accessories,1,65.0,61.75,31.0,12.15,Logistics,3.25,4.94,0.0,CUST-020,South,Atlanta Store
+2024-07-14,RET-1566,Wireless Headphones,Electronics,3,89.0,267.0,144.0,25.68,Utilities,0.0,21.36,0.0,CUST-070,East,NYC Flagship
+2024-07-15,RET-1567,Smart Watch,Electronics,2,199.0,378.1,236.0,23.26,Utilities,19.9,30.25,0.0,CUST-086,East,NYC Flagship
+2024-07-15,RET-1568,Backpack Pro,Accessories,3,65.0,175.5,93.0,13.72,Utilities,19.5,14.04,0.0,CUST-109,East,NYC Flagship
+2024-07-15,RET-1569,Running Shoes,Apparel,2,110.0,220.0,112.0,28.3,Logistics,0.0,17.6,0.0,CUST-118,North,Chicago Hub
+2024-07-16,RET-1570,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,27.97,Rent,0.0,25.6,0.0,CUST-114,East,NYC Flagship
+2024-07-16,RET-1571,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,14.96,Utilities,0.0,38.4,0.0,CUST-109,West,Seattle Outlet
+2024-07-17,RET-1572,Denim Jacket,Apparel,1,95.0,90.25,49.0,16.96,Rent,4.75,7.22,9.03,CUST-082,South,Atlanta Store
+2024-07-17,RET-1573,Backpack Pro,Accessories,1,65.0,61.75,31.0,23.84,Logistics,3.25,4.94,0.0,CUST-014,West,Seattle Outlet
+2024-07-17,RET-1574,Smart Watch,Electronics,3,199.0,597.0,354.0,23.48,Payroll,0.0,47.76,0.0,CUST-119,East,NYC Flagship
+2024-07-17,RET-1575,Running Shoes,Apparel,2,110.0,220.0,112.0,30.61,Marketing,0.0,17.6,0.0,CUST-112,South,Atlanta Store
+2024-07-18,RET-1576,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,26.32,Marketing,11.25,17.1,0.0,CUST-105,North,Chicago Hub
+2024-07-18,RET-1577,Running Shoes,Apparel,2,110.0,220.0,112.0,24.13,Rent,0.0,17.6,0.0,CUST-008,West,Seattle Outlet
+2024-07-18,RET-1578,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,15.21,Payroll,0.0,12.8,0.0,CUST-073,South,Atlanta Store
+2024-07-19,RET-1579,Yoga Mat,Fitness,3,32.0,96.0,42.0,23.26,Payroll,0.0,7.68,0.0,CUST-006,West,Seattle Outlet
+2024-07-19,RET-1580,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,13.96,Payroll,0.0,18.0,0.0,CUST-074,East,NYC Flagship
+2024-07-19,RET-1581,Yoga Mat,Fitness,2,32.0,64.0,28.0,13.69,Payroll,0.0,5.12,0.0,CUST-048,East,NYC Flagship
+2024-07-20,RET-1582,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,27.02,Payroll,0.0,38.4,0.0,CUST-035,East,NYC Flagship
+2024-07-20,RET-1583,Smart Watch,Electronics,4,199.0,716.4,472.0,17.57,Logistics,79.6,57.31,0.0,CUST-085,South,Atlanta Store
+2024-07-20,RET-1584,Yoga Mat,Fitness,4,32.0,128.0,56.0,16.69,Payroll,0.0,10.24,0.0,CUST-047,North,Chicago Hub
+2024-07-20,RET-1585,Smart Watch,Electronics,3,199.0,597.0,354.0,18.28,Utilities,0.0,47.76,0.0,CUST-017,East,NYC Flagship
+2024-07-21,RET-1586,Smart Watch,Electronics,4,199.0,796.0,472.0,27.8,Marketing,0.0,63.68,0.0,CUST-045,West,Seattle Outlet
+2024-07-21,RET-1587,Wireless Headphones,Electronics,2,89.0,178.0,96.0,26.12,Payroll,0.0,14.24,0.0,CUST-086,South,Atlanta Store
+2024-07-21,RET-1588,Denim Jacket,Apparel,4,95.0,380.0,196.0,19.59,Rent,0.0,30.4,0.0,CUST-029,North,Chicago Hub
+2024-07-22,RET-1589,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,31.51,Rent,0.0,38.4,0.0,CUST-055,South,Atlanta Store
+2024-07-22,RET-1590,Smart Watch,Electronics,2,199.0,358.2,236.0,29.73,Utilities,39.8,28.66,0.0,CUST-012,East,NYC Flagship
+2024-07-22,RET-1591,Yoga Mat,Fitness,2,32.0,57.6,28.0,21.91,Utilities,6.4,4.61,0.0,CUST-074,North,Chicago Hub
+2024-07-22,RET-1592,Running Shoes,Apparel,1,110.0,110.0,56.0,23.96,Logistics,0.0,8.8,0.0,CUST-053,West,Seattle Outlet
+2024-07-23,RET-1593,Running Shoes,Apparel,1,110.0,110.0,56.0,20.19,Payroll,0.0,8.8,0.0,CUST-078,West,Seattle Outlet
+2024-07-23,RET-1594,Running Shoes,Apparel,1,110.0,110.0,56.0,31.28,Utilities,0.0,8.8,11.0,CUST-009,East,NYC Flagship
+2024-07-24,RET-1595,Denim Jacket,Apparel,2,95.0,171.0,98.0,18.75,Rent,19.0,13.68,0.0,CUST-073,North,Chicago Hub
+2024-07-24,RET-1596,Wireless Headphones,Electronics,2,89.0,178.0,96.0,14.28,Payroll,0.0,14.24,0.0,CUST-079,West,Seattle Outlet
+2024-07-24,RET-1597,Smart Watch,Electronics,3,199.0,537.3,354.0,16.11,Utilities,59.7,42.98,0.0,CUST-054,West,Seattle Outlet
+2024-07-24,RET-1598,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,30.32,Rent,32.0,23.04,0.0,CUST-102,West,Seattle Outlet
+2024-07-25,RET-1599,Backpack Pro,Accessories,1,65.0,58.5,31.0,19.81,Rent,6.5,4.68,0.0,CUST-074,South,Atlanta Store
+2024-07-25,RET-1600,Smart Watch,Electronics,1,199.0,179.1,118.0,31.19,Logistics,19.9,14.33,0.0,CUST-085,North,Chicago Hub
+2024-07-25,RET-1601,Yoga Mat,Fitness,2,32.0,64.0,28.0,24.93,Marketing,0.0,5.12,0.0,CUST-053,East,NYC Flagship
+2024-07-26,RET-1602,Wireless Headphones,Electronics,3,89.0,267.0,144.0,26.22,Utilities,0.0,21.36,0.0,CUST-079,South,Atlanta Store
+2024-07-26,RET-1603,Wireless Headphones,Electronics,2,89.0,169.1,96.0,25.47,Logistics,8.9,13.53,0.0,CUST-033,South,Atlanta Store
+2024-07-27,RET-1604,Smart Watch,Electronics,3,199.0,537.3,354.0,21.08,Payroll,59.7,42.98,0.0,CUST-008,North,Chicago Hub
+2024-07-27,RET-1605,Running Shoes,Apparel,3,110.0,330.0,168.0,25.78,Utilities,0.0,26.4,0.0,CUST-088,North,Chicago Hub
+2024-07-27,RET-1606,Backpack Pro,Accessories,1,65.0,65.0,31.0,12.86,Logistics,0.0,5.2,0.0,CUST-033,South,Atlanta Store
+2024-07-27,RET-1607,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,27.54,Logistics,24.0,36.48,0.0,CUST-005,West,Seattle Outlet
+2024-07-28,RET-1608,Wireless Headphones,Electronics,2,89.0,178.0,96.0,13.27,Payroll,0.0,14.24,0.0,CUST-099,East,NYC Flagship
+2024-07-28,RET-1609,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,29.17,Payroll,11.25,17.1,0.0,CUST-022,North,Chicago Hub
+2024-07-28,RET-1610,Smart Watch,Electronics,1,199.0,189.05,118.0,14.48,Payroll,9.95,15.12,0.0,CUST-023,North,Chicago Hub
+2024-07-29,RET-1611,Smart Watch,Electronics,1,199.0,179.1,118.0,18.24,Rent,19.9,14.33,0.0,CUST-093,North,Chicago Hub
+2024-07-29,RET-1612,Backpack Pro,Accessories,1,65.0,58.5,31.0,24.02,Rent,6.5,4.68,0.0,CUST-008,West,Seattle Outlet
+2024-07-29,RET-1613,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,24.08,Rent,0.0,12.8,0.0,CUST-036,North,Chicago Hub
+2024-07-30,RET-1614,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,25.56,Payroll,16.0,24.32,0.0,CUST-005,North,Chicago Hub
+2024-07-30,RET-1615,Running Shoes,Apparel,3,110.0,330.0,168.0,22.14,Marketing,0.0,26.4,33.0,CUST-112,East,NYC Flagship
+2024-07-30,RET-1616,Yoga Mat,Fitness,2,32.0,64.0,28.0,13.15,Logistics,0.0,5.12,0.0,CUST-010,West,Seattle Outlet
+2024-07-30,RET-1617,Backpack Pro,Accessories,2,65.0,117.0,62.0,17.77,Payroll,13.0,9.36,0.0,CUST-024,North,Chicago Hub
+2024-07-31,RET-1618,Wireless Headphones,Electronics,1,89.0,89.0,48.0,19.76,Marketing,0.0,7.12,0.0,CUST-031,East,NYC Flagship
+2024-07-31,RET-1619,Denim Jacket,Apparel,2,95.0,180.5,98.0,27.23,Rent,9.5,14.44,0.0,CUST-037,North,Chicago Hub
+2024-07-31,RET-1620,Backpack Pro,Accessories,3,65.0,185.25,93.0,20.33,Marketing,9.75,14.82,0.0,CUST-011,West,Seattle Outlet
+2024-08-01,RET-1621,Running Shoes,Apparel,1,110.0,110.0,56.0,19.03,Rent,0.0,8.8,0.0,CUST-084,North,Chicago Hub
+2024-08-01,RET-1622,Backpack Pro,Accessories,3,65.0,185.25,93.0,26.96,Payroll,9.75,14.82,0.0,CUST-043,West,Seattle Outlet
+2024-08-02,RET-1623,Wireless Headphones,Electronics,3,89.0,267.0,144.0,28.24,Payroll,0.0,21.36,0.0,CUST-005,South,Atlanta Store
+2024-08-02,RET-1624,Yoga Mat,Fitness,2,32.0,64.0,28.0,25.54,Rent,0.0,5.12,0.0,CUST-056,East,NYC Flagship
+2024-08-02,RET-1625,Running Shoes,Apparel,2,110.0,220.0,112.0,14.24,Utilities,0.0,17.6,0.0,CUST-016,East,NYC Flagship
+2024-08-03,RET-1626,Smart Watch,Electronics,1,199.0,199.0,118.0,31.08,Payroll,0.0,15.92,0.0,CUST-034,East,NYC Flagship
+2024-08-03,RET-1627,Running Shoes,Apparel,2,110.0,220.0,112.0,23.26,Marketing,0.0,17.6,0.0,CUST-110,East,NYC Flagship
+2024-08-03,RET-1628,Yoga Mat,Fitness,2,32.0,64.0,28.0,18.91,Payroll,0.0,5.12,0.0,CUST-096,North,Chicago Hub
+2024-08-04,RET-1629,Backpack Pro,Accessories,2,65.0,130.0,62.0,17.42,Logistics,0.0,10.4,0.0,CUST-113,South,Atlanta Store
+2024-08-04,RET-1630,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,18.17,Logistics,0.0,18.0,0.0,CUST-033,North,Chicago Hub
+2024-08-04,RET-1631,Denim Jacket,Apparel,1,95.0,95.0,49.0,13.44,Rent,0.0,7.6,0.0,CUST-002,North,Chicago Hub
+2024-08-05,RET-1632,Yoga Mat,Fitness,2,32.0,64.0,28.0,27.27,Payroll,0.0,5.12,0.0,CUST-114,North,Chicago Hub
+2024-08-05,RET-1633,Smart Watch,Electronics,1,199.0,179.1,118.0,24.83,Marketing,19.9,14.33,0.0,CUST-085,West,Seattle Outlet
+2024-08-05,RET-1634,Denim Jacket,Apparel,2,95.0,171.0,98.0,22.67,Rent,19.0,13.68,0.0,CUST-039,East,NYC Flagship
+2024-08-06,RET-1635,Wireless Headphones,Electronics,2,89.0,178.0,96.0,13.88,Rent,0.0,14.24,0.0,CUST-020,East,NYC Flagship
+2024-08-06,RET-1636,Running Shoes,Apparel,3,110.0,330.0,168.0,13.8,Marketing,0.0,26.4,0.0,CUST-016,East,NYC Flagship
+2024-08-06,RET-1637,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,21.83,Marketing,7.5,11.4,0.0,CUST-029,South,Atlanta Store
+2024-08-06,RET-1638,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,21.58,Marketing,0.0,6.0,0.0,CUST-016,West,Seattle Outlet
+2024-08-07,RET-1639,Running Shoes,Apparel,3,110.0,330.0,168.0,31.99,Rent,0.0,26.4,0.0,CUST-086,South,Atlanta Store
+2024-08-07,RET-1640,Smart Watch,Electronics,1,199.0,199.0,118.0,23.99,Payroll,0.0,15.92,19.9,CUST-009,West,Seattle Outlet
+2024-08-08,RET-1641,Backpack Pro,Accessories,3,65.0,185.25,93.0,17.84,Utilities,9.75,14.82,0.0,CUST-058,West,Seattle Outlet
+2024-08-08,RET-1642,Wireless Headphones,Electronics,1,89.0,80.1,48.0,18.22,Rent,8.9,6.41,0.0,CUST-039,East,NYC Flagship
+2024-08-09,RET-1643,Backpack Pro,Accessories,2,65.0,123.5,62.0,24.09,Payroll,6.5,9.88,0.0,CUST-101,West,Seattle Outlet
+2024-08-09,RET-1644,Backpack Pro,Accessories,2,65.0,117.0,62.0,16.46,Rent,13.0,9.36,0.0,CUST-113,North,Chicago Hub
+2024-08-10,RET-1645,Smart Watch,Electronics,3,199.0,597.0,354.0,19.03,Payroll,0.0,47.76,0.0,CUST-040,North,Chicago Hub
+2024-08-10,RET-1646,Denim Jacket,Apparel,3,95.0,256.5,147.0,18.8,Payroll,28.5,20.52,0.0,CUST-089,West,Seattle Outlet
+2024-08-10,RET-1647,Yoga Mat,Fitness,2,32.0,64.0,28.0,25.44,Rent,0.0,5.12,0.0,CUST-099,North,Chicago Hub
+2024-08-11,RET-1648,Running Shoes,Apparel,3,110.0,297.0,168.0,12.66,Utilities,33.0,23.76,0.0,CUST-014,West,Seattle Outlet
+2024-08-11,RET-1649,Backpack Pro,Accessories,1,65.0,65.0,31.0,19.13,Utilities,0.0,5.2,0.0,CUST-067,North,Chicago Hub
+2024-08-11,RET-1650,Backpack Pro,Accessories,2,65.0,123.5,62.0,18.36,Rent,6.5,9.88,0.0,CUST-042,East,NYC Flagship
+2024-08-11,RET-1651,Smart Watch,Electronics,3,199.0,567.15,354.0,18.61,Utilities,29.85,45.37,0.0,CUST-083,West,Seattle Outlet
+2024-08-12,RET-1652,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,12.73,Utilities,0.0,25.6,0.0,CUST-104,North,Chicago Hub
+2024-08-12,RET-1653,Yoga Mat,Fitness,1,32.0,32.0,14.0,12.2,Utilities,0.0,2.56,0.0,CUST-079,North,Chicago Hub
+2024-08-13,RET-1654,Denim Jacket,Apparel,2,95.0,171.0,98.0,29.33,Utilities,19.0,13.68,0.0,CUST-110,South,Atlanta Store
+2024-08-13,RET-1655,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,22.98,Logistics,0.0,25.6,0.0,CUST-113,East,NYC Flagship
+2024-08-13,RET-1656,Denim Jacket,Apparel,2,95.0,190.0,98.0,25.97,Payroll,0.0,15.2,0.0,CUST-116,North,Chicago Hub
+2024-08-13,RET-1657,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,13.5,Marketing,8.0,12.16,0.0,CUST-014,North,Chicago Hub
+2024-08-14,RET-1658,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,22.47,Rent,32.0,23.04,0.0,CUST-060,East,NYC Flagship
+2024-08-14,RET-1659,Backpack Pro,Accessories,1,65.0,58.5,31.0,17.03,Logistics,6.5,4.68,0.0,CUST-105,West,Seattle Outlet
+2024-08-15,RET-1660,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,22.22,Utilities,8.0,12.16,0.0,CUST-007,West,Seattle Outlet
+2024-08-15,RET-1661,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,27.74,Marketing,0.0,12.0,0.0,CUST-007,East,NYC Flagship
+2024-08-15,RET-1662,Wireless Headphones,Electronics,3,89.0,240.3,144.0,25.18,Rent,26.7,19.22,0.0,CUST-048,South,Atlanta Store
+2024-08-16,RET-1663,Running Shoes,Apparel,2,110.0,209.0,112.0,30.49,Rent,11.0,16.72,0.0,CUST-051,East,NYC Flagship
+2024-08-16,RET-1664,Yoga Mat,Fitness,2,32.0,64.0,28.0,16.96,Utilities,0.0,5.12,0.0,CUST-089,East,NYC Flagship
+2024-08-16,RET-1665,Wireless Headphones,Electronics,1,89.0,80.1,48.0,12.14,Payroll,8.9,6.41,0.0,CUST-071,East,NYC Flagship
+2024-08-17,RET-1666,Smart Watch,Electronics,2,199.0,398.0,236.0,19.29,Rent,0.0,31.84,0.0,CUST-105,West,Seattle Outlet
+2024-08-17,RET-1667,Running Shoes,Apparel,2,110.0,209.0,112.0,18.56,Logistics,11.0,16.72,0.0,CUST-098,North,Chicago Hub
+2024-08-17,RET-1668,Wireless Headphones,Electronics,3,89.0,253.65,144.0,12.7,Rent,13.35,20.29,25.37,CUST-118,West,Seattle Outlet
+2024-08-18,RET-1669,Yoga Mat,Fitness,2,32.0,64.0,28.0,27.84,Logistics,0.0,5.12,6.4,CUST-031,West,Seattle Outlet
+2024-08-18,RET-1670,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,27.03,Rent,0.0,12.0,0.0,CUST-011,West,Seattle Outlet
+2024-08-18,RET-1671,Yoga Mat,Fitness,1,32.0,32.0,14.0,31.34,Payroll,0.0,2.56,0.0,CUST-098,East,NYC Flagship
+2024-08-19,RET-1672,Denim Jacket,Apparel,2,95.0,180.5,98.0,23.05,Marketing,9.5,14.44,0.0,CUST-052,West,Seattle Outlet
+2024-08-19,RET-1673,Yoga Mat,Fitness,3,32.0,86.4,42.0,23.29,Payroll,9.6,6.91,0.0,CUST-053,South,Atlanta Store
+2024-08-19,RET-1674,Smart Watch,Electronics,2,199.0,358.2,236.0,26.0,Rent,39.8,28.66,0.0,CUST-090,North,Chicago Hub
+2024-08-20,RET-1675,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,23.77,Payroll,32.0,23.04,0.0,CUST-119,East,NYC Flagship
+2024-08-20,RET-1676,Wireless Headphones,Electronics,3,89.0,253.65,144.0,28.33,Marketing,13.35,20.29,0.0,CUST-028,West,Seattle Outlet
+2024-08-21,RET-1677,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,20.28,Logistics,0.0,38.4,0.0,CUST-068,South,Atlanta Store
+2024-08-21,RET-1678,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,23.34,Marketing,3.75,5.7,0.0,CUST-060,East,NYC Flagship
+2024-08-21,RET-1679,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,31.18,Marketing,11.25,17.1,0.0,CUST-085,East,NYC Flagship
+2024-08-21,RET-1680,Wireless Headphones,Electronics,3,89.0,240.3,144.0,27.11,Logistics,26.7,19.22,0.0,CUST-073,North,Chicago Hub
+2024-08-22,RET-1681,Running Shoes,Apparel,1,110.0,99.0,56.0,29.36,Marketing,11.0,7.92,0.0,CUST-101,East,NYC Flagship
+2024-08-22,RET-1682,Wireless Headphones,Electronics,2,89.0,160.2,96.0,14.17,Utilities,17.8,12.82,0.0,CUST-111,South,Atlanta Store
+2024-08-22,RET-1683,Running Shoes,Apparel,2,110.0,198.0,112.0,12.33,Utilities,22.0,15.84,0.0,CUST-004,West,Seattle Outlet
+2024-08-22,RET-1684,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,16.57,Marketing,3.75,5.7,0.0,CUST-085,North,Chicago Hub
+2024-08-23,RET-1685,Yoga Mat,Fitness,1,32.0,32.0,14.0,22.88,Utilities,0.0,2.56,0.0,CUST-106,North,Chicago Hub
+2024-08-23,RET-1686,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,21.6,Logistics,0.0,6.0,0.0,CUST-119,North,Chicago Hub
+2024-08-23,RET-1687,Running Shoes,Apparel,1,110.0,99.0,56.0,23.06,Payroll,11.0,7.92,0.0,CUST-041,North,Chicago Hub
+2024-08-24,RET-1688,Denim Jacket,Apparel,2,95.0,190.0,98.0,30.52,Marketing,0.0,15.2,0.0,CUST-061,South,Atlanta Store
+2024-08-24,RET-1689,Denim Jacket,Apparel,2,95.0,180.5,98.0,30.09,Marketing,9.5,14.44,0.0,CUST-106,East,NYC Flagship
+2024-08-25,RET-1690,Smart Watch,Electronics,4,199.0,716.4,472.0,21.66,Utilities,79.6,57.31,0.0,CUST-100,South,Atlanta Store
+2024-08-25,RET-1691,Running Shoes,Apparel,2,110.0,198.0,112.0,18.14,Logistics,22.0,15.84,0.0,CUST-054,North,Chicago Hub
+2024-08-26,RET-1692,Smart Watch,Electronics,2,199.0,398.0,236.0,26.91,Logistics,0.0,31.84,0.0,CUST-019,South,Atlanta Store
+2024-08-26,RET-1693,Wireless Headphones,Electronics,1,89.0,84.55,48.0,26.45,Marketing,4.45,6.76,0.0,CUST-048,West,Seattle Outlet
+2024-08-27,RET-1694,Backpack Pro,Accessories,3,65.0,195.0,93.0,27.59,Payroll,0.0,15.6,0.0,CUST-035,West,Seattle Outlet
+2024-08-27,RET-1695,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,13.74,Payroll,0.0,18.0,0.0,CUST-006,North,Chicago Hub
+2024-08-27,RET-1696,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,31.03,Payroll,22.5,16.2,0.0,CUST-053,East,NYC Flagship
+2024-08-27,RET-1697,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,16.4,Utilities,0.0,25.6,0.0,CUST-112,South,Atlanta Store
+2024-08-28,RET-1698,Wireless Headphones,Electronics,2,89.0,178.0,96.0,16.52,Payroll,0.0,14.24,0.0,CUST-043,North,Chicago Hub
+2024-08-28,RET-1699,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,24.05,Marketing,16.0,24.32,0.0,CUST-069,South,Atlanta Store
+2024-08-28,RET-1700,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,31.29,Rent,0.0,25.6,0.0,CUST-061,South,Atlanta Store
+2024-08-28,RET-1701,Denim Jacket,Apparel,1,95.0,90.25,49.0,25.37,Utilities,4.75,7.22,0.0,CUST-041,South,Atlanta Store
+2024-08-29,RET-1702,Yoga Mat,Fitness,3,32.0,91.2,42.0,15.8,Payroll,4.8,7.3,0.0,CUST-013,North,Chicago Hub
+2024-08-29,RET-1703,Yoga Mat,Fitness,3,32.0,91.2,42.0,23.78,Payroll,4.8,7.3,0.0,CUST-008,East,NYC Flagship
+2024-08-29,RET-1704,Denim Jacket,Apparel,3,95.0,285.0,147.0,22.69,Marketing,0.0,22.8,0.0,CUST-033,North,Chicago Hub
+2024-08-30,RET-1705,Wireless Headphones,Electronics,1,89.0,84.55,48.0,27.12,Rent,4.45,6.76,0.0,CUST-034,West,Seattle Outlet
+2024-08-30,RET-1706,Smart Watch,Electronics,1,199.0,199.0,118.0,17.95,Payroll,0.0,15.92,0.0,CUST-113,South,Atlanta Store
+2024-08-30,RET-1707,Running Shoes,Apparel,3,110.0,313.5,168.0,13.66,Payroll,16.5,25.08,0.0,CUST-060,South,Atlanta Store
+2024-08-30,RET-1708,Running Shoes,Apparel,3,110.0,313.5,168.0,16.25,Logistics,16.5,25.08,0.0,CUST-109,South,Atlanta Store
+2024-08-31,RET-1709,Coffee Maker,Home & Kitchen,4,75.0,285.0,164.0,20.4,Payroll,15.0,22.8,0.0,CUST-026,North,Chicago Hub
+2024-08-31,RET-1710,Smart Watch,Electronics,1,199.0,199.0,118.0,19.2,Logistics,0.0,15.92,0.0,CUST-073,West,Seattle Outlet
+2024-08-31,RET-1711,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,29.57,Payroll,0.0,25.6,0.0,CUST-039,North,Chicago Hub
+2024-08-31,RET-1712,Backpack Pro,Accessories,3,65.0,195.0,93.0,26.76,Rent,0.0,15.6,0.0,CUST-021,South,Atlanta Store
+2024-09-01,RET-1713,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,18.96,Rent,0.0,18.0,0.0,CUST-045,South,Atlanta Store
+2024-09-01,RET-1714,Backpack Pro,Accessories,3,65.0,195.0,93.0,24.01,Payroll,0.0,15.6,0.0,CUST-075,East,NYC Flagship
+2024-09-01,RET-1715,Wireless Headphones,Electronics,4,89.0,356.0,192.0,17.99,Marketing,0.0,28.48,0.0,CUST-071,East,NYC Flagship
+2024-09-01,RET-1716,Wireless Headphones,Electronics,2,89.0,178.0,96.0,16.88,Utilities,0.0,14.24,0.0,CUST-051,North,Chicago Hub
+2024-09-02,RET-1717,Backpack Pro,Accessories,2,65.0,130.0,62.0,18.63,Payroll,0.0,10.4,0.0,CUST-080,East,NYC Flagship
+2024-09-02,RET-1718,Yoga Mat,Fitness,2,32.0,60.8,28.0,27.17,Logistics,3.2,4.86,0.0,CUST-119,West,Seattle Outlet
+2024-09-02,RET-1719,Denim Jacket,Apparel,3,95.0,256.5,147.0,26.61,Utilities,28.5,20.52,0.0,CUST-096,West,Seattle Outlet
+2024-09-03,RET-1720,Backpack Pro,Accessories,2,65.0,130.0,62.0,29.02,Marketing,0.0,10.4,0.0,CUST-018,South,Atlanta Store
+2024-09-03,RET-1721,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,16.98,Marketing,15.0,10.8,0.0,CUST-068,West,Seattle Outlet
+2024-09-03,RET-1722,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,23.47,Logistics,8.0,12.16,0.0,CUST-079,West,Seattle Outlet
+2024-09-03,RET-1723,Denim Jacket,Apparel,3,95.0,270.75,147.0,26.49,Logistics,14.25,21.66,0.0,CUST-115,North,Chicago Hub
+2024-09-04,RET-1724,Yoga Mat,Fitness,2,32.0,64.0,28.0,29.13,Logistics,0.0,5.12,0.0,CUST-061,East,NYC Flagship
+2024-09-04,RET-1725,Wireless Headphones,Electronics,1,89.0,84.55,48.0,29.53,Marketing,4.45,6.76,0.0,CUST-037,North,Chicago Hub
+2024-09-04,RET-1726,Denim Jacket,Apparel,1,95.0,95.0,49.0,21.01,Rent,0.0,7.6,0.0,CUST-090,West,Seattle Outlet
+2024-09-04,RET-1727,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,17.56,Rent,0.0,25.6,0.0,CUST-111,South,Atlanta Store
+2024-09-05,RET-1728,Running Shoes,Apparel,1,110.0,110.0,56.0,16.97,Payroll,0.0,8.8,0.0,CUST-096,West,Seattle Outlet
+2024-09-05,RET-1729,Wireless Headphones,Electronics,2,89.0,160.2,96.0,25.24,Utilities,17.8,12.82,0.0,CUST-035,West,Seattle Outlet
+2024-09-06,RET-1730,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,28.36,Utilities,48.0,34.56,0.0,CUST-095,South,Atlanta Store
+2024-09-06,RET-1731,Smart Watch,Electronics,2,199.0,378.1,236.0,27.16,Rent,19.9,30.25,0.0,CUST-115,South,Atlanta Store
+2024-09-06,RET-1732,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,16.52,Payroll,16.0,11.52,0.0,CUST-063,South,Atlanta Store
+2024-09-07,RET-1733,Backpack Pro,Accessories,1,65.0,61.75,31.0,25.96,Rent,3.25,4.94,0.0,CUST-002,West,Seattle Outlet
+2024-09-07,RET-1734,Running Shoes,Apparel,3,110.0,330.0,168.0,23.25,Rent,0.0,26.4,0.0,CUST-015,South,Atlanta Store
+2024-09-07,RET-1735,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,17.47,Marketing,0.0,38.4,0.0,CUST-016,East,NYC Flagship
+2024-09-07,RET-1736,Wireless Headphones,Electronics,2,89.0,178.0,96.0,12.4,Payroll,0.0,14.24,0.0,CUST-006,North,Chicago Hub
+2024-09-08,RET-1737,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,27.96,Logistics,11.25,17.1,0.0,CUST-068,West,Seattle Outlet
+2024-09-08,RET-1738,Yoga Mat,Fitness,1,32.0,30.4,14.0,20.62,Payroll,1.6,2.43,0.0,CUST-047,West,Seattle Outlet
+2024-09-09,RET-1739,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,27.37,Marketing,0.0,6.0,0.0,CUST-050,South,Atlanta Store
+2024-09-09,RET-1740,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,22.9,Rent,8.0,12.16,0.0,CUST-035,East,NYC Flagship
+2024-09-09,RET-1741,Smart Watch,Electronics,1,199.0,179.1,118.0,21.52,Logistics,19.9,14.33,0.0,CUST-051,South,Atlanta Store
+2024-09-09,RET-1742,Denim Jacket,Apparel,3,95.0,270.75,147.0,20.8,Utilities,14.25,21.66,0.0,CUST-085,South,Atlanta Store
+2024-09-10,RET-1743,Backpack Pro,Accessories,1,65.0,58.5,31.0,25.65,Logistics,6.5,4.68,0.0,CUST-077,West,Seattle Outlet
+2024-09-10,RET-1744,Denim Jacket,Apparel,2,95.0,180.5,98.0,22.17,Payroll,9.5,14.44,0.0,CUST-088,North,Chicago Hub
+2024-09-10,RET-1745,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,20.48,Utilities,0.0,25.6,0.0,CUST-034,East,NYC Flagship
+2024-09-10,RET-1746,Backpack Pro,Accessories,2,65.0,130.0,62.0,16.4,Payroll,0.0,10.4,0.0,CUST-096,West,Seattle Outlet
+2024-09-11,RET-1747,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,12.56,Rent,0.0,12.0,0.0,CUST-106,East,NYC Flagship
+2024-09-11,RET-1748,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,23.28,Logistics,0.0,12.8,0.0,CUST-001,South,Atlanta Store
+2024-09-12,RET-1749,Running Shoes,Apparel,2,110.0,220.0,112.0,16.07,Rent,0.0,17.6,0.0,CUST-014,East,NYC Flagship
+2024-09-12,RET-1750,Yoga Mat,Fitness,1,32.0,28.8,14.0,12.04,Rent,3.2,2.3,0.0,CUST-114,East,NYC Flagship
+2024-09-13,RET-1751,Wireless Headphones,Electronics,3,89.0,267.0,144.0,26.26,Marketing,0.0,21.36,0.0,CUST-105,South,Atlanta Store
+2024-09-13,RET-1752,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,28.99,Rent,0.0,12.0,0.0,CUST-099,West,Seattle Outlet
+2024-09-14,RET-1753,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,22.32,Marketing,0.0,12.0,0.0,CUST-063,East,NYC Flagship
+2024-09-14,RET-1754,Yoga Mat,Fitness,4,32.0,121.6,56.0,20.0,Logistics,6.4,9.73,0.0,CUST-016,West,Seattle Outlet
+2024-09-14,RET-1755,Denim Jacket,Apparel,1,95.0,95.0,49.0,26.1,Payroll,0.0,7.6,0.0,CUST-064,South,Atlanta Store
+2024-09-14,RET-1756,Wireless Headphones,Electronics,2,89.0,169.1,96.0,29.62,Utilities,8.9,13.53,0.0,CUST-066,East,NYC Flagship
+2024-09-15,RET-1757,Yoga Mat,Fitness,1,32.0,32.0,14.0,19.73,Utilities,0.0,2.56,0.0,CUST-066,East,NYC Flagship
+2024-09-15,RET-1758,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,25.21,Utilities,0.0,6.0,0.0,CUST-092,South,Atlanta Store
+2024-09-15,RET-1759,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,30.46,Logistics,15.0,10.8,0.0,CUST-008,North,Chicago Hub
+2024-09-15,RET-1760,Running Shoes,Apparel,2,110.0,220.0,112.0,14.78,Utilities,0.0,17.6,0.0,CUST-012,East,NYC Flagship
+2024-09-16,RET-1761,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,12.72,Marketing,16.0,24.32,0.0,CUST-060,West,Seattle Outlet
+2024-09-16,RET-1762,Wireless Headphones,Electronics,2,89.0,178.0,96.0,21.95,Marketing,0.0,14.24,0.0,CUST-012,South,Atlanta Store
+2024-09-16,RET-1763,Smart Watch,Electronics,1,199.0,199.0,118.0,24.17,Logistics,0.0,15.92,0.0,CUST-022,West,Seattle Outlet
+2024-09-16,RET-1764,Running Shoes,Apparel,3,110.0,330.0,168.0,29.51,Logistics,0.0,26.4,0.0,CUST-036,South,Atlanta Store
+2024-09-17,RET-1765,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,13.38,Logistics,7.5,11.4,0.0,CUST-006,West,Seattle Outlet
+2024-09-17,RET-1766,Denim Jacket,Apparel,1,95.0,95.0,49.0,19.92,Logistics,0.0,7.6,0.0,CUST-041,West,Seattle Outlet
+2024-09-18,RET-1767,Denim Jacket,Apparel,1,95.0,90.25,49.0,18.9,Payroll,4.75,7.22,0.0,CUST-011,North,Chicago Hub
+2024-09-18,RET-1768,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,14.87,Marketing,0.0,12.0,0.0,CUST-114,East,NYC Flagship
+2024-09-19,RET-1769,Running Shoes,Apparel,3,110.0,313.5,168.0,16.05,Rent,16.5,25.08,0.0,CUST-109,East,NYC Flagship
+2024-09-19,RET-1770,Wireless Headphones,Electronics,2,89.0,169.1,96.0,13.75,Utilities,8.9,13.53,0.0,CUST-071,North,Chicago Hub
+2024-09-19,RET-1771,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,13.44,Payroll,0.0,6.0,0.0,CUST-052,East,NYC Flagship
+2024-09-20,RET-1772,Running Shoes,Apparel,2,110.0,198.0,112.0,31.59,Utilities,22.0,15.84,0.0,CUST-051,North,Chicago Hub
+2024-09-20,RET-1773,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,12.28,Marketing,0.0,12.8,0.0,CUST-012,West,Seattle Outlet
+2024-09-21,RET-1774,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,19.14,Rent,0.0,18.0,0.0,CUST-113,South,Atlanta Store
+2024-09-21,RET-1775,Yoga Mat,Fitness,2,32.0,64.0,28.0,21.91,Utilities,0.0,5.12,0.0,CUST-095,North,Chicago Hub
+2024-09-21,RET-1776,Running Shoes,Apparel,2,110.0,220.0,112.0,15.45,Marketing,0.0,17.6,0.0,CUST-023,North,Chicago Hub
+2024-09-21,RET-1777,Backpack Pro,Accessories,3,65.0,195.0,93.0,17.01,Utilities,0.0,15.6,0.0,CUST-097,North,Chicago Hub
+2024-09-22,RET-1778,Backpack Pro,Accessories,1,65.0,61.75,31.0,15.87,Utilities,3.25,4.94,0.0,CUST-038,South,Atlanta Store
+2024-09-22,RET-1779,Coffee Maker,Home & Kitchen,4,75.0,270.0,164.0,25.04,Marketing,30.0,21.6,0.0,CUST-079,East,NYC Flagship
+2024-09-22,RET-1780,Denim Jacket,Apparel,2,95.0,171.0,98.0,19.1,Marketing,19.0,13.68,0.0,CUST-077,East,NYC Flagship
+2024-09-23,RET-1781,Denim Jacket,Apparel,3,95.0,285.0,147.0,28.94,Payroll,0.0,22.8,0.0,CUST-064,North,Chicago Hub
+2024-09-23,RET-1782,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,14.71,Utilities,7.5,5.4,0.0,CUST-081,West,Seattle Outlet
+2024-09-24,RET-1783,Yoga Mat,Fitness,2,32.0,64.0,28.0,17.3,Payroll,0.0,5.12,0.0,CUST-044,East,NYC Flagship
+2024-09-24,RET-1784,Wireless Headphones,Electronics,2,89.0,160.2,96.0,22.94,Utilities,17.8,12.82,0.0,CUST-054,South,Atlanta Store
+2024-09-24,RET-1785,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,31.07,Rent,48.0,34.56,0.0,CUST-048,South,Atlanta Store
+2024-09-24,RET-1786,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,15.23,Utilities,22.5,16.2,0.0,CUST-070,South,Atlanta Store
+2024-09-25,RET-1787,Wireless Headphones,Electronics,1,89.0,84.55,48.0,30.2,Payroll,4.45,6.76,0.0,CUST-105,West,Seattle Outlet
+2024-09-25,RET-1788,Running Shoes,Apparel,3,110.0,330.0,168.0,15.5,Marketing,0.0,26.4,0.0,CUST-012,South,Atlanta Store
+2024-09-26,RET-1789,Yoga Mat,Fitness,2,32.0,60.8,28.0,15.12,Logistics,3.2,4.86,0.0,CUST-054,South,Atlanta Store
+2024-09-26,RET-1790,Running Shoes,Apparel,2,110.0,220.0,112.0,18.19,Utilities,0.0,17.6,0.0,CUST-065,South,Atlanta Store
+2024-09-27,RET-1791,Backpack Pro,Accessories,2,65.0,130.0,62.0,15.56,Marketing,0.0,10.4,0.0,CUST-057,East,NYC Flagship
+2024-09-27,RET-1792,Wireless Headphones,Electronics,2,89.0,169.1,96.0,16.39,Logistics,8.9,13.53,0.0,CUST-024,West,Seattle Outlet
+2024-09-27,RET-1793,Smart Watch,Electronics,1,199.0,199.0,118.0,30.1,Marketing,0.0,15.92,0.0,CUST-053,East,NYC Flagship
+2024-09-27,RET-1794,Smart Watch,Electronics,2,199.0,398.0,236.0,30.15,Utilities,0.0,31.84,0.0,CUST-081,East,NYC Flagship
+2024-09-28,RET-1795,Backpack Pro,Accessories,3,65.0,185.25,93.0,22.37,Payroll,9.75,14.82,0.0,CUST-039,North,Chicago Hub
+2024-09-28,RET-1796,Denim Jacket,Apparel,4,95.0,342.0,196.0,27.36,Payroll,38.0,27.36,0.0,CUST-032,West,Seattle Outlet
+2024-09-29,RET-1797,Denim Jacket,Apparel,2,95.0,171.0,98.0,31.02,Payroll,19.0,13.68,0.0,CUST-066,West,Seattle Outlet
+2024-09-29,RET-1798,Yoga Mat,Fitness,3,32.0,96.0,42.0,15.05,Payroll,0.0,7.68,0.0,CUST-005,West,Seattle Outlet
+2024-09-29,RET-1799,Denim Jacket,Apparel,4,95.0,361.0,196.0,26.62,Marketing,19.0,28.88,0.0,CUST-093,South,Atlanta Store
+2024-09-29,RET-1800,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,12.41,Utilities,0.0,12.8,0.0,CUST-015,South,Atlanta Store
+2024-09-30,RET-1801,Wireless Headphones,Electronics,3,89.0,253.65,144.0,19.81,Rent,13.35,20.29,0.0,CUST-063,West,Seattle Outlet
+2024-09-30,RET-1802,Yoga Mat,Fitness,1,32.0,32.0,14.0,17.1,Rent,0.0,2.56,0.0,CUST-004,North,Chicago Hub
+2024-09-30,RET-1803,Wireless Headphones,Electronics,2,89.0,178.0,96.0,17.0,Utilities,0.0,14.24,0.0,CUST-065,West,Seattle Outlet
+2024-10-01,RET-1804,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,30.15,Utilities,7.5,11.4,14.25,CUST-005,South,Atlanta Store
+2024-10-01,RET-1805,Wireless Headphones,Electronics,2,89.0,178.0,96.0,17.6,Payroll,0.0,14.24,0.0,CUST-063,South,Atlanta Store
+2024-10-02,RET-1806,Smart Watch,Electronics,2,199.0,378.1,236.0,12.39,Logistics,19.9,30.25,0.0,CUST-049,North,Chicago Hub
+2024-10-02,RET-1807,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,26.14,Payroll,0.0,12.0,0.0,CUST-119,East,NYC Flagship
+2024-10-02,RET-1808,Smart Watch,Electronics,2,199.0,358.2,236.0,24.24,Utilities,39.8,28.66,0.0,CUST-118,East,NYC Flagship
+2024-10-02,RET-1809,Backpack Pro,Accessories,2,65.0,117.0,62.0,14.55,Logistics,13.0,9.36,0.0,CUST-084,East,NYC Flagship
+2024-10-03,RET-1810,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,14.68,Logistics,15.0,10.8,0.0,CUST-020,West,Seattle Outlet
+2024-10-03,RET-1811,Wireless Headphones,Electronics,3,89.0,267.0,144.0,23.05,Rent,0.0,21.36,0.0,CUST-073,South,Atlanta Store
+2024-10-03,RET-1812,Yoga Mat,Fitness,3,32.0,86.4,42.0,29.69,Utilities,9.6,6.91,0.0,CUST-081,South,Atlanta Store
+2024-10-04,RET-1813,Backpack Pro,Accessories,1,65.0,65.0,31.0,14.12,Rent,0.0,5.2,0.0,CUST-074,East,NYC Flagship
+2024-10-04,RET-1814,Wireless Headphones,Electronics,2,89.0,160.2,96.0,13.23,Utilities,17.8,12.82,0.0,CUST-054,West,Seattle Outlet
+2024-10-05,RET-1815,Running Shoes,Apparel,4,110.0,440.0,224.0,14.27,Payroll,0.0,35.2,0.0,CUST-067,East,NYC Flagship
+2024-10-05,RET-1816,Denim Jacket,Apparel,1,95.0,95.0,49.0,31.52,Marketing,0.0,7.6,0.0,CUST-031,North,Chicago Hub
+2024-10-05,RET-1817,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,15.06,Rent,0.0,25.6,0.0,CUST-099,North,Chicago Hub
+2024-10-05,RET-1818,Running Shoes,Apparel,3,110.0,313.5,168.0,23.13,Marketing,16.5,25.08,0.0,CUST-049,West,Seattle Outlet
+2024-10-06,RET-1819,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,27.46,Marketing,0.0,51.2,0.0,CUST-008,East,NYC Flagship
+2024-10-06,RET-1820,Denim Jacket,Apparel,1,95.0,95.0,49.0,22.74,Marketing,0.0,7.6,0.0,CUST-078,South,Atlanta Store
+2024-10-07,RET-1821,Yoga Mat,Fitness,3,32.0,96.0,42.0,26.36,Utilities,0.0,7.68,0.0,CUST-051,West,Seattle Outlet
+2024-10-07,RET-1822,Smart Watch,Electronics,2,199.0,398.0,236.0,28.0,Rent,0.0,31.84,0.0,CUST-033,West,Seattle Outlet
+2024-10-07,RET-1823,Smart Watch,Electronics,2,199.0,398.0,236.0,28.92,Rent,0.0,31.84,0.0,CUST-081,North,Chicago Hub
+2024-10-08,RET-1824,Yoga Mat,Fitness,1,32.0,32.0,14.0,17.58,Utilities,0.0,2.56,0.0,CUST-115,East,NYC Flagship
+2024-10-08,RET-1825,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,25.72,Marketing,0.0,38.4,0.0,CUST-061,South,Atlanta Store
+2024-10-09,RET-1826,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,31.97,Marketing,7.5,11.4,0.0,CUST-057,West,Seattle Outlet
+2024-10-09,RET-1827,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,12.84,Logistics,3.75,5.7,0.0,CUST-061,West,Seattle Outlet
+2024-10-10,RET-1828,Backpack Pro,Accessories,3,65.0,195.0,93.0,12.15,Logistics,0.0,15.6,0.0,CUST-043,West,Seattle Outlet
+2024-10-10,RET-1829,Running Shoes,Apparel,2,110.0,220.0,112.0,15.13,Logistics,0.0,17.6,0.0,CUST-109,West,Seattle Outlet
+2024-10-10,RET-1830,Backpack Pro,Accessories,1,65.0,58.5,31.0,13.69,Payroll,6.5,4.68,0.0,CUST-008,East,NYC Flagship
+2024-10-11,RET-1831,Wireless Headphones,Electronics,3,89.0,253.65,144.0,20.9,Logistics,13.35,20.29,0.0,CUST-021,East,NYC Flagship
+2024-10-11,RET-1832,Denim Jacket,Apparel,3,95.0,285.0,147.0,26.28,Marketing,0.0,22.8,0.0,CUST-023,East,NYC Flagship
+2024-10-12,RET-1833,Smart Watch,Electronics,2,199.0,398.0,236.0,23.07,Rent,0.0,31.84,0.0,CUST-041,East,NYC Flagship
+2024-10-12,RET-1834,Yoga Mat,Fitness,4,32.0,121.6,56.0,27.96,Payroll,6.4,9.73,0.0,CUST-031,North,Chicago Hub
+2024-10-12,RET-1835,Yoga Mat,Fitness,4,32.0,128.0,56.0,30.7,Logistics,0.0,10.24,0.0,CUST-094,South,Atlanta Store
+2024-10-12,RET-1836,Wireless Headphones,Electronics,4,89.0,356.0,192.0,23.02,Rent,0.0,28.48,0.0,CUST-074,West,Seattle Outlet
+2024-10-13,RET-1837,Wireless Headphones,Electronics,4,89.0,320.4,192.0,26.83,Utilities,35.6,25.63,0.0,CUST-045,North,Chicago Hub
+2024-10-13,RET-1838,Yoga Mat,Fitness,1,32.0,28.8,14.0,13.35,Rent,3.2,2.3,0.0,CUST-105,West,Seattle Outlet
+2024-10-13,RET-1839,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,12.5,Rent,3.75,5.7,7.12,CUST-095,West,Seattle Outlet
+2024-10-13,RET-1840,Denim Jacket,Apparel,3,95.0,256.5,147.0,23.37,Rent,28.5,20.52,0.0,CUST-010,West,Seattle Outlet
+2024-10-14,RET-1841,Denim Jacket,Apparel,2,95.0,171.0,98.0,29.54,Marketing,19.0,13.68,0.0,CUST-062,South,Atlanta Store
+2024-10-14,RET-1842,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,25.12,Utilities,0.0,18.0,0.0,CUST-007,East,NYC Flagship
+2024-10-15,RET-1843,Backpack Pro,Accessories,1,65.0,58.5,31.0,21.72,Logistics,6.5,4.68,0.0,CUST-075,East,NYC Flagship
+2024-10-15,RET-1844,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,31.58,Utilities,32.0,23.04,0.0,CUST-119,North,Chicago Hub
+2024-10-15,RET-1845,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,14.93,Utilities,0.0,25.6,0.0,CUST-086,North,Chicago Hub
+2024-10-16,RET-1846,Wireless Headphones,Electronics,2,89.0,178.0,96.0,15.31,Logistics,0.0,14.24,0.0,CUST-071,West,Seattle Outlet
+2024-10-16,RET-1847,Running Shoes,Apparel,1,110.0,104.5,56.0,29.93,Payroll,5.5,8.36,0.0,CUST-004,South,Atlanta Store
+2024-10-16,RET-1848,Backpack Pro,Accessories,2,65.0,130.0,62.0,21.43,Rent,0.0,10.4,0.0,CUST-101,West,Seattle Outlet
+2024-10-17,RET-1849,Backpack Pro,Accessories,2,65.0,123.5,62.0,23.64,Rent,6.5,9.88,0.0,CUST-065,South,Atlanta Store
+2024-10-17,RET-1850,Running Shoes,Apparel,1,110.0,110.0,56.0,19.19,Utilities,0.0,8.8,0.0,CUST-066,West,Seattle Outlet
+2024-10-17,RET-1851,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,27.57,Marketing,0.0,12.0,0.0,CUST-081,North,Chicago Hub
+2024-10-18,RET-1852,Yoga Mat,Fitness,2,32.0,64.0,28.0,21.37,Logistics,0.0,5.12,0.0,CUST-071,East,NYC Flagship
+2024-10-18,RET-1853,Denim Jacket,Apparel,3,95.0,285.0,147.0,15.27,Utilities,0.0,22.8,0.0,CUST-045,South,Atlanta Store
+2024-10-18,RET-1854,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,17.14,Logistics,8.0,12.16,0.0,CUST-093,East,NYC Flagship
+2024-10-18,RET-1855,Backpack Pro,Accessories,2,65.0,130.0,62.0,22.21,Payroll,0.0,10.4,13.0,CUST-037,West,Seattle Outlet
+2024-10-19,RET-1856,Running Shoes,Apparel,3,110.0,330.0,168.0,19.59,Payroll,0.0,26.4,0.0,CUST-065,East,NYC Flagship
+2024-10-19,RET-1857,Running Shoes,Apparel,3,110.0,330.0,168.0,18.16,Payroll,0.0,26.4,33.0,CUST-096,North,Chicago Hub
+2024-10-19,RET-1858,Backpack Pro,Accessories,4,65.0,260.0,124.0,23.35,Payroll,0.0,20.8,0.0,CUST-096,West,Seattle Outlet
+2024-10-20,RET-1859,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,12.82,Payroll,0.0,6.0,0.0,CUST-038,South,Atlanta Store
+2024-10-20,RET-1860,Running Shoes,Apparel,4,110.0,396.0,224.0,21.16,Marketing,44.0,31.68,0.0,CUST-046,East,NYC Flagship
+2024-10-20,RET-1861,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,28.84,Utilities,7.5,11.4,14.25,CUST-116,South,Atlanta Store
+2024-10-20,RET-1862,Denim Jacket,Apparel,3,95.0,270.75,147.0,18.69,Marketing,14.25,21.66,0.0,CUST-018,West,Seattle Outlet
+2024-10-21,RET-1863,Denim Jacket,Apparel,2,95.0,180.5,98.0,20.3,Logistics,9.5,14.44,0.0,CUST-043,North,Chicago Hub
+2024-10-21,RET-1864,Smart Watch,Electronics,1,199.0,189.05,118.0,15.31,Rent,9.95,15.12,0.0,CUST-043,West,Seattle Outlet
+2024-10-21,RET-1865,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,17.57,Payroll,48.0,34.56,0.0,CUST-003,West,Seattle Outlet
+2024-10-21,RET-1866,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,22.73,Utilities,16.0,11.52,0.0,CUST-107,North,Chicago Hub
+2024-10-22,RET-1867,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,24.72,Logistics,48.0,34.56,0.0,CUST-095,South,Atlanta Store
+2024-10-22,RET-1868,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,27.52,Rent,16.0,11.52,0.0,CUST-014,South,Atlanta Store
+2024-10-23,RET-1869,Smart Watch,Electronics,3,199.0,537.3,354.0,31.92,Utilities,59.7,42.98,0.0,CUST-089,East,NYC Flagship
+2024-10-23,RET-1870,Wireless Headphones,Electronics,1,89.0,89.0,48.0,21.88,Payroll,0.0,7.12,0.0,CUST-027,South,Atlanta Store
+2024-10-23,RET-1871,Yoga Mat,Fitness,1,32.0,32.0,14.0,24.36,Rent,0.0,2.56,0.0,CUST-094,West,Seattle Outlet
+2024-10-23,RET-1872,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,15.75,Payroll,0.0,6.0,0.0,CUST-046,North,Chicago Hub
+2024-10-24,RET-1873,Wireless Headphones,Electronics,2,89.0,169.1,96.0,29.55,Logistics,8.9,13.53,0.0,CUST-015,West,Seattle Outlet
+2024-10-24,RET-1874,Denim Jacket,Apparel,1,95.0,95.0,49.0,17.97,Marketing,0.0,7.6,0.0,CUST-091,North,Chicago Hub
+2024-10-24,RET-1875,Backpack Pro,Accessories,1,65.0,65.0,31.0,27.47,Logistics,0.0,5.2,0.0,CUST-102,East,NYC Flagship
+2024-10-24,RET-1876,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,25.63,Logistics,7.5,11.4,0.0,CUST-028,North,Chicago Hub
+2024-10-25,RET-1877,Denim Jacket,Apparel,2,95.0,180.5,98.0,21.63,Payroll,9.5,14.44,0.0,CUST-060,West,Seattle Outlet
+2024-10-25,RET-1878,Denim Jacket,Apparel,1,95.0,95.0,49.0,14.83,Marketing,0.0,7.6,0.0,CUST-012,North,Chicago Hub
+2024-10-25,RET-1879,Smart Watch,Electronics,3,199.0,597.0,354.0,21.87,Rent,0.0,47.76,0.0,CUST-018,North,Chicago Hub
+2024-10-25,RET-1880,Smart Watch,Electronics,2,199.0,378.1,236.0,26.51,Logistics,19.9,30.25,0.0,CUST-055,South,Atlanta Store
+2024-10-26,RET-1881,Running Shoes,Apparel,1,110.0,104.5,56.0,25.51,Payroll,5.5,8.36,10.45,CUST-030,South,Atlanta Store
+2024-10-26,RET-1882,Running Shoes,Apparel,3,110.0,297.0,168.0,12.49,Payroll,33.0,23.76,0.0,CUST-084,West,Seattle Outlet
+2024-10-27,RET-1883,Backpack Pro,Accessories,4,65.0,260.0,124.0,15.21,Payroll,0.0,20.8,0.0,CUST-068,North,Chicago Hub
+2024-10-27,RET-1884,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,23.52,Rent,0.0,51.2,0.0,CUST-060,West,Seattle Outlet
+2024-10-27,RET-1885,Smart Watch,Electronics,1,199.0,179.1,118.0,28.97,Rent,19.9,14.33,0.0,CUST-101,West,Seattle Outlet
+2024-10-28,RET-1886,Smart Watch,Electronics,3,199.0,597.0,354.0,13.51,Marketing,0.0,47.76,0.0,CUST-081,West,Seattle Outlet
+2024-10-28,RET-1887,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,25.44,Utilities,48.0,34.56,0.0,CUST-092,West,Seattle Outlet
+2024-10-29,RET-1888,Denim Jacket,Apparel,2,95.0,190.0,98.0,16.71,Marketing,0.0,15.2,0.0,CUST-104,West,Seattle Outlet
+2024-10-29,RET-1889,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,31.56,Payroll,0.0,18.0,0.0,CUST-104,East,NYC Flagship
+2024-10-30,RET-1890,Running Shoes,Apparel,1,110.0,110.0,56.0,24.46,Payroll,0.0,8.8,0.0,CUST-110,West,Seattle Outlet
+2024-10-30,RET-1891,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,18.44,Logistics,24.0,36.48,0.0,CUST-103,South,Atlanta Store
+2024-10-30,RET-1892,Backpack Pro,Accessories,1,65.0,65.0,31.0,29.28,Utilities,0.0,5.2,0.0,CUST-037,East,NYC Flagship
+2024-10-31,RET-1893,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,14.72,Payroll,32.0,23.04,0.0,CUST-057,South,Atlanta Store
+2024-10-31,RET-1894,Denim Jacket,Apparel,2,95.0,180.5,98.0,30.77,Utilities,9.5,14.44,0.0,CUST-090,South,Atlanta Store
+2024-11-01,RET-1895,Backpack Pro,Accessories,4,65.0,260.0,124.0,28.99,Logistics,0.0,20.8,0.0,CUST-040,East,NYC Flagship
+2024-11-01,RET-1896,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,20.94,Marketing,0.0,6.0,0.0,CUST-039,North,Chicago Hub
+2024-11-01,RET-1897,Denim Jacket,Apparel,2,95.0,180.5,98.0,18.81,Rent,9.5,14.44,0.0,CUST-083,East,NYC Flagship
+2024-11-02,RET-1898,Running Shoes,Apparel,5,110.0,522.5,280.0,21.48,Payroll,27.5,41.8,52.25,CUST-052,North,Chicago Hub
+2024-11-02,RET-1899,Wireless Headphones,Electronics,3,89.0,253.65,144.0,16.3,Logistics,13.35,20.29,0.0,CUST-090,South,Atlanta Store
+2024-11-03,RET-1900,Yoga Mat,Fitness,3,32.0,86.4,42.0,14.52,Marketing,9.6,6.91,0.0,CUST-015,North,Chicago Hub
+2024-11-03,RET-1901,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,14.15,Logistics,48.0,34.56,0.0,CUST-069,West,Seattle Outlet
+2024-11-04,RET-1902,Running Shoes,Apparel,2,110.0,198.0,112.0,13.66,Logistics,22.0,15.84,0.0,CUST-053,East,NYC Flagship
+2024-11-04,RET-1903,Denim Jacket,Apparel,1,95.0,90.25,49.0,29.5,Logistics,4.75,7.22,0.0,CUST-083,South,Atlanta Store
+2024-11-04,RET-1904,Smart Watch,Electronics,3,199.0,597.0,354.0,17.62,Payroll,0.0,47.76,0.0,CUST-005,North,Chicago Hub
+2024-11-05,RET-1905,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,13.55,Marketing,0.0,12.8,0.0,CUST-105,North,Chicago Hub
+2024-11-05,RET-1906,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,26.74,Marketing,0.0,51.2,0.0,CUST-119,West,Seattle Outlet
+2024-11-05,RET-1907,Smart Watch,Electronics,2,199.0,398.0,236.0,29.13,Marketing,0.0,31.84,0.0,CUST-087,North,Chicago Hub
+2024-11-06,RET-1908,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,20.0,Marketing,0.0,18.0,0.0,CUST-046,North,Chicago Hub
+2024-11-06,RET-1909,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,27.51,Utilities,0.0,25.6,0.0,CUST-057,South,Atlanta Store
+2024-11-07,RET-1910,Backpack Pro,Accessories,2,65.0,130.0,62.0,14.68,Logistics,0.0,10.4,0.0,CUST-036,West,Seattle Outlet
+2024-11-07,RET-1911,Yoga Mat,Fitness,1,32.0,32.0,14.0,18.93,Utilities,0.0,2.56,0.0,CUST-095,East,NYC Flagship
+2024-11-07,RET-1912,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,23.34,Rent,3.75,5.7,0.0,CUST-024,South,Atlanta Store
+2024-11-07,RET-1913,Yoga Mat,Fitness,2,32.0,60.8,28.0,14.97,Utilities,3.2,4.86,0.0,CUST-054,South,Atlanta Store
+2024-11-08,RET-1914,Denim Jacket,Apparel,3,95.0,256.5,147.0,18.73,Marketing,28.5,20.52,0.0,CUST-085,South,Atlanta Store
+2024-11-08,RET-1915,Yoga Mat,Fitness,2,32.0,64.0,28.0,18.33,Marketing,0.0,5.12,0.0,CUST-048,South,Atlanta Store
+2024-11-09,RET-1916,Wireless Headphones,Electronics,3,89.0,267.0,144.0,26.92,Marketing,0.0,21.36,0.0,CUST-082,East,NYC Flagship
+2024-11-09,RET-1917,Running Shoes,Apparel,1,110.0,110.0,56.0,16.19,Rent,0.0,8.8,0.0,CUST-027,South,Atlanta Store
+2024-11-09,RET-1918,Coffee Maker,Home & Kitchen,5,75.0,375.0,205.0,12.73,Utilities,0.0,30.0,0.0,CUST-053,South,Atlanta Store
+2024-11-09,RET-1919,Denim Jacket,Apparel,4,95.0,342.0,196.0,15.93,Payroll,38.0,27.36,0.0,CUST-064,South,Atlanta Store
+2024-11-10,RET-1920,Smart Watch,Electronics,1,199.0,179.1,118.0,20.3,Logistics,19.9,14.33,0.0,CUST-076,South,Atlanta Store
+2024-11-10,RET-1921,Backpack Pro,Accessories,3,65.0,175.5,93.0,22.08,Logistics,19.5,14.04,0.0,CUST-058,North,Chicago Hub
+2024-11-11,RET-1922,Yoga Mat,Fitness,3,32.0,96.0,42.0,25.18,Rent,0.0,7.68,0.0,CUST-068,North,Chicago Hub
+2024-11-11,RET-1923,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,19.95,Marketing,8.0,12.16,0.0,CUST-001,East,NYC Flagship
+2024-11-11,RET-1924,Wireless Headphones,Electronics,2,89.0,178.0,96.0,20.61,Utilities,0.0,14.24,0.0,CUST-010,West,Seattle Outlet
+2024-11-11,RET-1925,Yoga Mat,Fitness,2,32.0,60.8,28.0,31.95,Logistics,3.2,4.86,0.0,CUST-110,West,Seattle Outlet
+2024-11-12,RET-1926,Denim Jacket,Apparel,2,95.0,171.0,98.0,26.99,Logistics,19.0,13.68,0.0,CUST-042,West,Seattle Outlet
+2024-11-12,RET-1927,Running Shoes,Apparel,1,110.0,110.0,56.0,17.48,Utilities,0.0,8.8,11.0,CUST-111,East,NYC Flagship
+2024-11-13,RET-1928,Denim Jacket,Apparel,2,95.0,190.0,98.0,21.58,Marketing,0.0,15.2,0.0,CUST-101,North,Chicago Hub
+2024-11-13,RET-1929,Denim Jacket,Apparel,4,95.0,380.0,196.0,12.92,Payroll,0.0,30.4,0.0,CUST-056,East,NYC Flagship
+2024-11-13,RET-1930,Coffee Maker,Home & Kitchen,4,75.0,285.0,164.0,23.89,Utilities,15.0,22.8,0.0,CUST-052,West,Seattle Outlet
+2024-11-13,RET-1931,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,22.15,Payroll,11.25,17.1,0.0,CUST-112,North,Chicago Hub
+2024-11-14,RET-1932,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,22.81,Payroll,0.0,6.0,0.0,CUST-108,North,Chicago Hub
+2024-11-14,RET-1933,Denim Jacket,Apparel,2,95.0,190.0,98.0,26.08,Payroll,0.0,15.2,0.0,CUST-117,East,NYC Flagship
+2024-11-14,RET-1934,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,27.74,Rent,15.0,10.8,0.0,CUST-094,South,Atlanta Store
+2024-11-15,RET-1935,Running Shoes,Apparel,3,110.0,330.0,168.0,26.8,Rent,0.0,26.4,0.0,CUST-040,North,Chicago Hub
+2024-11-15,RET-1936,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,14.46,Logistics,0.0,51.2,64.0,CUST-019,West,Seattle Outlet
+2024-11-15,RET-1937,Wireless Headphones,Electronics,4,89.0,356.0,192.0,20.58,Payroll,0.0,28.48,0.0,CUST-047,South,Atlanta Store
+2024-11-15,RET-1938,Wireless Headphones,Electronics,2,89.0,178.0,96.0,14.73,Marketing,0.0,14.24,0.0,CUST-093,East,NYC Flagship
+2024-11-16,RET-1939,Running Shoes,Apparel,3,110.0,330.0,168.0,13.73,Logistics,0.0,26.4,0.0,CUST-016,East,NYC Flagship
+2024-11-16,RET-1940,Backpack Pro,Accessories,4,65.0,247.0,124.0,17.57,Marketing,13.0,19.76,24.7,CUST-097,South,Atlanta Store
+2024-11-17,RET-1941,Wireless Headphones,Electronics,5,89.0,445.0,240.0,25.24,Logistics,0.0,35.6,0.0,CUST-014,South,Atlanta Store
+2024-11-17,RET-1942,Denim Jacket,Apparel,3,95.0,285.0,147.0,24.71,Payroll,0.0,22.8,0.0,CUST-052,South,Atlanta Store
+2024-11-17,RET-1943,Denim Jacket,Apparel,1,95.0,90.25,49.0,22.39,Payroll,4.75,7.22,0.0,CUST-066,East,NYC Flagship
+2024-11-18,RET-1944,Running Shoes,Apparel,3,110.0,330.0,168.0,14.99,Payroll,0.0,26.4,0.0,CUST-111,East,NYC Flagship
+2024-11-18,RET-1945,Denim Jacket,Apparel,4,95.0,380.0,196.0,28.91,Payroll,0.0,30.4,0.0,CUST-099,East,NYC Flagship
+2024-11-18,RET-1946,Wireless Headphones,Electronics,1,89.0,80.1,48.0,16.5,Payroll,8.9,6.41,0.0,CUST-119,East,NYC Flagship
+2024-11-18,RET-1947,Smart Watch,Electronics,2,199.0,378.1,236.0,21.62,Payroll,19.9,30.25,0.0,CUST-007,South,Atlanta Store
+2024-11-19,RET-1948,Backpack Pro,Accessories,3,65.0,175.5,93.0,21.98,Marketing,19.5,14.04,0.0,CUST-035,East,NYC Flagship
+2024-11-19,RET-1949,Backpack Pro,Accessories,1,65.0,58.5,31.0,23.44,Payroll,6.5,4.68,0.0,CUST-105,West,Seattle Outlet
+2024-11-20,RET-1950,Wireless Headphones,Electronics,1,89.0,89.0,48.0,21.31,Payroll,0.0,7.12,0.0,CUST-005,East,NYC Flagship
+2024-11-20,RET-1951,Coffee Maker,Home & Kitchen,4,75.0,270.0,164.0,26.98,Payroll,30.0,21.6,0.0,CUST-015,West,Seattle Outlet
+2024-11-20,RET-1952,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,15.22,Utilities,0.0,38.4,0.0,CUST-087,West,Seattle Outlet
+2024-11-21,RET-1953,Denim Jacket,Apparel,4,95.0,380.0,196.0,16.32,Marketing,0.0,30.4,0.0,CUST-058,East,NYC Flagship
+2024-11-21,RET-1954,Smart Watch,Electronics,3,199.0,597.0,354.0,24.6,Marketing,0.0,47.76,0.0,CUST-094,South,Atlanta Store
+2024-11-22,RET-1955,Smart Watch,Electronics,2,199.0,378.1,236.0,26.49,Rent,19.9,30.25,0.0,CUST-117,East,NYC Flagship
+2024-11-22,RET-1956,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,23.9,Logistics,0.0,38.4,0.0,CUST-075,North,Chicago Hub
+2024-11-23,RET-1957,Backpack Pro,Accessories,4,65.0,234.0,124.0,27.66,Logistics,26.0,18.72,0.0,CUST-079,East,NYC Flagship
+2024-11-23,RET-1958,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,16.76,Logistics,0.0,51.2,0.0,CUST-117,East,NYC Flagship
+2024-11-23,RET-1959,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,16.86,Rent,0.0,12.8,0.0,CUST-043,West,Seattle Outlet
+2024-11-23,RET-1960,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,21.73,Utilities,0.0,51.2,0.0,CUST-029,North,Chicago Hub
+2024-11-24,RET-1961,Running Shoes,Apparel,3,110.0,330.0,168.0,12.62,Payroll,0.0,26.4,0.0,CUST-074,North,Chicago Hub
+2024-11-24,RET-1962,Denim Jacket,Apparel,4,95.0,342.0,196.0,29.46,Rent,38.0,27.36,0.0,CUST-110,East,NYC Flagship
+2024-11-25,RET-1963,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,28.24,Payroll,0.0,12.0,0.0,CUST-109,North,Chicago Hub
+2024-11-25,RET-1964,Wireless Headphones,Electronics,4,89.0,356.0,192.0,15.21,Payroll,0.0,28.48,0.0,CUST-037,West,Seattle Outlet
+2024-11-25,RET-1965,Running Shoes,Apparel,2,110.0,209.0,112.0,30.39,Payroll,11.0,16.72,0.0,CUST-013,East,NYC Flagship
+2024-11-26,RET-1966,Wireless Headphones,Electronics,2,89.0,178.0,96.0,23.91,Marketing,0.0,14.24,0.0,CUST-038,West,Seattle Outlet
+2024-11-26,RET-1967,Running Shoes,Apparel,4,110.0,396.0,224.0,24.3,Utilities,44.0,31.68,0.0,CUST-041,North,Chicago Hub
+2024-11-26,RET-1968,Running Shoes,Apparel,3,110.0,330.0,168.0,12.88,Marketing,0.0,26.4,0.0,CUST-078,East,NYC Flagship
+2024-11-27,RET-1969,Air Purifier,Home & Kitchen,4,160.0,608.0,368.0,20.06,Payroll,32.0,48.64,0.0,CUST-028,East,NYC Flagship
+2024-11-27,RET-1970,Denim Jacket,Apparel,3,95.0,285.0,147.0,15.94,Rent,0.0,22.8,0.0,CUST-035,North,Chicago Hub
+2024-11-27,RET-1971,Yoga Mat,Fitness,3,32.0,96.0,42.0,20.75,Utilities,0.0,7.68,0.0,CUST-110,West,Seattle Outlet
+2024-11-28,RET-1972,Yoga Mat,Fitness,3,32.0,96.0,42.0,24.18,Marketing,0.0,7.68,0.0,CUST-094,West,Seattle Outlet
+2024-11-28,RET-1973,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,12.15,Utilities,7.5,11.4,14.25,CUST-102,South,Atlanta Store
+2024-11-28,RET-1974,Yoga Mat,Fitness,1,32.0,28.8,14.0,15.96,Utilities,3.2,2.3,0.0,CUST-044,North,Chicago Hub
+2024-11-29,RET-1975,Yoga Mat,Fitness,1,32.0,28.8,14.0,16.81,Payroll,3.2,2.3,0.0,CUST-018,East,NYC Flagship
+2024-11-29,RET-1976,Running Shoes,Apparel,2,110.0,220.0,112.0,31.98,Utilities,0.0,17.6,0.0,CUST-028,East,NYC Flagship
+2024-11-29,RET-1977,Yoga Mat,Fitness,4,32.0,128.0,56.0,16.51,Logistics,0.0,10.24,0.0,CUST-051,West,Seattle Outlet
+2024-11-29,RET-1978,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,17.49,Rent,0.0,18.0,0.0,CUST-066,West,Seattle Outlet
+2024-11-30,RET-1979,Denim Jacket,Apparel,5,95.0,451.25,245.0,15.22,Rent,23.75,36.1,0.0,CUST-108,East,NYC Flagship
+2024-11-30,RET-1980,Smart Watch,Electronics,3,199.0,597.0,354.0,24.47,Logistics,0.0,47.76,0.0,CUST-005,North,Chicago Hub
+2024-11-30,RET-1981,Smart Watch,Electronics,3,199.0,597.0,354.0,18.87,Utilities,0.0,47.76,0.0,CUST-028,South,Atlanta Store
+2024-11-30,RET-1982,Coffee Maker,Home & Kitchen,5,75.0,356.25,205.0,21.76,Logistics,18.75,28.5,0.0,CUST-057,East,NYC Flagship
+2024-12-01,RET-1983,Wireless Headphones,Electronics,3,89.0,253.65,144.0,23.63,Utilities,13.35,20.29,0.0,CUST-050,West,Seattle Outlet
+2024-12-01,RET-1984,Smart Watch,Electronics,1,199.0,179.1,118.0,27.68,Logistics,19.9,14.33,0.0,CUST-050,West,Seattle Outlet
+2024-12-02,RET-1985,Backpack Pro,Accessories,4,65.0,234.0,124.0,18.87,Utilities,26.0,18.72,0.0,CUST-054,South,Atlanta Store
+2024-12-02,RET-1986,Smart Watch,Electronics,1,199.0,199.0,118.0,24.87,Utilities,0.0,15.92,0.0,CUST-073,West,Seattle Outlet
+2024-12-02,RET-1987,Yoga Mat,Fitness,4,32.0,128.0,56.0,12.46,Utilities,0.0,10.24,0.0,CUST-105,West,Seattle Outlet
+2024-12-02,RET-1988,Denim Jacket,Apparel,3,95.0,285.0,147.0,17.76,Utilities,0.0,22.8,0.0,CUST-069,West,Seattle Outlet
+2024-12-03,RET-1989,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,27.07,Payroll,0.0,51.2,0.0,CUST-112,South,Atlanta Store
+2024-12-03,RET-1990,Wireless Headphones,Electronics,1,89.0,80.1,48.0,27.33,Logistics,8.9,6.41,0.0,CUST-007,North,Chicago Hub
+2024-12-03,RET-1991,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,20.63,Payroll,11.25,17.1,0.0,CUST-066,East,NYC Flagship
+2024-12-04,RET-1992,Denim Jacket,Apparel,3,95.0,270.75,147.0,30.33,Utilities,14.25,21.66,0.0,CUST-061,North,Chicago Hub
+2024-12-04,RET-1993,Backpack Pro,Accessories,1,65.0,58.5,31.0,21.56,Rent,6.5,4.68,0.0,CUST-043,South,Atlanta Store
+2024-12-04,RET-1994,Yoga Mat,Fitness,4,32.0,121.6,56.0,16.55,Rent,6.4,9.73,0.0,CUST-041,East,NYC Flagship
+2024-12-04,RET-1995,Yoga Mat,Fitness,3,32.0,96.0,42.0,30.59,Utilities,0.0,7.68,0.0,CUST-031,East,NYC Flagship
+2024-12-05,RET-1996,Smart Watch,Electronics,4,199.0,716.4,472.0,29.89,Marketing,79.6,57.31,0.0,CUST-033,North,Chicago Hub
+2024-12-05,RET-1997,Wireless Headphones,Electronics,3,89.0,267.0,144.0,16.35,Rent,0.0,21.36,0.0,CUST-008,North,Chicago Hub
+2024-12-06,RET-1998,Wireless Headphones,Electronics,2,89.0,169.1,96.0,18.04,Utilities,8.9,13.53,0.0,CUST-117,South,Atlanta Store
+2024-12-06,RET-1999,Backpack Pro,Accessories,2,65.0,123.5,62.0,24.98,Rent,6.5,9.88,0.0,CUST-037,West,Seattle Outlet
+2024-12-06,RET-2000,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,18.64,Marketing,0.0,38.4,0.0,CUST-077,South,Atlanta Store
+2024-12-07,RET-2001,Yoga Mat,Fitness,4,32.0,115.2,56.0,15.49,Logistics,12.8,9.22,0.0,CUST-006,East,NYC Flagship
+2024-12-07,RET-2002,Running Shoes,Apparel,1,110.0,110.0,56.0,22.57,Utilities,0.0,8.8,0.0,CUST-079,East,NYC Flagship
+2024-12-07,RET-2003,Denim Jacket,Apparel,3,95.0,285.0,147.0,13.09,Rent,0.0,22.8,0.0,CUST-104,East,NYC Flagship
+2024-12-07,RET-2004,Smart Watch,Electronics,1,199.0,189.05,118.0,23.45,Marketing,9.95,15.12,0.0,CUST-073,East,NYC Flagship
+2024-12-08,RET-2005,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,31.48,Marketing,0.0,51.2,0.0,CUST-080,North,Chicago Hub
+2024-12-08,RET-2006,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,17.15,Marketing,11.25,17.1,0.0,CUST-083,South,Atlanta Store
+2024-12-09,RET-2007,Yoga Mat,Fitness,1,32.0,32.0,14.0,12.39,Logistics,0.0,2.56,0.0,CUST-007,South,Atlanta Store
+2024-12-09,RET-2008,Smart Watch,Electronics,4,199.0,796.0,472.0,21.02,Logistics,0.0,63.68,0.0,CUST-030,North,Chicago Hub
+2024-12-10,RET-2009,Backpack Pro,Accessories,4,65.0,260.0,124.0,19.5,Utilities,0.0,20.8,0.0,CUST-073,West,Seattle Outlet
+2024-12-10,RET-2010,Wireless Headphones,Electronics,2,89.0,178.0,96.0,23.22,Rent,0.0,14.24,0.0,CUST-104,South,Atlanta Store
+2024-12-11,RET-2011,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,14.75,Rent,0.0,6.0,0.0,CUST-001,South,Atlanta Store
+2024-12-11,RET-2012,Smart Watch,Electronics,1,199.0,199.0,118.0,30.31,Payroll,0.0,15.92,0.0,CUST-049,North,Chicago Hub
+2024-12-12,RET-2013,Coffee Maker,Home & Kitchen,4,75.0,285.0,164.0,14.15,Marketing,15.0,22.8,0.0,CUST-084,East,NYC Flagship
+2024-12-12,RET-2014,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,18.12,Rent,0.0,18.0,0.0,CUST-108,East,NYC Flagship
+2024-12-13,RET-2015,Backpack Pro,Accessories,2,65.0,123.5,62.0,16.03,Utilities,6.5,9.88,0.0,CUST-013,West,Seattle Outlet
+2024-12-13,RET-2016,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,17.16,Rent,0.0,51.2,0.0,CUST-096,North,Chicago Hub
+2024-12-14,RET-2017,Yoga Mat,Fitness,4,32.0,115.2,56.0,20.53,Marketing,12.8,9.22,0.0,CUST-062,West,Seattle Outlet
+2024-12-14,RET-2018,Running Shoes,Apparel,5,110.0,550.0,280.0,29.71,Utilities,0.0,44.0,0.0,CUST-100,East,NYC Flagship
+2024-12-14,RET-2019,Smart Watch,Electronics,3,199.0,567.15,354.0,30.34,Payroll,29.85,45.37,0.0,CUST-017,North,Chicago Hub
+2024-12-15,RET-2020,Coffee Maker,Home & Kitchen,5,75.0,337.5,205.0,29.19,Utilities,37.5,27.0,0.0,CUST-046,East,NYC Flagship
+2024-12-15,RET-2021,Backpack Pro,Accessories,5,65.0,308.75,155.0,15.56,Utilities,16.25,24.7,0.0,CUST-088,West,Seattle Outlet
+2024-12-15,RET-2022,Yoga Mat,Fitness,5,32.0,160.0,70.0,19.57,Logistics,0.0,12.8,0.0,CUST-024,South,Atlanta Store
+2024-12-16,RET-2023,Wireless Headphones,Electronics,1,89.0,84.55,48.0,24.17,Utilities,4.45,6.76,0.0,CUST-089,West,Seattle Outlet
+2024-12-16,RET-2024,Smart Watch,Electronics,3,199.0,567.15,354.0,27.25,Logistics,29.85,45.37,0.0,CUST-118,South,Atlanta Store
+2024-12-16,RET-2025,Denim Jacket,Apparel,2,95.0,180.5,98.0,13.85,Payroll,9.5,14.44,0.0,CUST-089,West,Seattle Outlet
+2024-12-16,RET-2026,Denim Jacket,Apparel,1,95.0,85.5,49.0,12.25,Marketing,9.5,6.84,0.0,CUST-043,East,NYC Flagship
+2024-12-17,RET-2027,Wireless Headphones,Electronics,4,89.0,356.0,192.0,17.64,Payroll,0.0,28.48,0.0,CUST-051,East,NYC Flagship
+2024-12-17,RET-2028,Backpack Pro,Accessories,2,65.0,130.0,62.0,18.9,Rent,0.0,10.4,0.0,CUST-048,West,Seattle Outlet
+2024-12-17,RET-2029,Denim Jacket,Apparel,1,95.0,85.5,49.0,18.56,Utilities,9.5,6.84,0.0,CUST-011,North,Chicago Hub
+2024-12-18,RET-2030,Air Purifier,Home & Kitchen,4,160.0,640.0,368.0,14.93,Rent,0.0,51.2,0.0,CUST-110,West,Seattle Outlet
+2024-12-18,RET-2031,Denim Jacket,Apparel,2,95.0,171.0,98.0,27.32,Utilities,19.0,13.68,0.0,CUST-032,West,Seattle Outlet
+2024-12-18,RET-2032,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,27.51,Rent,0.0,25.6,0.0,CUST-040,North,Chicago Hub
+2024-12-18,RET-2033,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,18.79,Logistics,0.0,38.4,0.0,CUST-083,East,NYC Flagship
+2024-12-19,RET-2034,Denim Jacket,Apparel,4,95.0,361.0,196.0,13.39,Marketing,19.0,28.88,0.0,CUST-087,East,NYC Flagship
+2024-12-19,RET-2035,Yoga Mat,Fitness,3,32.0,91.2,42.0,30.26,Utilities,4.8,7.3,0.0,CUST-090,North,Chicago Hub
+2024-12-20,RET-2036,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,23.91,Logistics,48.0,34.56,0.0,CUST-039,East,NYC Flagship
+2024-12-20,RET-2037,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,13.55,Logistics,0.0,18.0,0.0,CUST-101,South,Atlanta Store
+2024-12-20,RET-2038,Running Shoes,Apparel,4,110.0,440.0,224.0,20.56,Logistics,0.0,35.2,0.0,CUST-047,West,Seattle Outlet
+2024-12-21,RET-2039,Wireless Headphones,Electronics,5,89.0,445.0,240.0,31.94,Logistics,0.0,35.6,0.0,CUST-004,North,Chicago Hub
+2024-12-21,RET-2040,Denim Jacket,Apparel,4,95.0,361.0,196.0,17.11,Marketing,19.0,28.88,0.0,CUST-086,North,Chicago Hub
+2024-12-21,RET-2041,Running Shoes,Apparel,1,110.0,99.0,56.0,25.93,Logistics,11.0,7.92,0.0,CUST-094,East,NYC Flagship
+2024-12-21,RET-2042,Backpack Pro,Accessories,1,65.0,65.0,31.0,13.72,Rent,0.0,5.2,0.0,CUST-023,South,Atlanta Store
+2024-12-22,RET-2043,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,31.57,Utilities,0.0,18.0,0.0,CUST-001,West,Seattle Outlet
+2024-12-22,RET-2044,Coffee Maker,Home & Kitchen,1,75.0,71.25,41.0,18.51,Utilities,3.75,5.7,0.0,CUST-045,South,Atlanta Store
+2024-12-22,RET-2045,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,19.68,Marketing,8.0,12.16,0.0,CUST-088,North,Chicago Hub
+2024-12-23,RET-2046,Wireless Headphones,Electronics,3,89.0,253.65,144.0,15.27,Marketing,13.35,20.29,0.0,CUST-027,South,Atlanta Store
+2024-12-23,RET-2047,Denim Jacket,Apparel,4,95.0,380.0,196.0,18.62,Utilities,0.0,30.4,0.0,CUST-023,West,Seattle Outlet
+2024-12-24,RET-2048,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,14.96,Rent,0.0,25.6,0.0,CUST-006,South,Atlanta Store
+2024-12-24,RET-2049,Smart Watch,Electronics,4,199.0,716.4,472.0,12.12,Utilities,79.6,57.31,0.0,CUST-110,South,Atlanta Store
+2024-12-24,RET-2050,Backpack Pro,Accessories,1,65.0,58.5,31.0,30.56,Logistics,6.5,4.68,0.0,CUST-018,East,NYC Flagship
+2024-12-24,RET-2051,Denim Jacket,Apparel,1,95.0,95.0,49.0,20.54,Utilities,0.0,7.6,0.0,CUST-044,South,Atlanta Store
+2024-12-25,RET-2052,Smart Watch,Electronics,1,199.0,179.1,118.0,30.88,Marketing,19.9,14.33,0.0,CUST-019,East,NYC Flagship
+2024-12-25,RET-2053,Wireless Headphones,Electronics,1,89.0,80.1,48.0,26.78,Payroll,8.9,6.41,0.0,CUST-115,South,Atlanta Store
+2024-12-25,RET-2054,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,22.75,Marketing,15.0,10.8,0.0,CUST-054,North,Chicago Hub
+2024-12-25,RET-2055,Wireless Headphones,Electronics,1,89.0,84.55,48.0,15.49,Logistics,4.45,6.76,0.0,CUST-111,North,Chicago Hub
+2024-12-26,RET-2056,Denim Jacket,Apparel,1,95.0,95.0,49.0,13.27,Marketing,0.0,7.6,0.0,CUST-077,North,Chicago Hub
+2024-12-26,RET-2057,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,13.1,Rent,0.0,38.4,0.0,CUST-039,North,Chicago Hub
+2024-12-26,RET-2058,Yoga Mat,Fitness,1,32.0,32.0,14.0,13.93,Rent,0.0,2.56,0.0,CUST-045,West,Seattle Outlet
+2024-12-27,RET-2059,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,25.66,Rent,16.0,11.52,0.0,CUST-016,East,NYC Flagship
+2024-12-27,RET-2060,Backpack Pro,Accessories,1,65.0,65.0,31.0,31.98,Marketing,0.0,5.2,0.0,CUST-004,North,Chicago Hub
+2024-12-27,RET-2061,Wireless Headphones,Electronics,1,89.0,89.0,48.0,29.68,Payroll,0.0,7.12,0.0,CUST-109,South,Atlanta Store
+2024-12-28,RET-2062,Backpack Pro,Accessories,5,65.0,308.75,155.0,18.25,Utilities,16.25,24.7,0.0,CUST-110,North,Chicago Hub
+2024-12-28,RET-2063,Air Purifier,Home & Kitchen,5,160.0,720.0,460.0,17.01,Payroll,80.0,57.6,0.0,CUST-109,North,Chicago Hub
+2024-12-28,RET-2064,Backpack Pro,Accessories,3,65.0,195.0,93.0,15.42,Rent,0.0,15.6,0.0,CUST-076,South,Atlanta Store
+2024-12-28,RET-2065,Denim Jacket,Apparel,4,95.0,380.0,196.0,19.25,Marketing,0.0,30.4,0.0,CUST-004,North,Chicago Hub
+2024-12-29,RET-2066,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,14.02,Marketing,22.5,16.2,0.0,CUST-064,West,Seattle Outlet
+2024-12-29,RET-2067,Wireless Headphones,Electronics,3,89.0,267.0,144.0,31.62,Marketing,0.0,21.36,0.0,CUST-021,East,NYC Flagship
+2024-12-30,RET-2068,Running Shoes,Apparel,2,110.0,209.0,112.0,16.99,Utilities,11.0,16.72,0.0,CUST-026,North,Chicago Hub
+2024-12-30,RET-2069,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,18.13,Payroll,0.0,12.0,0.0,CUST-017,East,NYC Flagship
+2024-12-30,RET-2070,Running Shoes,Apparel,1,110.0,99.0,56.0,28.83,Logistics,11.0,7.92,0.0,CUST-097,West,Seattle Outlet
+2024-12-31,RET-2071,Yoga Mat,Fitness,2,32.0,57.6,28.0,17.96,Payroll,6.4,4.61,0.0,CUST-073,South,Atlanta Store
+2024-12-31,RET-2072,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,22.99,Rent,0.0,12.0,0.0,CUST-072,East,NYC Flagship
+2024-12-31,RET-2073,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,31.43,Marketing,11.25,17.1,0.0,CUST-074,North,Chicago Hub
+2025-01-01,RET-2074,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,19.0,Payroll,16.0,11.52,0.0,CUST-074,South,Atlanta Store
+2025-01-01,RET-2075,Running Shoes,Apparel,1,110.0,110.0,56.0,18.66,Logistics,0.0,8.8,0.0,CUST-042,East,NYC Flagship
+2025-01-01,RET-2076,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,14.02,Logistics,0.0,12.8,0.0,CUST-032,North,Chicago Hub
+2025-01-01,RET-2077,Running Shoes,Apparel,3,110.0,297.0,168.0,15.12,Payroll,33.0,23.76,0.0,CUST-088,West,Seattle Outlet
+2025-01-02,RET-2078,Denim Jacket,Apparel,3,95.0,285.0,147.0,22.02,Payroll,0.0,22.8,28.5,CUST-103,North,Chicago Hub
+2025-01-02,RET-2079,Yoga Mat,Fitness,1,32.0,32.0,14.0,25.53,Payroll,0.0,2.56,0.0,CUST-102,North,Chicago Hub
+2025-01-03,RET-2080,Yoga Mat,Fitness,1,32.0,30.4,14.0,26.34,Payroll,1.6,2.43,0.0,CUST-088,East,NYC Flagship
+2025-01-03,RET-2081,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,21.79,Utilities,0.0,12.8,0.0,CUST-112,West,Seattle Outlet
+2025-01-03,RET-2082,Denim Jacket,Apparel,1,95.0,90.25,49.0,12.19,Marketing,4.75,7.22,0.0,CUST-109,South,Atlanta Store
+2025-01-03,RET-2083,Denim Jacket,Apparel,1,95.0,90.25,49.0,23.49,Logistics,4.75,7.22,0.0,CUST-060,East,NYC Flagship
+2025-01-04,RET-2084,Backpack Pro,Accessories,2,65.0,130.0,62.0,30.21,Utilities,0.0,10.4,0.0,CUST-066,South,Atlanta Store
+2025-01-04,RET-2085,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,20.58,Payroll,0.0,12.0,0.0,CUST-085,North,Chicago Hub
+2025-01-04,RET-2086,Denim Jacket,Apparel,1,95.0,90.25,49.0,25.03,Utilities,4.75,7.22,0.0,CUST-075,South,Atlanta Store
+2025-01-05,RET-2087,Running Shoes,Apparel,1,110.0,110.0,56.0,13.37,Logistics,0.0,8.8,0.0,CUST-076,South,Atlanta Store
+2025-01-05,RET-2088,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,12.21,Marketing,7.5,11.4,0.0,CUST-105,South,Atlanta Store
+2025-01-05,RET-2089,Denim Jacket,Apparel,2,95.0,180.5,98.0,18.07,Marketing,9.5,14.44,0.0,CUST-029,East,NYC Flagship
+2025-01-05,RET-2090,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,14.26,Utilities,15.0,10.8,0.0,CUST-050,North,Chicago Hub
+2025-01-06,RET-2091,Denim Jacket,Apparel,1,95.0,90.25,49.0,23.25,Rent,4.75,7.22,0.0,CUST-047,North,Chicago Hub
+2025-01-06,RET-2092,Wireless Headphones,Electronics,3,89.0,240.3,144.0,24.45,Logistics,26.7,19.22,0.0,CUST-028,East,NYC Flagship
+2025-01-06,RET-2093,Yoga Mat,Fitness,2,32.0,64.0,28.0,15.65,Logistics,0.0,5.12,0.0,CUST-106,West,Seattle Outlet
+2025-01-06,RET-2094,Running Shoes,Apparel,1,110.0,104.5,56.0,17.77,Logistics,5.5,8.36,0.0,CUST-025,East,NYC Flagship
+2025-01-07,RET-2095,Backpack Pro,Accessories,3,65.0,195.0,93.0,20.37,Rent,0.0,15.6,0.0,CUST-063,West,Seattle Outlet
+2025-01-07,RET-2096,Wireless Headphones,Electronics,1,89.0,89.0,48.0,25.92,Rent,0.0,7.12,0.0,CUST-113,East,NYC Flagship
+2025-01-07,RET-2097,Smart Watch,Electronics,2,199.0,398.0,236.0,24.3,Marketing,0.0,31.84,0.0,CUST-070,West,Seattle Outlet
+2025-01-07,RET-2098,Yoga Mat,Fitness,2,32.0,60.8,28.0,30.08,Utilities,3.2,4.86,0.0,CUST-070,South,Atlanta Store
+2025-01-08,RET-2099,Backpack Pro,Accessories,2,65.0,117.0,62.0,29.35,Utilities,13.0,9.36,0.0,CUST-045,South,Atlanta Store
+2025-01-08,RET-2100,Yoga Mat,Fitness,1,32.0,30.4,14.0,12.3,Marketing,1.6,2.43,0.0,CUST-009,East,NYC Flagship
+2025-01-09,RET-2101,Running Shoes,Apparel,3,110.0,330.0,168.0,14.11,Logistics,0.0,26.4,0.0,CUST-029,West,Seattle Outlet
+2025-01-09,RET-2102,Denim Jacket,Apparel,2,95.0,190.0,98.0,14.48,Marketing,0.0,15.2,0.0,CUST-070,West,Seattle Outlet
+2025-01-09,RET-2103,Backpack Pro,Accessories,2,65.0,123.5,62.0,13.94,Rent,6.5,9.88,0.0,CUST-100,West,Seattle Outlet
+2025-01-10,RET-2104,Backpack Pro,Accessories,3,65.0,185.25,93.0,30.08,Utilities,9.75,14.82,0.0,CUST-100,East,NYC Flagship
+2025-01-10,RET-2105,Yoga Mat,Fitness,1,32.0,30.4,14.0,23.01,Payroll,1.6,2.43,0.0,CUST-117,East,NYC Flagship
+2025-01-11,RET-2106,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,31.94,Rent,0.0,25.6,0.0,CUST-016,North,Chicago Hub
+2025-01-11,RET-2107,Wireless Headphones,Electronics,3,89.0,253.65,144.0,13.37,Marketing,13.35,20.29,0.0,CUST-080,North,Chicago Hub
+2025-01-11,RET-2108,Backpack Pro,Accessories,3,65.0,175.5,93.0,18.45,Logistics,19.5,14.04,0.0,CUST-050,West,Seattle Outlet
+2025-01-11,RET-2109,Backpack Pro,Accessories,2,65.0,130.0,62.0,25.62,Payroll,0.0,10.4,0.0,CUST-092,South,Atlanta Store
+2025-01-12,RET-2110,Yoga Mat,Fitness,1,32.0,28.8,14.0,25.36,Rent,3.2,2.3,0.0,CUST-109,South,Atlanta Store
+2025-01-12,RET-2111,Running Shoes,Apparel,2,110.0,209.0,112.0,27.76,Payroll,11.0,16.72,0.0,CUST-107,North,Chicago Hub
+2025-01-12,RET-2112,Smart Watch,Electronics,2,199.0,398.0,236.0,31.08,Utilities,0.0,31.84,0.0,CUST-116,East,NYC Flagship
+2025-01-12,RET-2113,Wireless Headphones,Electronics,3,89.0,267.0,144.0,27.19,Payroll,0.0,21.36,0.0,CUST-090,North,Chicago Hub
+2025-01-13,RET-2114,Wireless Headphones,Electronics,1,89.0,89.0,48.0,16.79,Rent,0.0,7.12,0.0,CUST-003,East,NYC Flagship
+2025-01-13,RET-2115,Wireless Headphones,Electronics,2,89.0,178.0,96.0,30.64,Logistics,0.0,14.24,0.0,CUST-098,North,Chicago Hub
+2025-01-14,RET-2116,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,19.03,Logistics,0.0,12.8,0.0,CUST-089,West,Seattle Outlet
+2025-01-14,RET-2117,Yoga Mat,Fitness,3,32.0,86.4,42.0,22.54,Payroll,9.6,6.91,0.0,CUST-027,North,Chicago Hub
+2025-01-14,RET-2118,Smart Watch,Electronics,1,199.0,189.05,118.0,26.48,Logistics,9.95,15.12,0.0,CUST-011,East,NYC Flagship
+2025-01-15,RET-2119,Backpack Pro,Accessories,3,65.0,195.0,93.0,16.87,Utilities,0.0,15.6,0.0,CUST-011,West,Seattle Outlet
+2025-01-15,RET-2120,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,21.26,Logistics,48.0,34.56,0.0,CUST-091,West,Seattle Outlet
+2025-01-15,RET-2121,Yoga Mat,Fitness,1,32.0,32.0,14.0,27.44,Rent,0.0,2.56,0.0,CUST-013,East,NYC Flagship
+2025-01-16,RET-2122,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,19.92,Logistics,32.0,23.04,0.0,CUST-050,East,NYC Flagship
+2025-01-16,RET-2123,Yoga Mat,Fitness,2,32.0,57.6,28.0,22.18,Payroll,6.4,4.61,0.0,CUST-087,East,NYC Flagship
+2025-01-16,RET-2124,Backpack Pro,Accessories,2,65.0,117.0,62.0,27.1,Logistics,13.0,9.36,0.0,CUST-062,West,Seattle Outlet
+2025-01-17,RET-2125,Wireless Headphones,Electronics,2,89.0,169.1,96.0,27.88,Marketing,8.9,13.53,0.0,CUST-030,East,NYC Flagship
+2025-01-17,RET-2126,Smart Watch,Electronics,1,199.0,199.0,118.0,25.92,Payroll,0.0,15.92,0.0,CUST-037,North,Chicago Hub
+2025-01-17,RET-2127,Yoga Mat,Fitness,1,32.0,32.0,14.0,15.17,Rent,0.0,2.56,0.0,CUST-057,East,NYC Flagship
+2025-01-17,RET-2128,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,25.42,Utilities,0.0,25.6,0.0,CUST-106,North,Chicago Hub
+2025-01-18,RET-2129,Yoga Mat,Fitness,2,32.0,60.8,28.0,13.93,Logistics,3.2,4.86,0.0,CUST-105,South,Atlanta Store
+2025-01-18,RET-2130,Backpack Pro,Accessories,2,65.0,130.0,62.0,19.54,Logistics,0.0,10.4,0.0,CUST-040,West,Seattle Outlet
+2025-01-19,RET-2131,Smart Watch,Electronics,2,199.0,398.0,236.0,30.83,Utilities,0.0,31.84,0.0,CUST-105,East,NYC Flagship
+2025-01-19,RET-2132,Running Shoes,Apparel,2,110.0,198.0,112.0,29.27,Marketing,22.0,15.84,0.0,CUST-012,North,Chicago Hub
+2025-01-19,RET-2133,Wireless Headphones,Electronics,3,89.0,267.0,144.0,23.63,Rent,0.0,21.36,0.0,CUST-079,South,Atlanta Store
+2025-01-20,RET-2134,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,12.61,Payroll,0.0,12.0,0.0,CUST-077,West,Seattle Outlet
+2025-01-20,RET-2135,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,28.53,Utilities,16.0,24.32,0.0,CUST-086,West,Seattle Outlet
+2025-01-20,RET-2136,Wireless Headphones,Electronics,1,89.0,89.0,48.0,17.79,Utilities,0.0,7.12,0.0,CUST-015,North,Chicago Hub
+2025-01-21,RET-2137,Running Shoes,Apparel,1,110.0,110.0,56.0,15.53,Utilities,0.0,8.8,0.0,CUST-003,North,Chicago Hub
+2025-01-21,RET-2138,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,27.7,Payroll,0.0,38.4,0.0,CUST-085,South,Atlanta Store
+2025-01-21,RET-2139,Backpack Pro,Accessories,1,65.0,65.0,31.0,15.16,Rent,0.0,5.2,0.0,CUST-089,South,Atlanta Store
+2025-01-22,RET-2140,Backpack Pro,Accessories,1,65.0,58.5,31.0,22.35,Utilities,6.5,4.68,0.0,CUST-101,North,Chicago Hub
+2025-01-22,RET-2141,Denim Jacket,Apparel,1,95.0,85.5,49.0,28.82,Utilities,9.5,6.84,0.0,CUST-063,East,NYC Flagship
+2025-01-22,RET-2142,Backpack Pro,Accessories,1,65.0,58.5,31.0,14.77,Marketing,6.5,4.68,5.85,CUST-095,North,Chicago Hub
+2025-01-22,RET-2143,Yoga Mat,Fitness,1,32.0,28.8,14.0,24.47,Utilities,3.2,2.3,0.0,CUST-035,South,Atlanta Store
+2025-01-23,RET-2144,Running Shoes,Apparel,2,110.0,209.0,112.0,17.45,Rent,11.0,16.72,0.0,CUST-075,West,Seattle Outlet
+2025-01-23,RET-2145,Smart Watch,Electronics,2,199.0,378.1,236.0,29.38,Marketing,19.9,30.25,0.0,CUST-029,East,NYC Flagship
+2025-01-23,RET-2146,Smart Watch,Electronics,2,199.0,378.1,236.0,18.05,Rent,19.9,30.25,0.0,CUST-038,South,Atlanta Store
+2025-01-23,RET-2147,Denim Jacket,Apparel,1,95.0,90.25,49.0,29.55,Logistics,4.75,7.22,0.0,CUST-030,North,Chicago Hub
+2025-01-24,RET-2148,Wireless Headphones,Electronics,3,89.0,267.0,144.0,16.99,Rent,0.0,21.36,0.0,CUST-032,East,NYC Flagship
+2025-01-24,RET-2149,Running Shoes,Apparel,2,110.0,220.0,112.0,25.11,Logistics,0.0,17.6,0.0,CUST-100,North,Chicago Hub
+2025-01-25,RET-2150,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,12.75,Rent,32.0,23.04,0.0,CUST-057,East,NYC Flagship
+2025-01-25,RET-2151,Smart Watch,Electronics,1,199.0,189.05,118.0,25.04,Marketing,9.95,15.12,0.0,CUST-109,North,Chicago Hub
+2025-01-26,RET-2152,Running Shoes,Apparel,2,110.0,220.0,112.0,20.6,Payroll,0.0,17.6,0.0,CUST-077,East,NYC Flagship
+2025-01-26,RET-2153,Yoga Mat,Fitness,2,32.0,64.0,28.0,18.18,Logistics,0.0,5.12,0.0,CUST-002,North,Chicago Hub
+2025-01-26,RET-2154,Wireless Headphones,Electronics,1,89.0,89.0,48.0,25.89,Payroll,0.0,7.12,0.0,CUST-029,West,Seattle Outlet
+2025-01-27,RET-2155,Yoga Mat,Fitness,1,32.0,32.0,14.0,19.71,Marketing,0.0,2.56,0.0,CUST-047,South,Atlanta Store
+2025-01-27,RET-2156,Wireless Headphones,Electronics,2,89.0,178.0,96.0,16.42,Logistics,0.0,14.24,0.0,CUST-081,East,NYC Flagship
+2025-01-28,RET-2157,Smart Watch,Electronics,1,199.0,199.0,118.0,22.02,Rent,0.0,15.92,0.0,CUST-065,West,Seattle Outlet
+2025-01-28,RET-2158,Smart Watch,Electronics,3,199.0,597.0,354.0,19.32,Utilities,0.0,47.76,0.0,CUST-006,East,NYC Flagship
+2025-01-28,RET-2159,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,14.16,Utilities,7.5,5.4,0.0,CUST-082,East,NYC Flagship
+2025-01-28,RET-2160,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,19.53,Marketing,48.0,34.56,0.0,CUST-070,South,Atlanta Store
+2025-01-29,RET-2161,Yoga Mat,Fitness,1,32.0,32.0,14.0,14.38,Logistics,0.0,2.56,0.0,CUST-071,West,Seattle Outlet
+2025-01-29,RET-2162,Denim Jacket,Apparel,2,95.0,180.5,98.0,25.11,Rent,9.5,14.44,0.0,CUST-117,North,Chicago Hub
+2025-01-29,RET-2163,Yoga Mat,Fitness,1,32.0,32.0,14.0,26.06,Logistics,0.0,2.56,0.0,CUST-110,West,Seattle Outlet
+2025-01-29,RET-2164,Wireless Headphones,Electronics,1,89.0,84.55,48.0,15.13,Rent,4.45,6.76,0.0,CUST-054,East,NYC Flagship
+2025-01-30,RET-2165,Denim Jacket,Apparel,2,95.0,171.0,98.0,29.87,Marketing,19.0,13.68,0.0,CUST-016,East,NYC Flagship
+2025-01-30,RET-2166,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,15.03,Marketing,48.0,34.56,0.0,CUST-014,North,Chicago Hub
+2025-01-30,RET-2167,Denim Jacket,Apparel,3,95.0,285.0,147.0,21.12,Payroll,0.0,22.8,0.0,CUST-015,North,Chicago Hub
+2025-01-30,RET-2168,Smart Watch,Electronics,1,199.0,179.1,118.0,30.25,Rent,19.9,14.33,0.0,CUST-034,West,Seattle Outlet
+2025-01-31,RET-2169,Running Shoes,Apparel,3,110.0,330.0,168.0,27.59,Utilities,0.0,26.4,33.0,CUST-098,South,Atlanta Store
+2025-01-31,RET-2170,Backpack Pro,Accessories,3,65.0,195.0,93.0,13.92,Payroll,0.0,15.6,0.0,CUST-038,East,NYC Flagship
+2025-01-31,RET-2171,Smart Watch,Electronics,1,199.0,189.05,118.0,28.98,Utilities,9.95,15.12,0.0,CUST-092,East,NYC Flagship
+2025-01-31,RET-2172,Running Shoes,Apparel,1,110.0,110.0,56.0,23.41,Rent,0.0,8.8,0.0,CUST-029,North,Chicago Hub
+2025-02-01,RET-2173,Wireless Headphones,Electronics,3,89.0,253.65,144.0,15.09,Logistics,13.35,20.29,0.0,CUST-048,East,NYC Flagship
+2025-02-01,RET-2174,Yoga Mat,Fitness,2,32.0,57.6,28.0,16.52,Rent,6.4,4.61,0.0,CUST-035,West,Seattle Outlet
+2025-02-01,RET-2175,Denim Jacket,Apparel,1,95.0,85.5,49.0,12.26,Rent,9.5,6.84,0.0,CUST-022,South,Atlanta Store
+2025-02-01,RET-2176,Wireless Headphones,Electronics,3,89.0,253.65,144.0,19.15,Logistics,13.35,20.29,0.0,CUST-009,North,Chicago Hub
+2025-02-02,RET-2177,Yoga Mat,Fitness,1,32.0,32.0,14.0,13.67,Rent,0.0,2.56,0.0,CUST-113,North,Chicago Hub
+2025-02-02,RET-2178,Wireless Headphones,Electronics,2,89.0,169.1,96.0,18.97,Utilities,8.9,13.53,0.0,CUST-005,West,Seattle Outlet
+2025-02-03,RET-2179,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,24.14,Rent,0.0,12.8,0.0,CUST-116,North,Chicago Hub
+2025-02-03,RET-2180,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,24.77,Payroll,0.0,12.8,0.0,CUST-017,South,Atlanta Store
+2025-02-03,RET-2181,Denim Jacket,Apparel,2,95.0,190.0,98.0,28.7,Marketing,0.0,15.2,0.0,CUST-052,East,NYC Flagship
+2025-02-03,RET-2182,Backpack Pro,Accessories,3,65.0,175.5,93.0,19.35,Logistics,19.5,14.04,0.0,CUST-072,North,Chicago Hub
+2025-02-04,RET-2183,Wireless Headphones,Electronics,2,89.0,178.0,96.0,20.23,Payroll,0.0,14.24,0.0,CUST-009,South,Atlanta Store
+2025-02-04,RET-2184,Yoga Mat,Fitness,1,32.0,30.4,14.0,12.01,Rent,1.6,2.43,0.0,CUST-028,South,Atlanta Store
+2025-02-04,RET-2185,Wireless Headphones,Electronics,2,89.0,178.0,96.0,13.33,Marketing,0.0,14.24,0.0,CUST-030,South,Atlanta Store
+2025-02-05,RET-2186,Denim Jacket,Apparel,1,95.0,95.0,49.0,14.33,Rent,0.0,7.6,0.0,CUST-035,West,Seattle Outlet
+2025-02-05,RET-2187,Smart Watch,Electronics,2,199.0,378.1,236.0,18.58,Logistics,19.9,30.25,0.0,CUST-030,South,Atlanta Store
+2025-02-06,RET-2188,Backpack Pro,Accessories,2,65.0,117.0,62.0,15.79,Rent,13.0,9.36,0.0,CUST-090,North,Chicago Hub
+2025-02-06,RET-2189,Running Shoes,Apparel,3,110.0,330.0,168.0,25.0,Marketing,0.0,26.4,0.0,CUST-048,North,Chicago Hub
+2025-02-07,RET-2190,Air Purifier,Home & Kitchen,1,160.0,144.0,92.0,28.09,Payroll,16.0,11.52,0.0,CUST-086,East,NYC Flagship
+2025-02-07,RET-2191,Running Shoes,Apparel,1,110.0,110.0,56.0,13.94,Utilities,0.0,8.8,0.0,CUST-054,West,Seattle Outlet
+2025-02-07,RET-2192,Denim Jacket,Apparel,1,95.0,95.0,49.0,25.79,Rent,0.0,7.6,0.0,CUST-067,South,Atlanta Store
+2025-02-07,RET-2193,Backpack Pro,Accessories,1,65.0,61.75,31.0,25.05,Marketing,3.25,4.94,0.0,CUST-072,North,Chicago Hub
+2025-02-08,RET-2194,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,20.5,Marketing,0.0,18.0,0.0,CUST-067,South,Atlanta Store
+2025-02-08,RET-2195,Coffee Maker,Home & Kitchen,3,75.0,202.5,123.0,26.14,Utilities,22.5,16.2,0.0,CUST-071,South,Atlanta Store
+2025-02-08,RET-2196,Smart Watch,Electronics,3,199.0,537.3,354.0,22.56,Utilities,59.7,42.98,0.0,CUST-047,South,Atlanta Store
+2025-02-08,RET-2197,Yoga Mat,Fitness,2,32.0,60.8,28.0,26.39,Rent,3.2,4.86,0.0,CUST-016,East,NYC Flagship
+2025-02-09,RET-2198,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,14.72,Logistics,16.0,24.32,0.0,CUST-024,West,Seattle Outlet
+2025-02-09,RET-2199,Denim Jacket,Apparel,2,95.0,190.0,98.0,27.76,Marketing,0.0,15.2,0.0,CUST-018,West,Seattle Outlet
+2025-02-10,RET-2200,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,23.18,Utilities,0.0,18.0,0.0,CUST-059,West,Seattle Outlet
+2025-02-10,RET-2201,Running Shoes,Apparel,1,110.0,99.0,56.0,17.8,Marketing,11.0,7.92,0.0,CUST-111,North,Chicago Hub
+2025-02-10,RET-2202,Wireless Headphones,Electronics,1,89.0,84.55,48.0,19.64,Rent,4.45,6.76,0.0,CUST-076,West,Seattle Outlet
+2025-02-10,RET-2203,Denim Jacket,Apparel,3,95.0,285.0,147.0,25.91,Rent,0.0,22.8,0.0,CUST-045,North,Chicago Hub
+2025-02-11,RET-2204,Denim Jacket,Apparel,1,95.0,95.0,49.0,23.3,Rent,0.0,7.6,0.0,CUST-018,South,Atlanta Store
+2025-02-11,RET-2205,Denim Jacket,Apparel,2,95.0,190.0,98.0,18.23,Payroll,0.0,15.2,0.0,CUST-054,East,NYC Flagship
+2025-02-12,RET-2206,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,16.51,Utilities,7.5,5.4,0.0,CUST-053,West,Seattle Outlet
+2025-02-12,RET-2207,Smart Watch,Electronics,1,199.0,189.05,118.0,28.76,Utilities,9.95,15.12,0.0,CUST-060,North,Chicago Hub
+2025-02-12,RET-2208,Denim Jacket,Apparel,3,95.0,285.0,147.0,27.83,Rent,0.0,22.8,0.0,CUST-017,East,NYC Flagship
+2025-02-13,RET-2209,Denim Jacket,Apparel,1,95.0,85.5,49.0,24.33,Payroll,9.5,6.84,0.0,CUST-046,South,Atlanta Store
+2025-02-13,RET-2210,Running Shoes,Apparel,3,110.0,330.0,168.0,19.14,Payroll,0.0,26.4,0.0,CUST-109,North,Chicago Hub
+2025-02-14,RET-2211,Backpack Pro,Accessories,3,65.0,175.5,93.0,16.91,Rent,19.5,14.04,0.0,CUST-012,East,NYC Flagship
+2025-02-14,RET-2212,Backpack Pro,Accessories,1,65.0,61.75,31.0,21.07,Rent,3.25,4.94,0.0,CUST-045,North,Chicago Hub
+2025-02-14,RET-2213,Yoga Mat,Fitness,1,32.0,32.0,14.0,12.56,Logistics,0.0,2.56,0.0,CUST-097,North,Chicago Hub
+2025-02-15,RET-2214,Wireless Headphones,Electronics,1,89.0,84.55,48.0,12.71,Payroll,4.45,6.76,8.46,CUST-087,East,NYC Flagship
+2025-02-15,RET-2215,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,13.19,Payroll,8.0,12.16,0.0,CUST-092,East,NYC Flagship
+2025-02-15,RET-2216,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,28.77,Rent,0.0,25.6,0.0,CUST-067,West,Seattle Outlet
+2025-02-16,RET-2217,Denim Jacket,Apparel,1,95.0,95.0,49.0,26.39,Payroll,0.0,7.6,0.0,CUST-108,West,Seattle Outlet
+2025-02-16,RET-2218,Backpack Pro,Accessories,3,65.0,175.5,93.0,27.92,Logistics,19.5,14.04,0.0,CUST-038,West,Seattle Outlet
+2025-02-16,RET-2219,Yoga Mat,Fitness,3,32.0,86.4,42.0,16.09,Payroll,9.6,6.91,0.0,CUST-112,East,NYC Flagship
+2025-02-16,RET-2220,Coffee Maker,Home & Kitchen,3,75.0,213.75,123.0,13.78,Rent,11.25,17.1,0.0,CUST-010,East,NYC Flagship
+2025-02-17,RET-2221,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,15.14,Payroll,0.0,18.0,0.0,CUST-101,North,Chicago Hub
+2025-02-17,RET-2222,Wireless Headphones,Electronics,3,89.0,267.0,144.0,22.12,Rent,0.0,21.36,0.0,CUST-064,West,Seattle Outlet
+2025-02-17,RET-2223,Smart Watch,Electronics,2,199.0,398.0,236.0,16.62,Payroll,0.0,31.84,0.0,CUST-046,West,Seattle Outlet
+2025-02-17,RET-2224,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,15.69,Logistics,0.0,38.4,0.0,CUST-101,South,Atlanta Store
+2025-02-18,RET-2225,Denim Jacket,Apparel,1,95.0,95.0,49.0,31.15,Payroll,0.0,7.6,0.0,CUST-032,South,Atlanta Store
+2025-02-18,RET-2226,Denim Jacket,Apparel,1,95.0,85.5,49.0,20.55,Marketing,9.5,6.84,0.0,CUST-067,South,Atlanta Store
+2025-02-18,RET-2227,Smart Watch,Electronics,1,199.0,189.05,118.0,30.11,Marketing,9.95,15.12,0.0,CUST-012,North,Chicago Hub
+2025-02-18,RET-2228,Backpack Pro,Accessories,1,65.0,65.0,31.0,31.09,Payroll,0.0,5.2,0.0,CUST-050,South,Atlanta Store
+2025-02-19,RET-2229,Denim Jacket,Apparel,1,95.0,90.25,49.0,30.39,Rent,4.75,7.22,0.0,CUST-091,East,NYC Flagship
+2025-02-19,RET-2230,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,18.56,Utilities,0.0,6.0,0.0,CUST-113,West,Seattle Outlet
+2025-02-19,RET-2231,Wireless Headphones,Electronics,2,89.0,178.0,96.0,24.79,Logistics,0.0,14.24,0.0,CUST-062,West,Seattle Outlet
+2025-02-19,RET-2232,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,20.65,Payroll,7.5,5.4,0.0,CUST-025,West,Seattle Outlet
+2025-02-20,RET-2233,Denim Jacket,Apparel,1,95.0,95.0,49.0,31.47,Logistics,0.0,7.6,0.0,CUST-039,East,NYC Flagship
+2025-02-20,RET-2234,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,29.51,Payroll,24.0,36.48,0.0,CUST-031,South,Atlanta Store
+2025-02-20,RET-2235,Smart Watch,Electronics,3,199.0,567.15,354.0,25.17,Marketing,29.85,45.37,0.0,CUST-052,South,Atlanta Store
+2025-02-21,RET-2236,Denim Jacket,Apparel,1,95.0,85.5,49.0,14.57,Logistics,9.5,6.84,0.0,CUST-117,North,Chicago Hub
+2025-02-21,RET-2237,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,18.38,Rent,0.0,6.0,0.0,CUST-016,South,Atlanta Store
+2025-02-21,RET-2238,Coffee Maker,Home & Kitchen,2,75.0,135.0,82.0,15.11,Rent,15.0,10.8,0.0,CUST-067,North,Chicago Hub
+2025-02-21,RET-2239,Denim Jacket,Apparel,3,95.0,285.0,147.0,12.05,Rent,0.0,22.8,0.0,CUST-063,West,Seattle Outlet
+2025-02-22,RET-2240,Running Shoes,Apparel,1,110.0,104.5,56.0,24.98,Logistics,5.5,8.36,0.0,CUST-016,East,NYC Flagship
+2025-02-22,RET-2241,Running Shoes,Apparel,2,110.0,220.0,112.0,30.94,Marketing,0.0,17.6,0.0,CUST-062,North,Chicago Hub
+2025-02-23,RET-2242,Backpack Pro,Accessories,1,65.0,65.0,31.0,29.56,Marketing,0.0,5.2,0.0,CUST-083,North,Chicago Hub
+2025-02-23,RET-2243,Wireless Headphones,Electronics,2,89.0,169.1,96.0,27.66,Payroll,8.9,13.53,0.0,CUST-010,East,NYC Flagship
+2025-02-23,RET-2244,Backpack Pro,Accessories,1,65.0,65.0,31.0,21.33,Logistics,0.0,5.2,0.0,CUST-017,South,Atlanta Store
+2025-02-24,RET-2245,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,23.98,Rent,0.0,12.0,0.0,CUST-077,South,Atlanta Store
+2025-02-24,RET-2246,Coffee Maker,Home & Kitchen,1,75.0,67.5,41.0,23.5,Payroll,7.5,5.4,0.0,CUST-089,East,NYC Flagship
+2025-02-24,RET-2247,Coffee Maker,Home & Kitchen,2,75.0,142.5,82.0,16.51,Logistics,7.5,11.4,0.0,CUST-003,West,Seattle Outlet
+2025-02-24,RET-2248,Running Shoes,Apparel,1,110.0,104.5,56.0,27.21,Utilities,5.5,8.36,0.0,CUST-014,East,NYC Flagship
+2025-02-25,RET-2249,Wireless Headphones,Electronics,1,89.0,89.0,48.0,25.35,Logistics,0.0,7.12,0.0,CUST-089,West,Seattle Outlet
+2025-02-25,RET-2250,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,26.26,Logistics,8.0,12.16,0.0,CUST-027,North,Chicago Hub
+2025-02-26,RET-2251,Air Purifier,Home & Kitchen,1,160.0,152.0,92.0,29.11,Payroll,8.0,12.16,0.0,CUST-043,East,NYC Flagship
+2025-02-26,RET-2252,Running Shoes,Apparel,3,110.0,313.5,168.0,20.03,Logistics,16.5,25.08,0.0,CUST-008,East,NYC Flagship
+2025-02-27,RET-2253,Yoga Mat,Fitness,3,32.0,91.2,42.0,12.91,Logistics,4.8,7.3,0.0,CUST-095,East,NYC Flagship
+2025-02-27,RET-2254,Smart Watch,Electronics,1,199.0,199.0,118.0,27.15,Rent,0.0,15.92,0.0,CUST-056,South,Atlanta Store
+2025-02-27,RET-2255,Backpack Pro,Accessories,3,65.0,185.25,93.0,29.77,Logistics,9.75,14.82,0.0,CUST-031,West,Seattle Outlet
+2025-02-28,RET-2256,Air Purifier,Home & Kitchen,1,160.0,160.0,92.0,25.3,Logistics,0.0,12.8,0.0,CUST-040,North,Chicago Hub
+2025-02-28,RET-2257,Yoga Mat,Fitness,2,32.0,64.0,28.0,20.84,Logistics,0.0,5.12,6.4,CUST-031,North,Chicago Hub
+2025-03-01,RET-2258,Running Shoes,Apparel,2,110.0,209.0,112.0,18.54,Payroll,11.0,16.72,0.0,CUST-069,North,Chicago Hub
+2025-03-01,RET-2259,Denim Jacket,Apparel,4,95.0,342.0,196.0,30.86,Payroll,38.0,27.36,0.0,CUST-006,West,Seattle Outlet
+2025-03-01,RET-2260,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,14.97,Marketing,24.0,36.48,0.0,CUST-022,West,Seattle Outlet
+2025-03-02,RET-2261,Yoga Mat,Fitness,1,32.0,32.0,14.0,25.02,Utilities,0.0,2.56,0.0,CUST-091,North,Chicago Hub
+2025-03-02,RET-2262,Running Shoes,Apparel,2,110.0,220.0,112.0,12.89,Logistics,0.0,17.6,0.0,CUST-108,South,Atlanta Store
+2025-03-03,RET-2263,Wireless Headphones,Electronics,2,89.0,160.2,96.0,12.53,Rent,17.8,12.82,0.0,CUST-062,North,Chicago Hub
+2025-03-03,RET-2264,Running Shoes,Apparel,1,110.0,110.0,56.0,26.09,Marketing,0.0,8.8,0.0,CUST-007,South,Atlanta Store
+2025-03-04,RET-2265,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,22.11,Rent,0.0,12.0,0.0,CUST-111,North,Chicago Hub
+2025-03-04,RET-2266,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,22.36,Payroll,0.0,25.6,0.0,CUST-080,West,Seattle Outlet
+2025-03-04,RET-2267,Smart Watch,Electronics,1,199.0,179.1,118.0,26.43,Rent,19.9,14.33,0.0,CUST-113,West,Seattle Outlet
+2025-03-05,RET-2268,Smart Watch,Electronics,3,199.0,597.0,354.0,13.57,Logistics,0.0,47.76,0.0,CUST-020,South,Atlanta Store
+2025-03-05,RET-2269,Running Shoes,Apparel,2,110.0,198.0,112.0,29.51,Marketing,22.0,15.84,0.0,CUST-028,South,Atlanta Store
+2025-03-06,RET-2270,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,20.76,Rent,0.0,12.0,0.0,CUST-111,South,Atlanta Store
+2025-03-06,RET-2271,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,29.97,Utilities,32.0,23.04,0.0,CUST-036,East,NYC Flagship
+2025-03-07,RET-2272,Wireless Headphones,Electronics,2,89.0,169.1,96.0,20.66,Payroll,8.9,13.53,0.0,CUST-075,West,Seattle Outlet
+2025-03-07,RET-2273,Running Shoes,Apparel,2,110.0,198.0,112.0,31.2,Payroll,22.0,15.84,0.0,CUST-098,West,Seattle Outlet
+2025-03-07,RET-2274,Backpack Pro,Accessories,2,65.0,123.5,62.0,21.58,Marketing,6.5,9.88,0.0,CUST-031,East,NYC Flagship
+2025-03-07,RET-2275,Denim Jacket,Apparel,1,95.0,85.5,49.0,22.27,Marketing,9.5,6.84,0.0,CUST-031,North,Chicago Hub
+2025-03-08,RET-2276,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,18.98,Logistics,0.0,25.6,0.0,CUST-093,South,Atlanta Store
+2025-03-08,RET-2277,Running Shoes,Apparel,4,110.0,440.0,224.0,12.35,Rent,0.0,35.2,0.0,CUST-101,South,Atlanta Store
+2025-03-08,RET-2278,Wireless Headphones,Electronics,4,89.0,356.0,192.0,14.11,Rent,0.0,28.48,0.0,CUST-073,South,Atlanta Store
+2025-03-08,RET-2279,Yoga Mat,Fitness,1,32.0,30.4,14.0,26.3,Rent,1.6,2.43,3.04,CUST-050,North,Chicago Hub
+2025-03-09,RET-2280,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,14.51,Payroll,0.0,18.0,0.0,CUST-050,North,Chicago Hub
+2025-03-09,RET-2281,Running Shoes,Apparel,4,110.0,440.0,224.0,28.17,Payroll,0.0,35.2,0.0,CUST-033,West,Seattle Outlet
+2025-03-10,RET-2282,Wireless Headphones,Electronics,1,89.0,84.55,48.0,24.84,Rent,4.45,6.76,0.0,CUST-063,South,Atlanta Store
+2025-03-10,RET-2283,Denim Jacket,Apparel,2,95.0,190.0,98.0,13.21,Marketing,0.0,15.2,0.0,CUST-075,North,Chicago Hub
+2025-03-11,RET-2284,Air Purifier,Home & Kitchen,2,160.0,288.0,184.0,14.44,Logistics,32.0,23.04,0.0,CUST-084,North,Chicago Hub
+2025-03-11,RET-2285,Smart Watch,Electronics,3,199.0,597.0,354.0,28.37,Utilities,0.0,47.76,59.7,CUST-025,North,Chicago Hub
+2025-03-11,RET-2286,Air Purifier,Home & Kitchen,2,160.0,304.0,184.0,13.44,Payroll,16.0,24.32,0.0,CUST-004,East,NYC Flagship
+2025-03-11,RET-2287,Backpack Pro,Accessories,3,65.0,195.0,93.0,31.78,Marketing,0.0,15.6,0.0,CUST-080,North,Chicago Hub
+2025-03-12,RET-2288,Denim Jacket,Apparel,2,95.0,171.0,98.0,31.18,Payroll,19.0,13.68,0.0,CUST-065,East,NYC Flagship
+2025-03-12,RET-2289,Yoga Mat,Fitness,2,32.0,64.0,28.0,14.72,Payroll,0.0,5.12,0.0,CUST-099,South,Atlanta Store
+2025-03-12,RET-2290,Yoga Mat,Fitness,3,32.0,91.2,42.0,21.54,Marketing,4.8,7.3,0.0,CUST-010,South,Atlanta Store
+2025-03-13,RET-2291,Backpack Pro,Accessories,3,65.0,195.0,93.0,22.2,Utilities,0.0,15.6,0.0,CUST-052,North,Chicago Hub
+2025-03-13,RET-2292,Air Purifier,Home & Kitchen,2,160.0,320.0,184.0,29.83,Marketing,0.0,25.6,0.0,CUST-005,North,Chicago Hub
+2025-03-14,RET-2293,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,28.49,Logistics,0.0,12.0,0.0,CUST-065,East,NYC Flagship
+2025-03-14,RET-2294,Running Shoes,Apparel,2,110.0,220.0,112.0,23.16,Logistics,0.0,17.6,0.0,CUST-055,South,Atlanta Store
+2025-03-15,RET-2295,Denim Jacket,Apparel,2,95.0,190.0,98.0,28.36,Payroll,0.0,15.2,0.0,CUST-055,West,Seattle Outlet
+2025-03-15,RET-2296,Wireless Headphones,Electronics,2,89.0,178.0,96.0,26.44,Utilities,0.0,14.24,0.0,CUST-067,East,NYC Flagship
+2025-03-15,RET-2297,Backpack Pro,Accessories,1,65.0,61.75,31.0,14.45,Payroll,3.25,4.94,0.0,CUST-055,South,Atlanta Store
+2025-03-16,RET-2298,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,15.15,Utilities,0.0,12.0,0.0,CUST-019,North,Chicago Hub
+2025-03-16,RET-2299,Running Shoes,Apparel,3,110.0,297.0,168.0,24.54,Payroll,33.0,23.76,0.0,CUST-046,West,Seattle Outlet
+2025-03-16,RET-2300,Yoga Mat,Fitness,3,32.0,96.0,42.0,20.99,Logistics,0.0,7.68,0.0,CUST-100,East,NYC Flagship
+2025-03-16,RET-2301,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,20.48,Utilities,0.0,6.0,0.0,CUST-004,South,Atlanta Store
+2025-03-17,RET-2302,Smart Watch,Electronics,1,199.0,199.0,118.0,23.56,Marketing,0.0,15.92,0.0,CUST-096,South,Atlanta Store
+2025-03-17,RET-2303,Denim Jacket,Apparel,2,95.0,171.0,98.0,13.97,Marketing,19.0,13.68,0.0,CUST-117,West,Seattle Outlet
+2025-03-17,RET-2304,Running Shoes,Apparel,1,110.0,104.5,56.0,18.64,Payroll,5.5,8.36,0.0,CUST-072,West,Seattle Outlet
+2025-03-18,RET-2305,Smart Watch,Electronics,2,199.0,358.2,236.0,13.97,Rent,39.8,28.66,0.0,CUST-044,North,Chicago Hub
+2025-03-18,RET-2306,Denim Jacket,Apparel,1,95.0,85.5,49.0,12.34,Utilities,9.5,6.84,0.0,CUST-052,East,NYC Flagship
+2025-03-19,RET-2307,Wireless Headphones,Electronics,3,89.0,240.3,144.0,13.63,Payroll,26.7,19.22,0.0,CUST-096,East,NYC Flagship
+2025-03-19,RET-2308,Smart Watch,Electronics,3,199.0,597.0,354.0,12.88,Payroll,0.0,47.76,0.0,CUST-071,South,Atlanta Store
+2025-03-20,RET-2309,Backpack Pro,Accessories,3,65.0,185.25,93.0,28.64,Payroll,9.75,14.82,0.0,CUST-043,East,NYC Flagship
+2025-03-20,RET-2310,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,23.66,Payroll,0.0,12.0,0.0,CUST-107,West,Seattle Outlet
+2025-03-20,RET-2311,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,19.9,Utilities,0.0,18.0,0.0,CUST-007,West,Seattle Outlet
+2025-03-21,RET-2312,Running Shoes,Apparel,2,110.0,209.0,112.0,19.68,Utilities,11.0,16.72,0.0,CUST-074,East,NYC Flagship
+2025-03-21,RET-2313,Smart Watch,Electronics,1,199.0,189.05,118.0,21.06,Marketing,9.95,15.12,0.0,CUST-086,East,NYC Flagship
+2025-03-21,RET-2314,Air Purifier,Home & Kitchen,3,160.0,432.0,276.0,18.54,Rent,48.0,34.56,0.0,CUST-086,North,Chicago Hub
+2025-03-22,RET-2315,Denim Jacket,Apparel,1,95.0,95.0,49.0,15.8,Utilities,0.0,7.6,0.0,CUST-014,East,NYC Flagship
+2025-03-22,RET-2316,Denim Jacket,Apparel,4,95.0,380.0,196.0,21.86,Utilities,0.0,30.4,0.0,CUST-101,North,Chicago Hub
+2025-03-22,RET-2317,Coffee Maker,Home & Kitchen,1,75.0,75.0,41.0,31.0,Marketing,0.0,6.0,0.0,CUST-082,West,Seattle Outlet
+2025-03-23,RET-2318,Yoga Mat,Fitness,4,32.0,128.0,56.0,18.76,Rent,0.0,10.24,0.0,CUST-013,West,Seattle Outlet
+2025-03-23,RET-2319,Air Purifier,Home & Kitchen,3,160.0,480.0,276.0,15.8,Rent,0.0,38.4,0.0,CUST-015,South,Atlanta Store
+2025-03-23,RET-2320,Wireless Headphones,Electronics,4,89.0,338.2,192.0,21.8,Utilities,17.8,27.06,0.0,CUST-004,South,Atlanta Store
+2025-03-24,RET-2321,Denim Jacket,Apparel,2,95.0,180.5,98.0,24.4,Rent,9.5,14.44,0.0,CUST-011,East,NYC Flagship
+2025-03-24,RET-2322,Air Purifier,Home & Kitchen,3,160.0,456.0,276.0,31.48,Marketing,24.0,36.48,0.0,CUST-033,South,Atlanta Store
+2025-03-24,RET-2323,Coffee Maker,Home & Kitchen,3,75.0,225.0,123.0,31.67,Rent,0.0,18.0,0.0,CUST-107,North,Chicago Hub
+2025-03-24,RET-2324,Backpack Pro,Accessories,2,65.0,123.5,62.0,18.79,Logistics,6.5,9.88,0.0,CUST-031,East,NYC Flagship
+2025-03-25,RET-2325,Yoga Mat,Fitness,1,32.0,32.0,14.0,16.04,Payroll,0.0,2.56,0.0,CUST-114,East,NYC Flagship
+2025-03-25,RET-2326,Smart Watch,Electronics,3,199.0,597.0,354.0,20.16,Payroll,0.0,47.76,0.0,CUST-017,West,Seattle Outlet
+2025-03-25,RET-2327,Wireless Headphones,Electronics,2,89.0,178.0,96.0,16.3,Payroll,0.0,14.24,0.0,CUST-014,West,Seattle Outlet
+2025-03-26,RET-2328,Running Shoes,Apparel,3,110.0,330.0,168.0,22.57,Rent,0.0,26.4,0.0,CUST-037,West,Seattle Outlet
+2025-03-26,RET-2329,Smart Watch,Electronics,2,199.0,378.1,236.0,23.27,Rent,19.9,30.25,0.0,CUST-063,East,NYC Flagship
+2025-03-27,RET-2330,Coffee Maker,Home & Kitchen,2,75.0,150.0,82.0,16.53,Utilities,0.0,12.0,0.0,CUST-060,South,Atlanta Store
+2025-03-27,RET-2331,Backpack Pro,Accessories,1,65.0,65.0,31.0,14.17,Logistics,0.0,5.2,0.0,CUST-008,West,Seattle Outlet
+2025-03-27,RET-2332,Backpack Pro,Accessories,2,65.0,130.0,62.0,30.75,Marketing,0.0,10.4,0.0,CUST-114,South,Atlanta Store
+2025-03-27,RET-2333,Backpack Pro,Accessories,2,65.0,130.0,62.0,24.56,Payroll,0.0,10.4,0.0,CUST-075,East,NYC Flagship
+2025-03-28,RET-2334,Smart Watch,Electronics,3,199.0,537.3,354.0,14.48,Payroll,59.7,42.98,0.0,CUST-100,North,Chicago Hub
+2025-03-28,RET-2335,Backpack Pro,Accessories,2,65.0,117.0,62.0,19.2,Marketing,13.0,9.36,0.0,CUST-093,North,Chicago Hub
+2025-03-28,RET-2336,Denim Jacket,Apparel,2,95.0,171.0,98.0,28.34,Payroll,19.0,13.68,0.0,CUST-032,East,NYC Flagship
+2025-03-29,RET-2337,Yoga Mat,Fitness,4,32.0,115.2,56.0,26.94,Payroll,12.8,9.22,0.0,CUST-072,West,Seattle Outlet
+2025-03-29,RET-2338,Denim Jacket,Apparel,3,95.0,270.75,147.0,29.71,Logistics,14.25,21.66,0.0,CUST-042,South,Atlanta Store
+2025-03-29,RET-2339,Wireless Headphones,Electronics,3,89.0,267.0,144.0,27.02,Rent,0.0,21.36,0.0,CUST-095,North,Chicago Hub
+2025-03-29,RET-2340,Denim Jacket,Apparel,2,95.0,180.5,98.0,15.38,Payroll,9.5,14.44,0.0,CUST-032,South,Atlanta Store
+2025-03-30,RET-2341,Backpack Pro,Accessories,1,65.0,65.0,31.0,26.46,Logistics,0.0,5.2,0.0,CUST-114,South,Atlanta Store
+2025-03-30,RET-2342,Denim Jacket,Apparel,2,95.0,180.5,98.0,30.11,Marketing,9.5,14.44,0.0,CUST-105,East,NYC Flagship
+2025-03-30,RET-2343,Denim Jacket,Apparel,3,95.0,256.5,147.0,21.88,Payroll,28.5,20.52,0.0,CUST-061,North,Chicago Hub
+2025-03-31,RET-2344,Smart Watch,Electronics,2,199.0,398.0,236.0,26.47,Logistics,0.0,31.84,0.0,CUST-086,West,Seattle Outlet
+2025-03-31,RET-2345,Backpack Pro,Accessories,2,65.0,117.0,62.0,31.34,Payroll,13.0,9.36,0.0,CUST-015,West,Seattle Outlet
+2025-03-31,RET-2346,Backpack Pro,Accessories,2,65.0,123.5,62.0,17.76,Logistics,6.5,9.88,0.0,CUST-066,South,Atlanta Store

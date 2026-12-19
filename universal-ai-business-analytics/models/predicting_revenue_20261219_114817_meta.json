@@ -1,0 +1,42 @@
+{
+  "model_name": "Exponential Smoothing (Holt-Winters, s=7)",
+  "model_kind": "timeseries",
+  "frequency": "D",
+  "lags": [
+    1,
+    7
+  ],
+  "windows": [
+    7
+  ],
+  "feature_cols": [
+    "month",
+    "quarter",
+    "year",
+    "month_sin",
+    "month_cos",
+    "day_of_week",
+    "day_of_month",
+    "is_weekend",
+    "dow_sin",
+    "dow_cos",
+    "dom_sin",
+    "dom_cos",
+    "time_idx",
+    "lag_1",
+    "lag_7",
+    "roll_mean_7",
+    "roll_std_7"
+  ],
+  "origin": "2026-01-01T00:00:00",
+  "metrics": {
+    "model_name": "Exponential Smoothing (Holt-Winters, s=7)",
+    "kind": "timeseries",
+    "mae": 3805.47,
+    "rmse": 4722.36,
+    "wape": 15.56,
+    "r2": 0.791,
+    "is_best": true
+  },
+  "trained_at": "20261219_114817"
+}

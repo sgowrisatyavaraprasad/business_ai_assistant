@@ -1,0 +1,424 @@
+Transaction_Date,Invoice_No,SKU_Name,Category,Units_Sold,Sales,Total_Amount,Product_Cost,Discount,Market,Client
+2024-07-01,EC-8001,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,USA,Buyer-66
+2024-07-01,EC-8002,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-35
+2024-07-02,EC-8003,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-12
+2024-07-02,EC-8004,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Canada,Buyer-14
+2024-07-03,EC-8005,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,Germany,Buyer-51
+2024-07-03,EC-8006,Ergonomic Chair,Furniture,,$280.00,$280.00,$155.00,$0.00,USA,Buyer-56
+2024-07-04,EC-8007,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,USA,Buyer-68
+2024-07-04,EC-8008,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,UK,Buyer-7
+2024-07-05,EC-8009,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,UK,Buyer-58
+2024-07-05,EC-8010,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-16
+2024-07-06,EC-8011,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-73
+2024-07-06,EC-8012,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-14
+2024-07-07,EC-8013,,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Canada,Buyer-62
+2024-07-07,EC-8014,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-56
+2024-07-08,EC-8015,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Germany,Buyer-75
+2024-07-08,EC-8016,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-63
+2024-07-09,EC-8017,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-41
+2024-07-09,EC-8018,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,Canada,Buyer-35
+2024-07-10,EC-8019,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,UK,Buyer-11
+2024-07-10,EC-8020,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,,Buyer-47
+2024-07-11,EC-8021,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Canada,Buyer-77
+2024-07-11,EC-8022,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Canada,Buyer-84
+2024-07-12,EC-8023,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,UK,Buyer-80
+2024-07-12,EC-8024,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,UK,Buyer-67
+2024-07-13,EC-8025,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,USA,Buyer-33
+invalid-date,EC-8026,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-62
+2024-07-14,EC-8027,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,USA,Buyer-61
+2024-07-14,EC-8028,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,UK,Buyer-80
+2024-07-15,EC-8029,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,UK,Buyer-8
+2024-07-15,EC-8030,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-7
+2024-07-16,EC-8031,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Germany,Buyer-15
+2024-07-16,EC-8032,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,Canada,Buyer-12
+2024-07-17,EC-8033,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-66
+2024-07-17,EC-8034,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,USA,Buyer-50
+2024-07-18,EC-8035,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-33
+2024-07-18,EC-8036,Standing Desk,Furniture,1.0,$420.00,$399.00,$240.00,$21.00,UK,Buyer-51
+2024-07-19,EC-8037,Mechanical Keyboard,Peripherals,2.0,$230.00,$218.50,$116.00,$11.50,Canada,Buyer-75
+2024-07-19,EC-8038,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Canada,Buyer-18
+2024-07-20,EC-8039,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-72
+2024-07-20,EC-8040,Mechanical Keyboard,Peripherals,2.0,$230.00,$218.50,$116.00,$11.50,UK,Buyer-40
+2024-07-21,EC-8041,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-34
+2024-07-21,EC-8042,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,USA,Buyer-74
+2024-07-22,EC-8043,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Canada,Buyer-2
+2024-07-22,EC-8044,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-58
+2024-07-23,EC-8045,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,USA,Buyer-61
+2024-07-23,EC-8046,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,USA,Buyer-3
+2024-07-24,EC-8047,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,UK,Buyer-5
+2024-07-24,EC-8048,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,UK,Buyer-4
+2024-07-25,EC-8049,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-64
+2024-07-25,EC-8050,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,UK,Buyer-11
+2024-07-26,EC-8051,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-27
+2024-07-26,EC-8052,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,Canada,Buyer-76
+2024-07-27,EC-8053,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Canada,Buyer-80
+2024-07-27,EC-8054,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-69
+2024-07-28,EC-8055,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,Germany,Buyer-31
+2024-07-28,EC-8056,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,UK,Buyer-35
+2024-07-29,EC-8057,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,UK,Buyer-45
+2024-07-29,EC-8058,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Germany,Buyer-63
+2024-07-30,EC-8059,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Canada,Buyer-1
+2024-07-30,EC-8060,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,UK,Buyer-40
+2024-07-31,EC-8061,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-32
+2024-07-31,EC-8062,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Germany,Buyer-24
+2024-08-01,EC-8063,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,UK,Buyer-69
+2024-08-01,EC-8064,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,Germany,Buyer-2
+2024-08-02,EC-8065,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,UK,Buyer-12
+2024-08-02,EC-8066,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,Canada,Buyer-65
+2024-08-03,EC-8067,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-5
+2024-08-03,EC-8068,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Canada,Buyer-14
+2024-08-04,EC-8069,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Canada,Buyer-28
+2024-08-04,EC-8070,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-32
+2024-08-05,EC-8071,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-1
+2024-08-05,EC-8072,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,Germany,Buyer-32
+2024-08-06,EC-8073,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-31
+2024-08-06,EC-8074,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-27
+2024-08-07,EC-8075,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-73
+2024-08-07,EC-8076,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Germany,Buyer-5
+2024-08-08,EC-8077,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,USA,Buyer-3
+2024-08-08,EC-8078,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Canada,Buyer-53
+2024-08-09,EC-8079,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-54
+2024-08-09,EC-8080,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-63
+2024-08-10,EC-8081,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,USA,Buyer-3
+2024-08-10,EC-8082,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-16
+2024-08-11,EC-8083,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-36
+2024-08-11,EC-8084,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-39
+2024-08-12,EC-8085,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-74
+2024-08-12,EC-8086,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-3
+2024-08-13,EC-8087,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-10
+2024-08-13,EC-8088,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,UK,Buyer-3
+2024-08-14,EC-8089,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-75
+2024-08-14,EC-8090,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-71
+2024-08-15,EC-8091,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,UK,Buyer-60
+2024-08-15,EC-8092,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Canada,Buyer-84
+2024-08-16,EC-8093,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Germany,Buyer-61
+2024-08-16,EC-8094,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,USA,Buyer-70
+2024-08-17,EC-8095,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,Canada,Buyer-29
+2024-08-17,EC-8096,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,USA,Buyer-75
+2024-08-18,EC-8097,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,UK,Buyer-76
+2024-08-18,EC-8098,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,Canada,Buyer-4
+2024-08-19,EC-8099,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,UK,Buyer-31
+2024-08-19,EC-8100,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-6
+2024-08-20,EC-8101,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-84
+2024-08-20,EC-8102,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,Canada,Buyer-49
+2024-08-21,EC-8103,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Canada,Buyer-71
+2024-08-21,EC-8104,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-84
+2024-08-22,EC-8105,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Germany,Buyer-72
+2024-08-22,EC-8106,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,USA,Buyer-67
+2024-08-23,EC-8107,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Canada,Buyer-31
+2024-08-23,EC-8108,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,USA,Buyer-30
+2024-08-24,EC-8109,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,UK,Buyer-56
+2024-08-24,EC-8110,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-11
+2024-08-25,EC-8111,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,UK,Buyer-3
+2024-08-25,EC-8112,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,UK,Buyer-31
+2024-08-26,EC-8113,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,Germany,Buyer-3
+2024-08-26,EC-8114,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,UK,Buyer-69
+2024-08-27,EC-8115,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-56
+2024-08-27,EC-8116,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,Germany,Buyer-19
+2024-08-28,EC-8117,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Germany,Buyer-39
+2024-08-28,EC-8118,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-82
+2024-08-29,EC-8119,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,USA,Buyer-41
+2024-08-29,EC-8120,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-62
+2024-08-30,EC-8121,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-69
+2024-08-30,EC-8122,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,USA,Buyer-31
+2024-08-31,EC-8123,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-37
+2024-08-31,EC-8124,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,USA,Buyer-48
+2024-09-01,EC-8125,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,UK,Buyer-52
+2024-09-01,EC-8126,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-30
+2024-09-02,EC-8127,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-22
+2024-09-02,EC-8128,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,USA,Buyer-55
+2024-09-03,EC-8129,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-36
+2024-09-03,EC-8130,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,Canada,Buyer-59
+2024-09-04,EC-8131,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-27
+2024-09-04,EC-8132,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,USA,Buyer-80
+2024-09-05,EC-8133,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,UK,Buyer-5
+2024-09-05,EC-8134,Promo Phone Case,Accessories,3.0,$24.00,$22.80,$37.50,$1.20,Canada,Buyer-38
+2024-09-06,EC-8135,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,USA,Buyer-30
+2024-09-06,EC-8136,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,USA,Buyer-82
+2024-09-07,EC-8137,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,UK,Buyer-39
+2024-09-07,EC-8138,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,USA,Buyer-35
+2024-09-08,EC-8139,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-58
+2024-09-08,EC-8140,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,USA,Buyer-34
+2024-09-09,EC-8141,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,Germany,Buyer-14
+2024-09-09,EC-8142,USB-C Dock (Clearance),Accessories,1.0,$45.00,$42.75,$62.00,$2.25,Canada,Buyer-57
+2024-09-10,EC-8143,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,Canada,Buyer-76
+2024-09-10,EC-8144,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,USA,Buyer-42
+2024-09-11,EC-8145,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,Canada,Buyer-36
+2024-09-11,EC-8146,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,UK,Buyer-83
+2024-09-12,EC-8147,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Canada,Buyer-63
+2024-09-12,EC-8148,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-56
+2024-09-13,EC-8149,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Germany,Buyer-44
+2024-09-13,EC-8150,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,USA,Buyer-13
+2024-09-14,EC-8151,Mechanical Keyboard,Peripherals,2.0,$230.00,$218.50,$116.00,$11.50,Canada,Buyer-25
+2024-09-14,EC-8152,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,UK,Buyer-81
+2024-09-15,EC-8153,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-3
+2024-09-15,EC-8154,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Germany,Buyer-35
+2024-09-16,EC-8155,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-80
+2024-09-16,EC-8156,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,Canada,Buyer-10
+2024-09-17,EC-8157,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Germany,Buyer-83
+2024-09-17,EC-8158,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,UK,Buyer-14
+2024-09-18,EC-8159,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,USA,Buyer-29
+2024-09-18,EC-8160,Ergonomic Chair,Furniture,3.0,$840.00,$798.00,$465.00,$42.00,Germany,Buyer-70
+2024-09-19,EC-8161,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-66
+2024-09-19,EC-8162,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,UK,Buyer-67
+2024-09-20,EC-8163,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Germany,Buyer-10
+2024-09-20,EC-8164,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-58
+2024-09-21,EC-8165,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,USA,Buyer-25
+2024-09-21,EC-8166,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,Germany,Buyer-22
+2024-09-22,EC-8167,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Canada,Buyer-40
+2024-09-22,EC-8168,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,USA,Buyer-70
+2024-09-23,EC-8169,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,UK,Buyer-60
+2024-09-23,EC-8170,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,USA,Buyer-18
+2024-09-24,EC-8171,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Canada,Buyer-33
+2024-09-24,EC-8172,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-10
+2024-09-25,EC-8173,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-13
+2024-09-25,EC-8174,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-72
+2024-09-26,EC-8175,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Canada,Buyer-6
+2024-09-26,EC-8176,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,USA,Buyer-53
+2024-09-27,EC-8177,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,UK,Buyer-72
+2024-09-27,EC-8178,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Germany,Buyer-78
+2024-09-28,EC-8179,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Canada,Buyer-41
+2024-09-28,EC-8180,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-9
+2024-09-29,EC-8181,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Germany,Buyer-34
+2024-09-29,EC-8182,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-73
+2024-09-30,EC-8183,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,USA,Buyer-14
+2024-09-30,EC-8184,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,UK,Buyer-79
+2024-10-01,EC-8185,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,Canada,Buyer-67
+2024-10-01,EC-8186,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,Germany,Buyer-48
+2024-10-02,EC-8187,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,UK,Buyer-71
+2024-10-02,EC-8188,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Germany,Buyer-54
+2024-10-03,EC-8189,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-22
+2024-10-03,EC-8190,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,USA,Buyer-80
+2024-10-04,EC-8191,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Germany,Buyer-66
+2024-10-04,EC-8192,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-24
+2024-10-05,EC-8193,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Germany,Buyer-40
+2024-10-05,EC-8194,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Germany,Buyer-5
+2024-10-06,EC-8195,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,USA,Buyer-53
+2024-10-06,EC-8196,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,USA,Buyer-52
+2024-10-07,EC-8197,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Canada,Buyer-36
+2024-10-07,EC-8198,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,UK,Buyer-27
+2024-10-08,EC-8199,Standing Desk,Furniture,1.0,$420.00,$399.00,$240.00,$21.00,UK,Buyer-71
+2024-10-08,EC-8200,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,USA,Buyer-49
+2024-10-09,EC-8201,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-59
+2024-10-09,EC-8202,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Canada,Buyer-43
+2024-10-10,EC-8203,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-58
+2024-10-10,EC-8204,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-55
+2024-10-11,EC-8205,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,UK,Buyer-24
+2024-10-11,EC-8206,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,UK,Buyer-44
+2024-10-12,EC-8207,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Canada,Buyer-59
+2024-10-12,EC-8208,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-65
+2024-10-13,EC-8209,Standing Desk,Furniture,3.0,"$1,260.00","$1,197.00",$720.00,$63.00,USA,Buyer-59
+2024-10-13,EC-8210,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Germany,Buyer-19
+2024-10-14,EC-8211,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,USA,Buyer-29
+2024-10-14,EC-8212,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-36
+2024-10-15,EC-8213,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,USA,Buyer-41
+2024-10-15,EC-8214,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-69
+2024-10-16,EC-8215,Standing Desk,Furniture,1.0,$420.00,$399.00,$240.00,$21.00,Canada,Buyer-53
+2024-10-16,EC-8216,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-18
+2024-10-17,EC-8217,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Canada,Buyer-48
+2024-10-17,EC-8218,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-57
+2024-10-18,EC-8219,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,Canada,Buyer-45
+2024-10-18,EC-8220,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-52
+2024-10-19,EC-8221,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,Canada,Buyer-59
+2024-10-19,EC-8222,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,UK,Buyer-30
+2024-10-20,EC-8223,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-73
+2024-10-20,EC-8224,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-62
+2024-10-21,EC-8225,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-5
+2024-10-21,EC-8226,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-18
+2024-10-22,EC-8227,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,UK,Buyer-12
+2024-10-22,EC-8228,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,Canada,Buyer-71
+2024-10-23,EC-8229,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,Germany,Buyer-50
+2024-10-23,EC-8230,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-47
+2024-10-24,EC-8231,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Canada,Buyer-44
+2024-10-24,EC-8232,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,USA,Buyer-80
+2024-10-25,EC-8233,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Canada,Buyer-60
+2024-10-25,EC-8234,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,UK,Buyer-45
+2024-10-26,EC-8235,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-80
+2024-10-26,EC-8236,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Canada,Buyer-57
+2024-10-27,EC-8237,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,UK,Buyer-18
+2024-10-27,EC-8238,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-82
+2024-10-28,EC-8239,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,USA,Buyer-23
+2024-10-28,EC-8240,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-20
+2024-10-29,EC-8241,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Germany,Buyer-47
+2024-10-29,EC-8242,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-9
+2024-10-30,EC-8243,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,Germany,Buyer-31
+2024-10-30,EC-8244,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-64
+2024-10-31,EC-8245,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-82
+2024-10-31,EC-8246,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-54
+2024-11-01,EC-8247,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Germany,Buyer-55
+2024-11-01,EC-8248,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-76
+2024-11-02,EC-8249,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-75
+2024-11-02,EC-8250,Mechanical Keyboard,Peripherals,2.0,$230.00,$218.50,$116.00,$11.50,USA,Buyer-14
+2024-11-03,EC-8251,USB-C Dock (Clearance),Accessories,1.0,$45.00,$42.75,$62.00,$2.25,Germany,Buyer-83
+2024-11-03,EC-8252,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,UK,Buyer-54
+2024-11-04,EC-8253,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,Germany,Buyer-49
+2024-11-04,EC-8254,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,UK,Buyer-16
+2024-11-05,EC-8255,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,USA,Buyer-50
+2024-11-05,EC-8256,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,USA,Buyer-68
+2024-11-06,EC-8257,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Germany,Buyer-75
+2024-11-06,EC-8258,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Germany,Buyer-12
+2024-11-07,EC-8259,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-3
+2024-11-07,EC-8260,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,Germany,Buyer-49
+2024-11-08,EC-8261,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,UK,Buyer-69
+2024-11-08,EC-8262,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,USA,Buyer-54
+2024-11-09,EC-8263,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-78
+2024-11-09,EC-8264,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Canada,Buyer-20
+2024-11-10,EC-8265,Standing Desk,Furniture,3.0,"$1,260.00","$1,197.00",$720.00,$63.00,USA,Buyer-83
+2024-11-10,EC-8266,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Canada,Buyer-45
+2024-11-11,EC-8267,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-57
+2024-11-11,EC-8268,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,UK,Buyer-13
+2024-11-12,EC-8269,Promo Phone Case,Accessories,3.0,$24.00,$22.80,$37.50,$1.20,USA,Buyer-53
+2024-11-12,EC-8270,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,USA,Buyer-2
+2024-11-13,EC-8271,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-44
+2024-11-13,EC-8272,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-12
+2024-11-14,EC-8273,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-55
+2024-11-14,EC-8274,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,UK,Buyer-69
+2024-11-15,EC-8275,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,UK,Buyer-11
+2024-11-15,EC-8276,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-61
+2024-11-16,EC-8277,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,UK,Buyer-13
+2024-11-16,EC-8278,Ergonomic Chair,Furniture,3.0,$840.00,$798.00,$465.00,$42.00,UK,Buyer-7
+2024-11-17,EC-8279,Standing Desk,Furniture,3.0,"$1,260.00","$1,197.00",$720.00,$63.00,Germany,Buyer-19
+2024-11-17,EC-8280,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Canada,Buyer-72
+2024-11-18,EC-8281,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Germany,Buyer-65
+2024-11-18,EC-8282,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Canada,Buyer-9
+2024-11-19,EC-8283,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Germany,Buyer-42
+2024-11-19,EC-8284,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,Germany,Buyer-30
+2024-11-20,EC-8285,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,USA,Buyer-45
+2024-11-20,EC-8286,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Germany,Buyer-33
+2024-11-21,EC-8287,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Canada,Buyer-43
+2024-11-21,EC-8288,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,USA,Buyer-31
+2024-11-22,EC-8289,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,Germany,Buyer-54
+2024-11-22,EC-8290,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,USA,Buyer-37
+2024-11-23,EC-8291,Ergonomic Chair,Furniture,1.0,$280.00,$266.00,$155.00,$14.00,USA,Buyer-51
+2024-11-23,EC-8292,Promo Phone Case,Accessories,3.0,$24.00,$22.80,$37.50,$1.20,UK,Buyer-62
+2024-11-24,EC-8293,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,UK,Buyer-66
+2024-11-24,EC-8294,Ergonomic Chair,Furniture,3.0,$840.00,$798.00,$465.00,$42.00,USA,Buyer-31
+2024-11-25,EC-8295,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-67
+2024-11-25,EC-8296,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,UK,Buyer-28
+2024-11-26,EC-8297,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,Germany,Buyer-48
+2024-11-26,EC-8298,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Germany,Buyer-25
+2024-11-27,EC-8299,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,Germany,Buyer-76
+2024-11-27,EC-8300,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Germany,Buyer-42
+2024-11-28,EC-8301,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-17
+2024-11-28,EC-8302,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-68
+2024-11-29,EC-8303,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,USA,Buyer-72
+2024-11-29,EC-8304,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Canada,Buyer-5
+2024-11-30,EC-8305,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,UK,Buyer-31
+2024-11-30,EC-8306,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Canada,Buyer-71
+2024-12-01,EC-8307,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Canada,Buyer-82
+2024-12-01,EC-8308,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-74
+2024-12-02,EC-8309,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,UK,Buyer-78
+2024-12-02,EC-8310,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,UK,Buyer-10
+2024-12-03,EC-8311,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-34
+2024-12-03,EC-8312,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-3
+2024-12-04,EC-8313,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,UK,Buyer-12
+2024-12-04,EC-8314,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,UK,Buyer-73
+2024-12-05,EC-8315,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,USA,Buyer-38
+2024-12-05,EC-8316,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,UK,Buyer-5
+2024-12-06,EC-8317,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Germany,Buyer-40
+2024-12-06,EC-8318,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,Canada,Buyer-19
+2024-12-07,EC-8319,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,USA,Buyer-83
+2024-12-07,EC-8320,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-11
+2024-12-08,EC-8321,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,UK,Buyer-67
+2024-12-08,EC-8322,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,UK,Buyer-34
+2024-12-09,EC-8323,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-1
+2024-12-09,EC-8324,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,UK,Buyer-8
+2024-12-10,EC-8325,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,USA,Buyer-62
+2024-12-10,EC-8326,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,USA,Buyer-32
+2024-12-11,EC-8327,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,USA,Buyer-21
+2024-12-11,EC-8328,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,UK,Buyer-79
+2024-12-12,EC-8329,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Germany,Buyer-84
+2024-12-12,EC-8330,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,UK,Buyer-50
+2024-12-13,EC-8331,4K Webcam,Peripherals,1.0,$95.00,$90.25,$52.00,$4.75,Canada,Buyer-53
+2024-12-13,EC-8332,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,Canada,Buyer-33
+2024-12-14,EC-8333,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,UK,Buyer-68
+2024-12-14,EC-8334,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Germany,Buyer-76
+2024-12-15,EC-8335,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,USA,Buyer-81
+2024-12-15,EC-8336,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-2
+2024-12-16,EC-8337,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Germany,Buyer-63
+2024-12-16,EC-8338,Ergonomic Chair,Furniture,2.0,$560.00,$532.00,$310.00,$28.00,UK,Buyer-21
+2024-12-17,EC-8339,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,USA,Buyer-62
+2024-12-17,EC-8340,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,USA,Buyer-45
+2024-12-18,EC-8341,Promo Phone Case,Accessories,1.0,$8.00,$8.00,$12.50,$0.00,Canada,Buyer-59
+2024-12-18,EC-8342,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,UK,Buyer-63
+2024-12-19,EC-8343,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Canada,Buyer-66
+2024-12-19,EC-8344,Standing Desk,Furniture,1.0,$420.00,$399.00,$240.00,$21.00,USA,Buyer-56
+2024-12-20,EC-8345,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-16
+2024-12-20,EC-8346,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,UK,Buyer-19
+2024-12-21,EC-8347,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Canada,Buyer-19
+2024-12-21,EC-8348,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,UK,Buyer-76
+2024-12-22,EC-8349,4K Webcam,Peripherals,1.0,$95.00,$90.25,$52.00,$4.75,Canada,Buyer-3
+2024-12-22,EC-8350,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,USA,Buyer-52
+2024-12-23,EC-8351,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Germany,Buyer-5
+2024-12-23,EC-8352,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,UK,Buyer-52
+2024-12-24,EC-8353,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Canada,Buyer-19
+2024-12-24,EC-8354,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,USA,Buyer-5
+2024-12-25,EC-8355,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,Germany,Buyer-27
+2024-12-25,EC-8356,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,UK,Buyer-5
+2024-12-26,EC-8357,Mechanical Keyboard,Peripherals,3.0,$345.00,$327.75,$174.00,$17.25,USA,Buyer-3
+2024-12-26,EC-8358,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-75
+2024-12-27,EC-8359,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,UK,Buyer-45
+2024-12-27,EC-8360,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,Canada,Buyer-4
+2024-12-28,EC-8361,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-39
+2024-12-28,EC-8362,USB-C Dock (Clearance),Accessories,2.0,$90.00,$90.00,$124.00,$0.00,USA,Buyer-19
+2024-12-29,EC-8363,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,USA,Buyer-72
+2024-12-29,EC-8364,Mechanical Keyboard,Peripherals,1.0,$115.00,$109.25,$58.00,$5.75,Canada,Buyer-40
+2024-12-30,EC-8365,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Canada,Buyer-50
+2024-12-30,EC-8366,USB-C Dock (Clearance),Accessories,1.0,$45.00,$42.75,$62.00,$2.25,Germany,Buyer-54
+2024-12-31,EC-8367,4K Webcam,Peripherals,1.0,$95.00,$95.00,$52.00,$0.00,Germany,Buyer-71
+2024-12-31,EC-8368,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,USA,Buyer-4
+2025-01-01,EC-8369,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,UK,Buyer-31
+2025-01-01,EC-8370,USB-C Dock (Clearance),Accessories,1.0,$45.00,$42.75,$62.00,$2.25,UK,Buyer-8
+2025-01-02,EC-8371,Promo Phone Case,Accessories,2.0,$16.00,$16.00,$25.00,$0.00,Canada,Buyer-44
+2025-01-02,EC-8372,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,UK,Buyer-43
+2025-01-03,EC-8373,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,UK,Buyer-5
+2025-01-03,EC-8374,Promo Phone Case,Accessories,2.0,$16.00,$15.20,$25.00,$0.80,Canada,Buyer-67
+2025-01-04,EC-8375,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Germany,Buyer-4
+2025-01-04,EC-8376,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Canada,Buyer-21
+2025-01-05,EC-8377,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,USA,Buyer-70
+2025-01-05,EC-8378,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,Canada,Buyer-30
+2025-01-06,EC-8379,Promo Phone Case,Accessories,1.0,$8.00,$7.60,$12.50,$0.40,Germany,Buyer-55
+2025-01-06,EC-8380,Mechanical Keyboard,Peripherals,2.0,$230.00,$218.50,$116.00,$11.50,UK,Buyer-73
+2025-01-07,EC-8381,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-4
+2025-01-07,EC-8382,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,Germany,Buyer-43
+2025-01-08,EC-8383,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-46
+2025-01-08,EC-8384,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-67
+2025-01-09,EC-8385,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,USA,Buyer-19
+2025-01-09,EC-8386,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Germany,Buyer-43
+2025-01-10,EC-8387,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-46
+2025-01-10,EC-8388,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,Germany,Buyer-73
+2025-01-11,EC-8389,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Germany,Buyer-75
+2025-01-11,EC-8390,Standing Desk,Furniture,1.0,$420.00,$420.00,$240.00,$0.00,Canada,Buyer-26
+2025-01-12,EC-8391,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Canada,Buyer-10
+2025-01-12,EC-8392,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,UK,Buyer-45
+2025-01-13,EC-8393,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,USA,Buyer-9
+2025-01-13,EC-8394,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-3
+2025-01-14,EC-8395,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,Germany,Buyer-7
+2025-01-14,EC-8396,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,USA,Buyer-18
+2025-01-15,EC-8397,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,USA,Buyer-24
+2025-01-15,EC-8398,Ergonomic Chair,Furniture,1.0,$280.00,$280.00,$155.00,$0.00,Canada,Buyer-60
+2025-01-16,EC-8399,4K Webcam,Peripherals,3.0,$285.00,$270.75,$156.00,$14.25,UK,Buyer-67
+2025-01-16,EC-8400,Standing Desk,Furniture,2.0,$840.00,$840.00,$480.00,$0.00,USA,Buyer-3
+2025-01-17,EC-8401,USB-C Dock (Clearance),Accessories,3.0,$135.00,$128.25,$186.00,$6.75,USA,Buyer-54
+2025-01-17,EC-8402,Standing Desk,Furniture,2.0,$840.00,$798.00,$480.00,$42.00,UK,Buyer-84
+2025-01-18,EC-8403,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Canada,Buyer-58
+2025-01-18,EC-8404,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,USA,Buyer-12
+2025-01-19,EC-8405,Ergonomic Chair,Furniture,2.0,$560.00,$560.00,$310.00,$0.00,USA,Buyer-39
+2025-01-19,EC-8406,USB-C Dock (Clearance),Accessories,2.0,$90.00,$85.50,$124.00,$4.50,USA,Buyer-83
+2025-01-20,EC-8407,4K Webcam,Peripherals,1.0,$95.00,$90.25,$52.00,$4.75,USA,Buyer-32
+2025-01-20,EC-8408,4K Webcam,Peripherals,2.0,$190.00,$180.50,$104.00,$9.50,USA,Buyer-45
+2025-01-21,EC-8409,Promo Phone Case,Accessories,3.0,$24.00,$22.80,$37.50,$1.20,Germany,Buyer-83
+2025-01-21,EC-8410,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Germany,Buyer-10
+2025-01-22,EC-8411,4K Webcam,Peripherals,3.0,$285.00,$285.00,$156.00,$0.00,USA,Buyer-9
+2025-01-22,EC-8412,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,UK,Buyer-2
+2025-01-23,EC-8413,Mechanical Keyboard,Peripherals,3.0,$345.00,$345.00,$174.00,$0.00,Germany,Buyer-52
+2025-01-23,EC-8414,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,UK,Buyer-69
+2025-01-24,EC-8415,4K Webcam,Peripherals,2.0,$190.00,$190.00,$104.00,$0.00,Canada,Buyer-25
+2025-01-24,EC-8416,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,Canada,Buyer-12
+2025-01-25,EC-8417,Mechanical Keyboard,Peripherals,2.0,$230.00,$230.00,$116.00,$0.00,USA,Buyer-26
+2025-01-25,EC-8418,USB-C Dock (Clearance),Accessories,1.0,$45.00,$45.00,$62.00,$0.00,Canada,Buyer-41
+2025-01-26,EC-8419,Ergonomic Chair,Furniture,3.0,$840.00,$840.00,$465.00,$0.00,UK,Buyer-18
+2025-01-26,EC-8420,Mechanical Keyboard,Peripherals,1.0,$115.00,$115.00,$58.00,$0.00,Canada,Buyer-14
+2024-07-02,EC-8003,USB-C Dock (Clearance),Accessories,3.0,$135.00,$135.00,$186.00,$0.00,Canada,Buyer-12
+2024-07-04,EC-8008,Promo Phone Case,Accessories,3.0,$24.00,$24.00,$37.50,$0.00,UK,Buyer-7
+2024-07-08,EC-8016,Standing Desk,Furniture,3.0,"$1,260.00","$1,260.00",$720.00,$0.00,UK,Buyer-63

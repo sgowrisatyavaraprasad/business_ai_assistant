@@ -1,0 +1,52 @@
+{
+  "model_name": "Linear Regression",
+  "model_kind": "ml",
+  "frequency": "D",
+  "lags": [
+    1,
+    7,
+    14,
+    30
+  ],
+  "windows": [
+    7,
+    14,
+    30
+  ],
+  "feature_cols": [
+    "month",
+    "quarter",
+    "year",
+    "month_sin",
+    "month_cos",
+    "day_of_week",
+    "day_of_month",
+    "is_weekend",
+    "dow_sin",
+    "dow_cos",
+    "dom_sin",
+    "dom_cos",
+    "time_idx",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_30",
+    "roll_mean_7",
+    "roll_std_7",
+    "roll_mean_14",
+    "roll_std_14",
+    "roll_mean_30",
+    "roll_std_30"
+  ],
+  "origin": "2024-01-01T00:00:00",
+  "metrics": {
+    "model_name": "Linear Regression",
+    "kind": "ml",
+    "mae": 201.2,
+    "rmse": 259.28,
+    "wape": 31.56,
+    "r2": 0.017,
+    "is_best": true
+  },
+  "trained_at": "20261219_111013"
+}
